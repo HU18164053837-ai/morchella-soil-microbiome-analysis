@@ -1,0 +1,28 @@
+library(dada2)
+set.seed(20261126)
+f <- sort(Sys.glob("primer/*_1.fastq.gz"))
+r <- sub("_1.fastq.gz$","_2.fastq.gz",f)
+args <- commandArgs(trailingOnly=TRUE)
+marker <- if(length(args)) args[1] else "ITS"
+stopifnot(length(f)==if(length(args)) 33 else 24)
+stopifnot(all(file.exists(r)))
+dir.create("filtered")
+ff <- file.path("filtered",basename(f))
+rr <- file.path("filtered",basename(r))
+track <- filterAndTrim(f,ff,r,rr,maxN=0,maxEE=c(2,3),truncQ=2,minLen=50,rm.phix=TRUE,multithread=4)
+write.table(track,"read_filter.tsv",sep="\t",quote=FALSE)
+ok <- track[,2]>0
+ef <- learnErrors(ff[ok],multithread=8)
+er <- learnErrors(rr[ok],multithread=8)
+df <- dada(ff[ok],err=ef,multithread=8)
+dr <- dada(rr[ok],err=er,multithread=8)
+m <- mergePairs(df,ff[ok],dr,rr[ok],minOverlap=12,maxMismatch=0)
+names(m) <- sub("_1.fastq.gz$","",basename(f[ok]))
+tab <- makeSequenceTable(m)
+clean <- removeBimeraDenovo(tab,method="consensus",multithread=8)
+write.table(data.frame(run=rownames(tab),merged=rowSums(tab),nonchim=rowSums(clean)),"merge_tracking.tsv",sep="\t",quote=FALSE,row.names=FALSE)
+write.table(clean,"ASV_counts.tsv",sep="\t",quote=FALSE)
+ref <- "/project/databases/unite_v10_20250219_fungi2/extracted/sh_general_release_dynamic_s_19.02.2025.fasta"
+if(marker=="16S") ref <- "/project/databases/silva_138_2_dada2/silva_nr99_v138.2_toGenus_trainset.fa.gz"
+tax <- assignTaxonomy(colnames(clean),ref,tryRC=TRUE,multithread=8)
+write.table(tax,"UNITE_taxonomy.tsv",sep="\t",quote=FALSE)

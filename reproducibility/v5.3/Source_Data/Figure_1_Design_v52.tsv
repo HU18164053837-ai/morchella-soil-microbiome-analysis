@@ -1,0 +1,4 @@
+system	marker	stages	units	limitations
+Greenhouse soil	PacBio full-length ITS and 16S	Before (M)|After (A)	Three matched positions per greenhouse; three greenhouses.	Stage and sequencing movie coincide.
+Covering soil	Illumina ITS1	Before sowing|Mycelium|Primordia|Fruiting	Six soil libraries per phase; physical unit linkage unresolved.	19 Nov 2024  →  16 Dec 2024  →  13 Jan 2025  →  11 Feb 2025
+Semi-synthetic substrate	Illumina ITS1 and 16S V4–V5	Day 0|Day 45|Day 90|Day 135	Three trays per condition: quartz + C1, quartz + C2, or bare quartz.	Bare-quartz day 0 is missing; tray links across dates unresolved.

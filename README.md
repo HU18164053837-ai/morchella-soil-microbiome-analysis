@@ -1,4 +1,9 @@
-# Morel greenhouse soil microbiome analysis
+# Morel fungal community shifts
+
+The v5.3 study reproducibility files are in [reproducibility/v5.3](reproducibility/v5.3/README.md). Study reads are archived under [PRJNA1521592](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1521592) (48 runs from 24 soil samples). Public comparison accessions are PRJNA1536759, PRJNA670291 and PRJNA669301. See the versioned directory for processed matrices, scripts, source data, provenance and licenses.
+
+## Historical workflow archive
+
 
 Reproducible code archive for the bacterial 16S rRNA gene and fungal ITS amplicon analyses supporting a study of greenhouse soils associated with morel cultivation, continuous-cropping history, and a spatially restricted white-mold case comparison.
 

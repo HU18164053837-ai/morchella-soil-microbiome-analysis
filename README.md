@@ -9,6 +9,8 @@ The v5.3 study reproducibility files are in [reproducibility/v5.3](reproducibili
 
 For v5.3.1, run the figure workflow from the versioned figure directory using its README. The [v5.3 license scope](reproducibility/v5.3/DATA_LICENSE.md) also applies to this update. Reproducibility coverage starts with processed data and includes statistical analysis and figure generation.
 
+- [Computational reinforcement figures and source tables](reproducibility/reinforcement/README.md).
+
 ## Historical workflow archive
 
 

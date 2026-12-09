@@ -1,0 +1,188 @@
+stratum	n	method	variable	outcome	estimate	axis1_coef	axis2_coef
+Overall	18	Mantel Spearman descriptive	All 8 standardized soil variables	Residual fungi Bray–Curtis	0.63033921702652351		
+Overall	18	PCoA vector fit R2	pH	Frozen residual PCoA axes 1–2	0.33527791485620173	0.26918568499845125	-0.47238324254417596
+Overall	18	Spearman descriptive	pH	Mortierella	-0.11564276192617391		
+Overall	18	Spearman descriptive	pH	Botryotrichum	-0.25709864035372593		
+Overall	18	Spearman descriptive	pH	Alternaria	0.22989352969767221		
+Overall	18	Spearman descriptive	pH	Actinomycetota	0.4315953079030419		
+Overall	18	Spearman descriptive	pH	Pseudarthrobacter	0.35175619834710742		
+Overall	18	PCoA vector fit R2	Total N	Frozen residual PCoA axes 1–2	0.84011402707739147	-0.50258314162465534	-0.30494644873966548
+Overall	18	Spearman descriptive	Total N	Mortierella	0.78328173374612997		
+Overall	18	Spearman descriptive	Total N	Botryotrichum	0.23632610939112483		
+Overall	18	Spearman descriptive	Total N	Alternaria	-0.16079054455773473		
+Overall	18	Spearman descriptive	Total N	Actinomycetota	-0.15170278637770895		
+Overall	18	Spearman descriptive	Total N	Pseudarthrobacter	-0.26226126365400154		
+Overall	18	PCoA vector fit R2	Total P	Frozen residual PCoA axes 1–2	0.48547907364821219	0.08697630887436171	-0.49435520996226123
+Overall	18	Spearman descriptive	Total P	Mortierella	0.046439628482972131		
+Overall	18	Spearman descriptive	Total P	Botryotrichum	-0.19917440660474714		
+Overall	18	Spearman descriptive	Total P	Alternaria	0.2458539294205363		
+Overall	18	Spearman descriptive	Total P	Actinomycetota	0.31062951496388025		
+Overall	18	Spearman descriptive	Total P	Pseudarthrobacter	0.25709864035372593		
+Overall	18	PCoA vector fit R2	Total K	Frozen residual PCoA axes 1–2	0.88883071791746338	10.67135405555876	-3.829317268456792
+Overall	18	Spearman descriptive	Total K	Mortierella	-0.20536635706914341		
+Overall	18	Spearman descriptive	Total K	Botryotrichum	-0.025799793601651185		
+Overall	18	Spearman descriptive	Total K	Alternaria	-0.31846901405951328		
+Overall	18	Spearman descriptive	Total K	Actinomycetota	-0.28998968008255932		
+Overall	18	Spearman descriptive	Total K	Pseudarthrobacter	-0.24264329511295418		
+Overall	18	PCoA vector fit R2	Available N	Frozen residual PCoA axes 1–2	0.22825367513928985	-0.029045059705926767	-0.012335441094058845
+Overall	18	Spearman descriptive	Available N	Mortierella	0.26109391124870995		
+Overall	18	Spearman descriptive	Available N	Botryotrichum	-0.28998968008255932		
+Overall	18	Spearman descriptive	Available N	Alternaria	0.3153569390035571		
+Overall	18	Spearman descriptive	Available N	Actinomycetota	0.31475748194014447		
+Overall	18	Spearman descriptive	Available N	Pseudarthrobacter	0.24780591841322983		
+Overall	18	PCoA vector fit R2	Available P	Frozen residual PCoA axes 1–2	0.0044307687957506614	-0.83975193044855834	-3.2863098172908107
+Overall	18	Spearman descriptive	Available P	Mortierella	0.034055727554179564		
+Overall	18	Spearman descriptive	Available P	Botryotrichum	-0.25490196078431371		
+Overall	18	Spearman descriptive	Available P	Alternaria	0.047718484191327723		
+Overall	18	Spearman descriptive	Available P	Actinomycetota	0.040247678018575844		
+Overall	18	Spearman descriptive	Available P	Pseudarthrobacter	0.049561183682645962		
+Overall	18	PCoA vector fit R2	Available K	Frozen residual PCoA axes 1–2	0.8122363732059229	-192.75442299577253	-142.20441209923459
+Overall	18	Spearman descriptive	Available K	Mortierella	0.62848297213622284		
+Overall	18	Spearman descriptive	Available K	Botryotrichum	0.17853457172342618		
+Overall	18	Spearman descriptive	Available K	Alternaria	0.018672450335736935		
+Overall	18	Spearman descriptive	Available K	Actinomycetota	0.050567595459236322		
+Overall	18	Spearman descriptive	Available K	Pseudarthrobacter	-0.16417142094876475		
+Overall	18	PCoA vector fit R2	Organic matter	Frozen residual PCoA axes 1–2	0.73268204947455806	-2.0879542840150518	-5.590958449955993
+Overall	18	Spearman descriptive	Organic matter	Mortierella	0.6821465428276573		
+Overall	18	Spearman descriptive	Organic matter	Botryotrichum	0.048503611971104227		
+Overall	18	Spearman descriptive	Organic matter	Alternaria	-0.23444298754869708		
+Overall	18	Spearman descriptive	Organic matter	Actinomycetota	-0.24251805985552113		
+Overall	18	Spearman descriptive	Organic matter	Pseudarthrobacter	-0.30562729937631677		
+A	9	Mantel Spearman descriptive	All 8 standardized soil variables	Residual fungi Bray–Curtis	0.52329472329472326		
+A	9	PCoA vector fit R2	pH	Frozen residual PCoA axes 1–2	0.79549593044860012	0.027719069597294629	-0.73518912839757444
+A	9	Spearman descriptive	pH	Mortierella	0.36666666666666664		
+A	9	Spearman descriptive	pH	Botryotrichum	-0.29999999999999999		
+A	9	Spearman descriptive	pH	Alternaria	-0.67019897542943663		
+A	9	Spearman descriptive	pH	Actinomycetota	-0.44999999999999996		
+A	9	Spearman descriptive	pH	Pseudarthrobacter	-0.61088400839167778		
+A	9	PCoA vector fit R2	Total N	Frozen residual PCoA axes 1–2	0.96691140044744817	-0.36935434896677077	-0.2624306342676393
+A	9	Spearman descriptive	Total N	Mortierella	0.96666666666666656		
+A	9	Spearman descriptive	Total N	Botryotrichum	0.59999999999999998		
+A	9	Spearman descriptive	Total N	Alternaria	-0.39167472590032015		
+A	9	Spearman descriptive	Total N	Actinomycetota	-0.24999999999999997		
+A	9	Spearman descriptive	Total N	Pseudarthrobacter	-0.86193223101839467		
+A	9	PCoA vector fit R2	Total P	Frozen residual PCoA axes 1–2	0.89397272760681068	-0.0072032274539324016	-0.45591579245606612
+A	9	Spearman descriptive	Total P	Mortierella	0.29999999999999999		
+A	9	Spearman descriptive	Total P	Botryotrichum	-0.56666666666666665		
+A	9	Spearman descriptive	Total P	Alternaria	-0.3481553119113957		
+A	9	Spearman descriptive	Total P	Actinomycetota	-0.18333333333333332		
+A	9	Spearman descriptive	Total P	Pseudarthrobacter	-0.35146751167740364		
+A	9	PCoA vector fit R2	Total K	Frozen residual PCoA axes 1–2	0.96024956866550104	11.143582144725455	-2.5265460433052755
+A	9	Spearman descriptive	Total K	Mortierella	-0.71666666666666656		
+A	9	Spearman descriptive	Total K	Botryotrichum	-0.83333333333333326		
+A	9	Spearman descriptive	Total K	Alternaria	0.17407765595569785		
+A	9	Spearman descriptive	Total K	Actinomycetota	0.099999999999999992		
+A	9	Spearman descriptive	Total K	Pseudarthrobacter	0.48535989707831934		
+A	9	PCoA vector fit R2	Available N	Frozen residual PCoA axes 1–2	0.86457336256816264	-0.015561356047011379	-0.036697469127738212
+A	9	Spearman descriptive	Available N	Mortierella	0.79999999999999993		
+A	9	Spearman descriptive	Available N	Botryotrichum	0.14999999999999999		
+A	9	Spearman descriptive	Available N	Alternaria	-0.45260190548481438		
+A	9	Spearman descriptive	Available N	Actinomycetota	-0.43333333333333329		
+A	9	Spearman descriptive	Available N	Pseudarthrobacter	-0.64435710474190677		
+A	9	PCoA vector fit R2	Available P	Frozen residual PCoA axes 1–2	0.83313088099212962	8.0845198808617464	-24.420010585737263
+A	9	Spearman descriptive	Available P	Mortierella	-0.16666666666666666		
+A	9	Spearman descriptive	Available P	Botryotrichum	-0.79999999999999993		
+A	9	Spearman descriptive	Available P	Alternaria	-0.45260190548481438		
+A	9	Spearman descriptive	Available P	Actinomycetota	-0.41666666666666663		
+A	9	Spearman descriptive	Available P	Pseudarthrobacter	0.025104822262671692		
+A	9	PCoA vector fit R2	Available K	Frozen residual PCoA axes 1–2	0.99139511170939942	-162.70355784319869	-197.00384517076301
+A	9	Spearman descriptive	Available K	Mortierella	0.89999999999999991		
+A	9	Spearman descriptive	Available K	Botryotrichum	0.48333333333333328		
+A	9	Spearman descriptive	Available K	Alternaria	-0.37426696030475037		
+A	9	Spearman descriptive	Available K	Actinomycetota	0		
+A	9	Spearman descriptive	Available K	Pseudarthrobacter	-0.81172258649305129		
+A	9	PCoA vector fit R2	Organic matter	Frozen residual PCoA axes 1–2	0.82279369605254904	-0.84865413662446143	-5.8270346145488459
+A	9	Spearman descriptive	Organic matter	Mortierella	0.41666666666666663		
+A	9	Spearman descriptive	Organic matter	Botryotrichum	-0.33333333333333331		
+A	9	Spearman descriptive	Organic matter	Alternaria	-0.16537377315791293		
+A	9	Spearman descriptive	Organic matter	Actinomycetota	-0.16666666666666666		
+A	9	Spearman descriptive	Organic matter	Pseudarthrobacter	-0.37657233394007533		
+M	9	Mantel Spearman descriptive	All 8 standardized soil variables	Residual fungi Bray–Curtis	0.77580437580437578		
+M	9	PCoA vector fit R2	pH	Frozen residual PCoA axes 1–2	0.75139232661418465	0.62202702231991391	-0.45096442800155623
+M	9	Spearman descriptive	pH	Mortierella	0.21666666666666665		
+M	9	Spearman descriptive	pH	Botryotrichum	0.51666666666666661		
+M	9	Spearman descriptive	pH	Alternaria	-0.44999999999999996		
+M	9	Spearman descriptive	pH	Actinomycetota	-0.099999999999999992		
+M	9	Spearman descriptive	pH	Pseudarthrobacter	-0.28333333333333333		
+M	9	PCoA vector fit R2	Total N	Frozen residual PCoA axes 1–2	0.92567091887072217	-0.74795939346861684	-0.25978476123148408
+M	9	Spearman descriptive	Total N	Mortierella	0.66666666666666663		
+M	9	Spearman descriptive	Total N	Botryotrichum	-0.23333333333333331		
+M	9	Spearman descriptive	Total N	Alternaria	0.033333333333333326		
+M	9	Spearman descriptive	Total N	Actinomycetota	0.083333333333333329		
+M	9	Spearman descriptive	Total N	Pseudarthrobacter	0.083333333333333329		
+M	9	PCoA vector fit R2	Total P	Frozen residual PCoA axes 1–2	0.73294467336868019	0.24705537224285121	-0.59558916609934998
+M	9	Spearman descriptive	Total P	Mortierella	0.49999999999999994		
+M	9	Spearman descriptive	Total P	Botryotrichum	0.46666666666666662		
+M	9	Spearman descriptive	Total P	Alternaria	0.016666666666666663		
+M	9	Spearman descriptive	Total P	Actinomycetota	-0.39999999999999997		
+M	9	Spearman descriptive	Total P	Pseudarthrobacter	-0.43333333333333329		
+M	9	PCoA vector fit R2	Total K	Frozen residual PCoA axes 1–2	0.94454539236416235	10.472967832477563	-4.2427168183843138
+M	9	Spearman descriptive	Total K	Mortierella	-0.049999999999999996		
+M	9	Spearman descriptive	Total K	Botryotrichum	0.26666666666666661		
+M	9	Spearman descriptive	Total K	Alternaria	-0.31666666666666665		
+M	9	Spearman descriptive	Total K	Actinomycetota	-0.016666666666666663		
+M	9	Spearman descriptive	Total K	Pseudarthrobacter	-0.24999999999999997		
+M	9	PCoA vector fit R2	Available N	Frozen residual PCoA axes 1–2	0.55111218244515059	-0.066388960438414288	0.0092752151288319172
+M	9	Spearman descriptive	Available N	Mortierella	0.31666666666666665		
+M	9	Spearman descriptive	Available N	Botryotrichum	-0.3833333333333333		
+M	9	Spearman descriptive	Available N	Alternaria	0.18333333333333332		
+M	9	Spearman descriptive	Available N	Actinomycetota	0.033333333333333326		
+M	9	Spearman descriptive	Available N	Pseudarthrobacter	-0.016666666666666663		
+M	9	PCoA vector fit R2	Available P	Frozen residual PCoA axes 1–2	0.23896047089352657	-25.138947610962497	15.71508279999979
+M	9	Spearman descriptive	Available P	Mortierella	0.28333333333333333		
+M	9	Spearman descriptive	Available P	Botryotrichum	0.18333333333333332		
+M	9	Spearman descriptive	Available P	Alternaria	0.14999999999999999		
+M	9	Spearman descriptive	Available P	Actinomycetota	-0.066666666666666652		
+M	9	Spearman descriptive	Available P	Pseudarthrobacter	-0.31666666666666665		
+M	9	PCoA vector fit R2	Available K	Frozen residual PCoA axes 1–2	0.87796283675714271	-273.15020601502545	-91.72471763043319
+M	9	Spearman descriptive	Available K	Mortierella	0.6333333333333333		
+M	9	Spearman descriptive	Available K	Botryotrichum	-0.11666666666666665		
+M	9	Spearman descriptive	Available K	Alternaria	0.033333333333333326		
+M	9	Spearman descriptive	Available K	Actinomycetota	-0.16666666666666666		
+M	9	Spearman descriptive	Available K	Pseudarthrobacter	-0.21666666666666665		
+M	9	PCoA vector fit R2	Organic matter	Frozen residual PCoA axes 1–2	0.88832047278981274	-4.4917654308552395	-4.6934563949376775
+M	9	Spearman descriptive	Organic matter	Mortierella	0.79999999999999993		
+M	9	Spearman descriptive	Organic matter	Botryotrichum	0.016666666666666663		
+M	9	Spearman descriptive	Organic matter	Alternaria	0.066666666666666652		
+M	9	Spearman descriptive	Organic matter	Actinomycetota	-0.049999999999999996		
+M	9	Spearman descriptive	Organic matter	Pseudarthrobacter	-0.21666666666666665		
+Paired A–M	9	Spearman descriptive	pH	Mortierella	0.33333333333333331		
+Paired A–M	9	Spearman descriptive	pH	Botryotrichum	0.23333333333333331		
+Paired A–M	9	Spearman descriptive	pH	Alternaria	0		
+Paired A–M	9	Spearman descriptive	pH	Actinomycetota	0.016666666666666663		
+Paired A–M	9	Spearman descriptive	pH	Pseudarthrobacter	0.28333333333333333		
+Paired A–M	9	Spearman descriptive	Total N	Mortierella	-0.16666666666666666		
+Paired A–M	9	Spearman descriptive	Total N	Botryotrichum	-0.36666666666666664		
+Paired A–M	9	Spearman descriptive	Total N	Alternaria	-0.066666666666666652		
+Paired A–M	9	Spearman descriptive	Total N	Actinomycetota	0.39999999999999997		
+Paired A–M	9	Spearman descriptive	Total N	Pseudarthrobacter	0.1333333333333333		
+Paired A–M	9	Spearman descriptive	Total P	Mortierella	-0.16666666666666666		
+Paired A–M	9	Spearman descriptive	Total P	Botryotrichum	0.53333333333333321		
+Paired A–M	9	Spearman descriptive	Total P	Alternaria	0.43333333333333329		
+Paired A–M	9	Spearman descriptive	Total P	Actinomycetota	-0.58333333333333326		
+Paired A–M	9	Spearman descriptive	Total P	Pseudarthrobacter	-0.66666666666666663		
+Paired A–M	9	Spearman descriptive	Total K	Mortierella	-0.54999999999999993		
+Paired A–M	9	Spearman descriptive	Total K	Botryotrichum	-0.6333333333333333		
+Paired A–M	9	Spearman descriptive	Total K	Alternaria	0.56666666666666665		
+Paired A–M	9	Spearman descriptive	Total K	Actinomycetota	-0.16666666666666666		
+Paired A–M	9	Spearman descriptive	Total K	Pseudarthrobacter	0.066666666666666652		
+Paired A–M	9	Spearman descriptive	Available N	Mortierella	-0.66666666666666663		
+Paired A–M	9	Spearman descriptive	Available N	Botryotrichum	-0.76666666666666661		
+Paired A–M	9	Spearman descriptive	Available N	Alternaria	0.24999999999999997		
+Paired A–M	9	Spearman descriptive	Available N	Actinomycetota	0.099999999999999992		
+Paired A–M	9	Spearman descriptive	Available N	Pseudarthrobacter	0.033333333333333326		
+Paired A–M	9	Spearman descriptive	Available P	Mortierella	-0.58333333333333326		
+Paired A–M	9	Spearman descriptive	Available P	Botryotrichum	-0.58333333333333326		
+Paired A–M	9	Spearman descriptive	Available P	Alternaria	0.19999999999999998		
+Paired A–M	9	Spearman descriptive	Available P	Actinomycetota	0.19999999999999998		
+Paired A–M	9	Spearman descriptive	Available P	Pseudarthrobacter	-0.1333333333333333		
+Paired A–M	9	Spearman descriptive	Available K	Mortierella	-0.68333333333333324		
+Paired A–M	9	Spearman descriptive	Available K	Botryotrichum	-0.3833333333333333		
+Paired A–M	9	Spearman descriptive	Available K	Alternaria	0.14999999999999999		
+Paired A–M	9	Spearman descriptive	Available K	Actinomycetota	-0.016666666666666663		
+Paired A–M	9	Spearman descriptive	Available K	Pseudarthrobacter	-0.43333333333333329		
+Paired A–M	9	Spearman descriptive	Organic matter	Mortierella	-0.29999999999999999		
+Paired A–M	9	Spearman descriptive	Organic matter	Botryotrichum	-0.31666666666666665		
+Paired A–M	9	Spearman descriptive	Organic matter	Alternaria	0.26666666666666661		
+Paired A–M	9	Spearman descriptive	Organic matter	Actinomycetota	-0.049999999999999996		
+Paired A–M	9	Spearman descriptive	Organic matter	Pseudarthrobacter	-0.066666666666666652		

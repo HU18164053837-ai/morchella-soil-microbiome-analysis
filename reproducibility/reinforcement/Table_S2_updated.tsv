@@ -1,0 +1,13 @@
+system	feature_set	metric	statistic	total	above
+Greenhouse soil	Fungi	Bray	paired-position distance	9	9
+Greenhouse soil	Fungi	Aitchison	paired-position distance	9	9
+Greenhouse soil	all	Bray	paired-position distance	9	9
+Greenhouse soil	all	Aitchison	paired-position distance	9	9
+Covering soil	Fungi	Bray	stage-centroid distance	3	3
+Covering soil	Fungi	Aitchison	stage-centroid distance	3	3
+Covering soil	all	Bray	stage-centroid distance	3	3
+Covering soil	all	Aitchison	stage-centroid distance	3	3
+Tan substrate	Fungi	Bray	stage-centroid distance	8	8
+Tan substrate	Fungi	Aitchison	stage-centroid distance	8	8
+Tan substrate	all	Bray	stage-centroid distance	8	8
+Tan substrate	all	Aitchison	stage-centroid distance	8	8

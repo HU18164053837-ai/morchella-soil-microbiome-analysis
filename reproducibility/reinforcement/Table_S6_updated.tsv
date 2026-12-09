@@ -1,0 +1,81 @@
+system	unit	contrast	feature_set	metric	statistic	n_baseline	n_follow	active_features	observed	null95	MC_tail	above	source
+Greenhouse soil	2-1	M–A	Fungi	Bray	paired-position distance	1	1	376	0.8012525078741515	0.04363223590439394	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	2-1	M–A	Fungi	Aitchison	paired-position distance	1	1	376	58.55104385471	13.934314030099456	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	2-2	M–A	Fungi	Bray	paired-position distance	1	1	347	0.8250551653702507	0.0397800449772005	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	2-2	M–A	Fungi	Aitchison	paired-position distance	1	1	347	51.49039880815529	13.18091360266301	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	2-3	M–A	Fungi	Bray	paired-position distance	1	1	402	0.6637304985047074	0.047059644055281166	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	2-3	M–A	Fungi	Aitchison	paired-position distance	1	1	402	56.804333448336216	14.399114981062802	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	3-1	M–A	Fungi	Bray	paired-position distance	1	1	326	0.7218897925131429	0.06501488065060008	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	3-1	M–A	Fungi	Aitchison	paired-position distance	1	1	326	46.81137773569499	14.413036685530589	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	3-2	M–A	Fungi	Bray	paired-position distance	1	1	261	0.6212807294098611	0.09004300348940902	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	3-2	M–A	Fungi	Aitchison	paired-position distance	1	1	261	39.497160044363426	13.626071574994175	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	3-3	M–A	Fungi	Bray	paired-position distance	1	1	292	0.6488315643809516	0.057686459879305846	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	3-3	M–A	Fungi	Aitchison	paired-position distance	1	1	292	42.252807006437045	12.80881837038345	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	4-1	M–A	Fungi	Bray	paired-position distance	1	1	664	0.6159079466250401	0.055072661330334824	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	4-1	M–A	Fungi	Aitchison	paired-position distance	1	1	664	70.66471601426383	18.995439329869406	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	4-2	M–A	Fungi	Bray	paired-position distance	1	1	708	0.6392903474659347	0.05693407430868346	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	4-2	M–A	Fungi	Aitchison	paired-position distance	1	1	708	75.77665314830247	18.78007015329862	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	4-3	M–A	Fungi	Bray	paired-position distance	1	1	704	0.6134402823093783	0.06150622517060114	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	4-3	M–A	Fungi	Aitchison	paired-position distance	1	1	704	71.94012548667605	18.6108589310355	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	2-1	M–A	all	Bray	paired-position distance	1	1	1290	0.8506272630699906	0.06720165714848209	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	2-1	M–A	all	Aitchison	paired-position distance	1	1	1290	100.91649527635455	28.062197182637874	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	2-2	M–A	all	Bray	paired-position distance	1	1	1156	0.8552265010883981	0.06158533884832898	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	2-2	M–A	all	Aitchison	paired-position distance	1	1	1156	96.91935555689788	25.908740840325983	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	2-3	M–A	all	Bray	paired-position distance	1	1	1311	0.6820194330804362	0.06813186221636465	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	2-3	M–A	all	Aitchison	paired-position distance	1	1	1311	97.02671903022939	28.069178224087462	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	3-1	M–A	all	Bray	paired-position distance	1	1	1267	0.8144382423377814	0.0951389981303742	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	3-1	M–A	all	Aitchison	paired-position distance	1	1	1267	98.6807869909322	29.094723526838564	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	3-2	M–A	all	Bray	paired-position distance	1	1	913	0.8845289903428142	0.06899507274567913	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	3-2	M–A	all	Aitchison	paired-position distance	1	1	913	88.47669326785133	23.468310439284952	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	3-3	M–A	all	Bray	paired-position distance	1	1	896	0.7943079793120869	0.0675181094991036	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	3-3	M–A	all	Aitchison	paired-position distance	1	1	896	82.4531344071354	23.38164264806125	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	4-1	M–A	all	Bray	paired-position distance	1	1	1500	0.6627903859723331	0.06885919813379796	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	4-1	M–A	all	Aitchison	paired-position distance	1	1	1500	107.12857119931415	29.617181647907948	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	4-2	M–A	all	Bray	paired-position distance	1	1	1454	0.6759012796880489	0.0733045079961941	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	4-2	M–A	all	Aitchison	paired-position distance	1	1	1454	112.22874972664792	28.019548987665402	0.0004997501249375312	True	new Aitchison
+Greenhouse soil	4-3	M–A	all	Bray	paired-position distance	1	1	1465	0.6675442296337053	0.07612084307618187	0.0004997501249375312	True	frozen v5.3
+Greenhouse soil	4-3	M–A	all	Aitchison	paired-position distance	1	1	1465	106.54793683484876	28.741324815521665	0.0004997501249375312	True	new Aitchison
+Covering soil	—	Pre–Myc	Fungi	Bray	stage-centroid distance	6	6	1891	0.6936908836524207	0.033459777372943644	0.0004997501249375312	True	frozen v5.3
+Covering soil	—	Pre–Myc	Fungi	Aitchison	stage-centroid distance	6	6	1891	54.0146272462802	22.49252768203395	0.0004997501249375312	True	new Aitchison
+Covering soil	—	Pre–Prim	Fungi	Bray	stage-centroid distance	6	6	1911	0.5440840019292579	0.042345938208861206	0.0004997501249375312	True	frozen v5.3
+Covering soil	—	Pre–Prim	Fungi	Aitchison	stage-centroid distance	6	6	1911	52.728538355462234	27.16276877833676	0.0004997501249375312	True	new Aitchison
+Covering soil	—	Pre–Fruit	Fungi	Bray	stage-centroid distance	6	6	1929	0.737439092835589	0.03262587247587839	0.0004997501249375312	True	frozen v5.3
+Covering soil	—	Pre–Fruit	Fungi	Aitchison	stage-centroid distance	6	6	1929	57.56718964143492	21.37885988565819	0.0004997501249375312	True	new Aitchison
+Covering soil	—	Pre–Myc	all	Bray	stage-centroid distance	6	6	1891	0.6936908836524207	0.0335153515716612	0.0004997501249375312	True	frozen v5.3
+Covering soil	—	Pre–Myc	all	Aitchison	stage-centroid distance	6	6	1891	54.0146272462802	22.467763252513492	0.0004997501249375312	True	new Aitchison
+Covering soil	—	Pre–Prim	all	Bray	stage-centroid distance	6	6	1911	0.5440840019292579	0.04236465735180056	0.0004997501249375312	True	frozen v5.3
+Covering soil	—	Pre–Prim	all	Aitchison	stage-centroid distance	6	6	1911	52.728538355462234	27.13831642097853	0.0004997501249375312	True	new Aitchison
+Covering soil	—	Pre–Fruit	all	Bray	stage-centroid distance	6	6	1929	0.737439092835589	0.032715622852288094	0.0004997501249375312	True	frozen v5.3
+Covering soil	—	Pre–Fruit	all	Aitchison	stage-centroid distance	6	6	1929	57.56718964143492	21.368148037250112	0.0004997501249375312	True	new Aitchison
+Tan substrate	C1	Day 0–45	Fungi	Bray	stage-centroid distance	3	3	281	0.8652533174599347	0.019633837475011982	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C1	Day 0–45	Fungi	Aitchison	stage-centroid distance	3	3	281	37.62075824994542	7.699874114906328	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C1	Day 0–90	Fungi	Bray	stage-centroid distance	3	3	306	0.9119845347832335	0.015367260895425235	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C1	Day 0–90	Fungi	Aitchison	stage-centroid distance	3	3	306	40.23596198529002	8.291807038109303	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C1	Day 0–135	Fungi	Bray	stage-centroid distance	3	3	270	0.9213541784180771	0.01249751434907664	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C1	Day 0–135	Fungi	Aitchison	stage-centroid distance	3	3	270	41.717970926871885	7.334532913720995	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C2	Day 0–45	Fungi	Bray	stage-centroid distance	3	3	333	0.7195976862113551	0.02715830696960516	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C2	Day 0–45	Fungi	Aitchison	stage-centroid distance	3	3	333	44.39369969081821	11.566338560296737	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C2	Day 0–90	Fungi	Bray	stage-centroid distance	3	3	315	0.9564070227433658	0.017796641740210624	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C2	Day 0–90	Fungi	Aitchison	stage-centroid distance	3	3	315	49.030223313186546	8.629080199201704	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C2	Day 0–135	Fungi	Bray	stage-centroid distance	3	3	308	0.9735962169942309	0.015170387788760894	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C2	Day 0–135	Fungi	Aitchison	stage-centroid distance	3	3	308	48.30490908726022	8.299157661562385	0.0004997501249375312	True	frozen v5.3
+Tan substrate	NC	Day 45–90	Fungi	Bray	stage-centroid distance	3	3	377	0.8701613440227601	0.0643124937105535	0.0004997501249375312	True	frozen v5.3
+Tan substrate	NC	Day 45–90	Fungi	Aitchison	stage-centroid distance	3	3	377	38.73980576713328	14.320445801765604	0.0004997501249375312	True	frozen v5.3
+Tan substrate	NC	Day 45–135	Fungi	Bray	stage-centroid distance	3	3	319	0.8318144194722925	0.050393331595307525	0.0004997501249375312	True	frozen v5.3
+Tan substrate	NC	Day 45–135	Fungi	Aitchison	stage-centroid distance	3	3	319	34.08696232326237	13.923824429950795	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C1	Day 0–45	all	Bray	stage-centroid distance	3	3	281	0.8652533174599347	0.019608625717476503	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C1	Day 0–45	all	Aitchison	stage-centroid distance	3	3	281	37.62075824994542	7.7103596707049515	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C1	Day 0–90	all	Bray	stage-centroid distance	3	3	306	0.9119845347832335	0.015128131410842696	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C1	Day 0–90	all	Aitchison	stage-centroid distance	3	3	306	40.23596198529002	8.323577258493668	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C1	Day 0–135	all	Bray	stage-centroid distance	3	3	270	0.9213541784180771	0.01254252725285432	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C1	Day 0–135	all	Aitchison	stage-centroid distance	3	3	270	41.717970926871885	7.338303980854259	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C2	Day 0–45	all	Bray	stage-centroid distance	3	3	333	0.7195976862113551	0.026973723392009163	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C2	Day 0–45	all	Aitchison	stage-centroid distance	3	3	333	44.39369969081821	11.585895514664633	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C2	Day 0–90	all	Bray	stage-centroid distance	3	3	315	0.9564070227433658	0.01763307681598596	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C2	Day 0–90	all	Aitchison	stage-centroid distance	3	3	315	49.030223313186546	8.638437594783847	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C2	Day 0–135	all	Bray	stage-centroid distance	3	3	308	0.9735962169942309	0.015132051075451593	0.0004997501249375312	True	frozen v5.3
+Tan substrate	C2	Day 0–135	all	Aitchison	stage-centroid distance	3	3	308	48.30490908726022	8.294499971269348	0.0004997501249375312	True	frozen v5.3
+Tan substrate	NC	Day 45–90	all	Bray	stage-centroid distance	3	3	377	0.8701613440227601	0.06393950215688458	0.0004997501249375312	True	frozen v5.3
+Tan substrate	NC	Day 45–90	all	Aitchison	stage-centroid distance	3	3	377	38.73980576713328	14.33937350980418	0.0004997501249375312	True	frozen v5.3
+Tan substrate	NC	Day 45–135	all	Bray	stage-centroid distance	3	3	319	0.8318144194722925	0.0502687936636281	0.0004997501249375312	True	frozen v5.3
+Tan substrate	NC	Day 45–135	all	Aitchison	stage-centroid distance	3	3	319	34.08696232326237	13.957227780879915	0.0004997501249375312	True	frozen v5.3

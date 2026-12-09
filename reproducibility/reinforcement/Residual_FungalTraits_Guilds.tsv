@@ -1,0 +1,274 @@
+system	unit	stage	guild	n	mean_pct	sd_pct
+Covering soil	cover	Fruit	Other assigned guilds	6	0.043223162949505317	0.034440682647441025
+Covering soil	cover	Fruit	Unassigned / unmapped	6	22.632139326883046	1.7000088540392058
+Covering soil	cover	Fruit	animal_parasite	6	1.4927228527465173	0.34564222494065044
+Covering soil	cover	Fruit	dung_saprotroph	6	0.13794772723078771	0.095260514286797021
+Covering soil	cover	Fruit	foliar_endophyte	6	0.01393899265892058	0.016364711309211952
+Covering soil	cover	Fruit	litter_saprotroph	6	2.7764918899585633	0.29875075803164591
+Covering soil	cover	Fruit	mycoparasite	6	0.49222073285025819	0.16424653116564036
+Covering soil	cover	Fruit	nectar/tap_saprotroph	6	3.3911395629819303	0.28168541448693785
+Covering soil	cover	Fruit	plant_pathogen	6	9.2967973109138367	0.11398878530603065
+Covering soil	cover	Fruit	protistan_parasite	6	0.38852286709831269	0.12818620364345656
+Covering soil	cover	Fruit	soil_saprotroph	6	40.802079278179804	1.6899176917817826
+Covering soil	cover	Fruit	unspecified_saprotroph	6	17.422537067218975	1.0728219976115532
+Covering soil	cover	Fruit	wood_saprotroph	6	1.1102392283295408	0.078041753091802848
+Covering soil	cover	Myc	Other assigned guilds	6	0.056994382538664352	0.050422309615450349
+Covering soil	cover	Myc	Unassigned / unmapped	6	23.252317061660111	1.0889430223282883
+Covering soil	cover	Myc	animal_parasite	6	0.34220419252577122	0.14535759427187278
+Covering soil	cover	Myc	dung_saprotroph	6	0.13102222145511722	0.077966946241238316
+Covering soil	cover	Myc	foliar_endophyte	6	0.015026648801376698	0.023407151344891273
+Covering soil	cover	Myc	litter_saprotroph	6	2.8584011380068524	1.0648777802822431
+Covering soil	cover	Myc	mycoparasite	6	2.6362300964891232	0.34455180355581544
+Covering soil	cover	Myc	nectar/tap_saprotroph	6	6.846400256595186	0.32864784321835561
+Covering soil	cover	Myc	plant_pathogen	6	14.143120785325449	0.70424750276126069
+Covering soil	cover	Myc	protistan_parasite	6	0.0081574385642908132	0.019981562090614281
+Covering soil	cover	Myc	soil_saprotroph	6	45.022692325822284	1.1385888972262781
+Covering soil	cover	Myc	unspecified_saprotroph	6	2.4468105163263201	0.31529961592552186
+Covering soil	cover	Myc	wood_saprotroph	6	2.2406229358894456	0.28532886247595651
+Covering soil	cover	Pre	Other assigned guilds	6	0.60154025175361359	0.062340902133191732
+Covering soil	cover	Pre	Unassigned / unmapped	6	23.931780248412839	0.78818138738600807
+Covering soil	cover	Pre	animal_parasite	6	1.9847607894220147	0.19742171949502318
+Covering soil	cover	Pre	dung_saprotroph	6	0.8799638799664965	0.18254080793583885
+Covering soil	cover	Pre	foliar_endophyte	6	0.2492983057950888	0.072349571105632574
+Covering soil	cover	Pre	litter_saprotroph	6	15.353897414763244	0.5678976238719301
+Covering soil	cover	Pre	mycoparasite	6	0.4841152695888134	0.12543878165239236
+Covering soil	cover	Pre	nectar/tap_saprotroph	6	12.561271766616215	0.54075118912612197
+Covering soil	cover	Pre	plant_pathogen	6	14.536908429888335	0.40575526988824995
+Covering soil	cover	Pre	protistan_parasite	6	0.0036415357855863733	0.0089199045547717036
+Covering soil	cover	Pre	soil_saprotroph	6	12.734822229503598	0.56941840299241275
+Covering soil	cover	Pre	unspecified_saprotroph	6	13.495034483304309	0.75292508428537352
+Covering soil	cover	Pre	wood_saprotroph	6	3.1829653951998513	0.23776850326698906
+Covering soil	cover	Prim	Other assigned guilds	6	0.1082314598528792	0.078465594981044023
+Covering soil	cover	Prim	Unassigned / unmapped	6	17.886140398712257	1.7219618115742608
+Covering soil	cover	Prim	animal_parasite	6	4.3090104769894415	0.43014232307872741
+Covering soil	cover	Prim	dung_saprotroph	6	0.19527266175874569	0.096950500811801926
+Covering soil	cover	Prim	foliar_endophyte	6	0.016212935298948263	0.019085975902199296
+Covering soil	cover	Prim	litter_saprotroph	6	7.6447971390334404	0.55544638111270805
+Covering soil	cover	Prim	mycoparasite	6	1.9411590276381088	0.32070122295176318
+Covering soil	cover	Prim	nectar/tap_saprotroph	6	8.6697386380594992	0.76255053530829542
+Covering soil	cover	Prim	plant_pathogen	6	8.9232596229777474	0.6227555413644954
+Covering soil	cover	Prim	protistan_parasite	6	0.018065448539279445	0.044251130895742348
+Covering soil	cover	Prim	soil_saprotroph	6	11.442744184813115	0.98850981775515334
+Covering soil	cover	Prim	unspecified_saprotroph	6	6.5838561645347999	0.62208267314806442
+Covering soil	cover	Prim	wood_saprotroph	6	32.261511841791737	1.2942899433416346
+Greenhouse soil	GH2	A	Other assigned guilds	3	0	0
+Greenhouse soil	GH2	A	Unassigned / unmapped	3	17.776065770188712	3.5498316180940863
+Greenhouse soil	GH2	A	animal_parasite	3	0.072943137595091176	0.0379501745695471
+Greenhouse soil	GH2	A	dung_saprotroph	3	2.1050769744701268	0.27806267725065903
+Greenhouse soil	GH2	A	foliar_endophyte	3	0.0043088590141330584	0.0074631627351295993
+Greenhouse soil	GH2	A	litter_saprotroph	3	5.4520160709097523	2.0900868553071477
+Greenhouse soil	GH2	A	mycoparasite	3	0.79095825423022881	0.29709093411569149
+Greenhouse soil	GH2	A	nectar/tap_saprotroph	3	0.017681923073943864	0.0088983986200836251
+Greenhouse soil	GH2	A	plant_pathogen	3	13.711126877677946	5.1764935771150578
+Greenhouse soil	GH2	A	protistan_parasite	3	0	0
+Greenhouse soil	GH2	A	soil_saprotroph	3	18.745410841916907	0.78164363676068793
+Greenhouse soil	GH2	A	unspecified_saprotroph	3	31.738294291700601	1.0525223196464337
+Greenhouse soil	GH2	A	wood_saprotroph	3	9.5861169992225523	2.3636727417189891
+Greenhouse soil	GH2	M	Other assigned guilds	3	0.035121731922844575	0.060832624140180563
+Greenhouse soil	GH2	M	Unassigned / unmapped	3	16.969437321677137	5.838967160888255
+Greenhouse soil	GH2	M	animal_parasite	3	0.13353867834539679	0.10771991657134293
+Greenhouse soil	GH2	M	dung_saprotroph	3	0.27744457708621362	0.23506637203495367
+Greenhouse soil	GH2	M	foliar_endophyte	3	0.012132823740856452	0.011121078748196071
+Greenhouse soil	GH2	M	litter_saprotroph	3	16.804584229124227	6.9300353186495194
+Greenhouse soil	GH2	M	mycoparasite	3	18.665834989522811	24.698742035893446
+Greenhouse soil	GH2	M	nectar/tap_saprotroph	3	0.0065606213672394541	0.0063354175059963944
+Greenhouse soil	GH2	M	plant_pathogen	3	10.059354960044891	4.5180251337025821
+Greenhouse soil	GH2	M	protistan_parasite	3	0	0
+Greenhouse soil	GH2	M	soil_saprotroph	3	4.2562005695641609	3.4958179818597612
+Greenhouse soil	GH2	M	unspecified_saprotroph	3	27.424427404302417	30.042571076843576
+Greenhouse soil	GH2	M	wood_saprotroph	3	5.3553620933018058	4.9093979583365348
+Greenhouse soil	GH3	A	Other assigned guilds	3	0.0013408420488066506	0.0023224065534578672
+Greenhouse soil	GH3	A	Unassigned / unmapped	3	18.59575506750733	5.6114521905952932
+Greenhouse soil	GH3	A	animal_parasite	3	0.1170463922072726	0.082594265993403207
+Greenhouse soil	GH3	A	dung_saprotroph	3	1.8788558487931446	0.18842006451318563
+Greenhouse soil	GH3	A	foliar_endophyte	3	0	0
+Greenhouse soil	GH3	A	litter_saprotroph	3	4.1292204312336667	2.3242855839725394
+Greenhouse soil	GH3	A	mycoparasite	3	0.31283872703568411	0.29566535022855561
+Greenhouse soil	GH3	A	nectar/tap_saprotroph	3	0.026835549725226296	0.021150350073470239
+Greenhouse soil	GH3	A	plant_pathogen	3	9.1124928394434619	3.1871483437544392
+Greenhouse soil	GH3	A	protistan_parasite	3	0	0
+Greenhouse soil	GH3	A	soil_saprotroph	3	38.606730066578216	3.7359490658235792
+Greenhouse soil	GH3	A	unspecified_saprotroph	3	22.507556935278686	3.5621965370416753
+Greenhouse soil	GH3	A	wood_saprotroph	3	4.7113273001485032	1.6505469616210446
+Greenhouse soil	GH3	M	Other assigned guilds	3	0.074407230320317694	0.065151885070209942
+Greenhouse soil	GH3	M	Unassigned / unmapped	3	19.867580889479232	10.049900915840233
+Greenhouse soil	GH3	M	animal_parasite	3	0.28183684136236986	0.22663371435171756
+Greenhouse soil	GH3	M	dung_saprotroph	3	0.43640620677481129	0.41400547350330941
+Greenhouse soil	GH3	M	foliar_endophyte	3	0	0
+Greenhouse soil	GH3	M	litter_saprotroph	3	5.5917047019762114	3.1584872902276495
+Greenhouse soil	GH3	M	mycoparasite	3	2.575717237207686	3.7666363138789385
+Greenhouse soil	GH3	M	nectar/tap_saprotroph	3	0	0
+Greenhouse soil	GH3	M	plant_pathogen	3	28.672974364369267	9.569546044684266
+Greenhouse soil	GH3	M	protistan_parasite	3	0	0
+Greenhouse soil	GH3	M	soil_saprotroph	3	23.594470551405688	8.4807014438234596
+Greenhouse soil	GH3	M	unspecified_saprotroph	3	14.465239989475185	5.6022475928983004
+Greenhouse soil	GH3	M	wood_saprotroph	3	4.4396619876292354	2.3652736370078249
+Greenhouse soil	GH4	A	Other assigned guilds	3	0.49754488190915258	0.031518625807882554
+Greenhouse soil	GH4	A	Unassigned / unmapped	3	25.288418142296525	5.1559989577582259
+Greenhouse soil	GH4	A	animal_parasite	3	0.66476801971640553	0.54555286062701047
+Greenhouse soil	GH4	A	dung_saprotroph	3	13.342260849480128	4.8506723533990064
+Greenhouse soil	GH4	A	foliar_endophyte	3	1.4395429072938939	0.50056440589118345
+Greenhouse soil	GH4	A	litter_saprotroph	3	8.4960462454775492	0.32071091745452723
+Greenhouse soil	GH4	A	mycoparasite	3	1.8903615186678888	0.44184185555419753
+Greenhouse soil	GH4	A	nectar/tap_saprotroph	3	0.0086280346415590851	0.014944194368644661
+Greenhouse soil	GH4	A	plant_pathogen	3	7.7246854158151903	0.95585862815988232
+Greenhouse soil	GH4	A	protistan_parasite	3	0	0
+Greenhouse soil	GH4	A	soil_saprotroph	3	24.826654647563455	4.1621046805129458
+Greenhouse soil	GH4	A	unspecified_saprotroph	3	4.0819735308066356	0.26476673308737009
+Greenhouse soil	GH4	A	wood_saprotroph	3	11.739115806331617	2.7640391379587985
+Greenhouse soil	GH4	M	Other assigned guilds	3	0.45115947747770618	0.54564769092124643
+Greenhouse soil	GH4	M	Unassigned / unmapped	3	22.373383456400504	6.1038976701641108
+Greenhouse soil	GH4	M	animal_parasite	3	2.7428140251514006	2.6700211449415421
+Greenhouse soil	GH4	M	dung_saprotroph	3	0.59760137141474901	0.37333667476790838
+Greenhouse soil	GH4	M	foliar_endophyte	3	0.49242188733146125	0.26220312023823122
+Greenhouse soil	GH4	M	litter_saprotroph	3	5.0713023267306054	1.3250649294265071
+Greenhouse soil	GH4	M	mycoparasite	3	2.8921684565214298	1.7292755868229699
+Greenhouse soil	GH4	M	nectar/tap_saprotroph	3	0.028149428358961361	0.0043264592509574913
+Greenhouse soil	GH4	M	plant_pathogen	3	13.591534537271047	5.2194258371610376
+Greenhouse soil	GH4	M	protistan_parasite	3	0	0
+Greenhouse soil	GH4	M	soil_saprotroph	3	28.109886133889621	7.1948981348373149
+Greenhouse soil	GH4	M	unspecified_saprotroph	3	7.8001500457085227	3.6892541531139926
+Greenhouse soil	GH4	M	wood_saprotroph	3	15.849428853743996	9.8116708674565043
+Tan substrate	C1	0	Other assigned guilds	3	0	0
+Tan substrate	C1	0	Unassigned / unmapped	3	79.899851284406353	2.9770468581451568
+Tan substrate	C1	0	animal_parasite	3	7.108210930312822	1.0504182810496077
+Tan substrate	C1	0	dung_saprotroph	3	0.20595612039527778	0.035466927680637902
+Tan substrate	C1	0	foliar_endophyte	3	0.9025468670470872	0.19616812778563292
+Tan substrate	C1	0	litter_saprotroph	3	0.38512663475852466	0.078265559652551608
+Tan substrate	C1	0	mycoparasite	3	0.16405506383464954	0.027514123716868091
+Tan substrate	C1	0	nectar/tap_saprotroph	3	0.0062710528201820395	0.010861782101503388
+Tan substrate	C1	0	plant_pathogen	3	0.18558464857111234	0.024203812804436273
+Tan substrate	C1	0	protistan_parasite	3	0	0
+Tan substrate	C1	0	soil_saprotroph	3	8.7262320720601245	1.1514102143188136
+Tan substrate	C1	0	unspecified_saprotroph	3	2.4102879207636936	0.66690279123371876
+Tan substrate	C1	0	wood_saprotroph	3	0.005877405030167958	0.0054451182622231491
+Tan substrate	C1	45	Other assigned guilds	3	0.33929191796906616	0.23860075411803808
+Tan substrate	C1	45	Unassigned / unmapped	3	57.996779477264177	9.2001551339774537
+Tan substrate	C1	45	animal_parasite	3	2.2349671415212202	0.47076597185354496
+Tan substrate	C1	45	dung_saprotroph	3	5.7589646107900805	2.6835310967771648
+Tan substrate	C1	45	foliar_endophyte	3	3.9039007809951407	0.93447011627217458
+Tan substrate	C1	45	litter_saprotroph	3	2.2773466350719294	0.75447631751071476
+Tan substrate	C1	45	mycoparasite	3	1.1867216445290796	0.071900290913878506
+Tan substrate	C1	45	nectar/tap_saprotroph	3	0.074294265086938135	0.06438778691970358
+Tan substrate	C1	45	plant_pathogen	3	13.4809523459407	6.5389763664976108
+Tan substrate	C1	45	protistan_parasite	3	0	0
+Tan substrate	C1	45	soil_saprotroph	3	5.1623338355187398	1.6502752694998841
+Tan substrate	C1	45	unspecified_saprotroph	3	7.5531798969600592	2.3715505666612682
+Tan substrate	C1	45	wood_saprotroph	3	0.031267448352875489	0.054156809170216147
+Tan substrate	C1	90	Other assigned guilds	3	0.13230328156397289	0.048765044048100406
+Tan substrate	C1	90	Unassigned / unmapped	3	22.929517591342165	10.604441941225909
+Tan substrate	C1	90	animal_parasite	3	0.54719955603405701	0.03022131025494976
+Tan substrate	C1	90	dung_saprotroph	3	1.330646966633598	0.11073458880167555
+Tan substrate	C1	90	foliar_endophyte	3	1.7762626543610753	0.41389245533654262
+Tan substrate	C1	90	litter_saprotroph	3	0.43177848411026704	0.05305139346791795
+Tan substrate	C1	90	mycoparasite	3	0.42013352745606847	0.24671737206171762
+Tan substrate	C1	90	nectar/tap_saprotroph	3	0	0
+Tan substrate	C1	90	plant_pathogen	3	3.7096996654914136	0.25374016453261394
+Tan substrate	C1	90	protistan_parasite	3	2.5775054917101272	1.0450364825854321
+Tan substrate	C1	90	soil_saprotroph	3	2.5922317149989507	0.51580062447336039
+Tan substrate	C1	90	unspecified_saprotroph	3	63.370648553166973	10.344673978226027
+Tan substrate	C1	90	wood_saprotroph	3	0.18207251313133996	0.067285456004568339
+Tan substrate	C1	135	Other assigned guilds	3	0.019113009158879365	0.018896293850234388
+Tan substrate	C1	135	Unassigned / unmapped	3	11.856265493174037	1.7651476792161844
+Tan substrate	C1	135	animal_parasite	3	0.2470605202938739	0.055705068336914063
+Tan substrate	C1	135	dung_saprotroph	3	1.2785601539297298	0.68039323817193698
+Tan substrate	C1	135	foliar_endophyte	3	0.6811778681793329	0.23434187085696231
+Tan substrate	C1	135	litter_saprotroph	3	0.29113880116549851	0.11835359842670048
+Tan substrate	C1	135	mycoparasite	3	0.07386672574997323	0.029495627851473392
+Tan substrate	C1	135	nectar/tap_saprotroph	3	0	0
+Tan substrate	C1	135	plant_pathogen	3	7.6074308065993108	2.2875216123077369
+Tan substrate	C1	135	protistan_parasite	3	1.5819091409487147	0.65000047820482398
+Tan substrate	C1	135	soil_saprotroph	3	3.1650021413431695	0.56324405512501741
+Tan substrate	C1	135	unspecified_saprotroph	3	73.198475339457488	4.1453976703087454
+Tan substrate	C1	135	wood_saprotroph	3	0	0
+Tan substrate	C2	0	Other assigned guilds	3	0.021048520697647621	0.011205984502299433
+Tan substrate	C2	0	Unassigned / unmapped	3	8.067846369345828	0.48489222666297488
+Tan substrate	C2	0	animal_parasite	3	0.60964930621378122	0.11514797624866059
+Tan substrate	C2	0	dung_saprotroph	3	0.34185026100001714	0.16439714856121243
+Tan substrate	C2	0	foliar_endophyte	3	4.1331022271527438	0.54415082732973752
+Tan substrate	C2	0	litter_saprotroph	3	6.9769913872452909	0.16068081257370834
+Tan substrate	C2	0	mycoparasite	3	0.42556845594657483	0.055740109929732086
+Tan substrate	C2	0	nectar/tap_saprotroph	3	0.021013733314997316	0.011743725017850993
+Tan substrate	C2	0	plant_pathogen	3	0.62021318015963722	0.096940990605071595
+Tan substrate	C2	0	protistan_parasite	3	0	0
+Tan substrate	C2	0	soil_saprotroph	3	77.130481821774026	0.64940823104792134
+Tan substrate	C2	0	unspecified_saprotroph	3	1.1128390507281702	0.23772779417390022
+Tan substrate	C2	0	wood_saprotroph	3	0.53939568642127711	0.28787685396704366
+Tan substrate	C2	45	Other assigned guilds	3	0.059650138645027252	0.053366906839769745
+Tan substrate	C2	45	Unassigned / unmapped	3	24.806735879776767	5.5740623664089783
+Tan substrate	C2	45	animal_parasite	3	0.20510320497154969	0.17765586217953258
+Tan substrate	C2	45	dung_saprotroph	3	0.5302784154784238	0.30107438882465171
+Tan substrate	C2	45	foliar_endophyte	3	9.6542698638713578	2.6151422310884889
+Tan substrate	C2	45	litter_saprotroph	3	4.2257715839097552	1.1482640230921868
+Tan substrate	C2	45	mycoparasite	3	1.0003809121251177	0.35786393632969099
+Tan substrate	C2	45	nectar/tap_saprotroph	3	0.020574015019030962	0.035635239328646789
+Tan substrate	C2	45	plant_pathogen	3	6.3316452239609697	1.5432671909993296
+Tan substrate	C2	45	protistan_parasite	3	0.0230361667818475	0.039899811277790305
+Tan substrate	C2	45	soil_saprotroph	3	24.286170280862393	2.2707316584821839
+Tan substrate	C2	45	unspecified_saprotroph	3	27.736798683588137	4.7802369026513318
+Tan substrate	C2	45	wood_saprotroph	3	1.1195856310096171	0.54181749061435391
+Tan substrate	C2	90	Other assigned guilds	3	0.0039745627980922096	0.0068841447041688283
+Tan substrate	C2	90	Unassigned / unmapped	3	4.8223227962523287	0.82404096316983355
+Tan substrate	C2	90	animal_parasite	3	0	0
+Tan substrate	C2	90	dung_saprotroph	3	53.437650745962856	6.704525855142081
+Tan substrate	C2	90	foliar_endophyte	3	1.4902618507110852	0.33818404067280872
+Tan substrate	C2	90	litter_saprotroph	3	0.24644113968704459	0.045414111515312917
+Tan substrate	C2	90	mycoparasite	3	0.37743098198681463	0.19544545548652073
+Tan substrate	C2	90	nectar/tap_saprotroph	3	0.0057503486148847774	0.009959895962213753
+Tan substrate	C2	90	plant_pathogen	3	0.35752502992854379	0.19040220126622912
+Tan substrate	C2	90	protistan_parasite	3	0.93073934349667409	0.15408333282866918
+Tan substrate	C2	90	soil_saprotroph	3	6.8888273842455616	2.3578583067997112
+Tan substrate	C2	90	unspecified_saprotroph	3	31.436200642008682	6.0684231564055793
+Tan substrate	C2	90	wood_saprotroph	3	0.0028751743074423887	0.0049799479811068765
+Tan substrate	C2	135	Other assigned guilds	3	0	0
+Tan substrate	C2	135	Unassigned / unmapped	3	4.1205969152959723	0.69193756855900956
+Tan substrate	C2	135	animal_parasite	3	0.0029133709158181476	0.0050461064474905028
+Tan substrate	C2	135	dung_saprotroph	3	28.507063298958823	5.4317973113693059
+Tan substrate	C2	135	foliar_endophyte	3	0.88777045152673617	0.17191652341556848
+Tan substrate	C2	135	litter_saprotroph	3	0.079063226488262126	0.0041540339208478707
+Tan substrate	C2	135	mycoparasite	3	0.86565286242294448	0.259178663202906
+Tan substrate	C2	135	nectar/tap_saprotroph	3	0	0
+Tan substrate	C2	135	plant_pathogen	3	0.35366348457264057	0.069954316891568114
+Tan substrate	C2	135	protistan_parasite	3	0.19583636969263815	0.051625123370086456
+Tan substrate	C2	135	soil_saprotroph	3	11.037187796086505	1.6299457905389292
+Tan substrate	C2	135	unspecified_saprotroph	3	53.950252224039666	3.848883172299927
+Tan substrate	C2	135	wood_saprotroph	3	0	0
+Tan substrate	NC	45	Other assigned guilds	3	0.35871204299864229	0.31436140745278357
+Tan substrate	NC	45	Unassigned / unmapped	3	24.328746974307844	1.8217876108387012
+Tan substrate	NC	45	animal_parasite	3	0.068965517241379309	0.11945177983233636
+Tan substrate	NC	45	dung_saprotroph	3	0	0
+Tan substrate	NC	45	foliar_endophyte	3	0.022988505747126436	0.039817259944112122
+Tan substrate	NC	45	litter_saprotroph	3	5.497065579111041	1.1334469559757268
+Tan substrate	NC	45	mycoparasite	3	0.76976864854079807	0.47299056979849252
+Tan substrate	NC	45	nectar/tap_saprotroph	3	0.16613804561244527	0.28775953607095078
+Tan substrate	NC	45	plant_pathogen	3	2.5584486486359443	0.58469757262167843
+Tan substrate	NC	45	protistan_parasite	3	0	0
+Tan substrate	NC	45	soil_saprotroph	3	1.6181370734093328	0.70777377366840366
+Tan substrate	NC	45	unspecified_saprotroph	3	64.427120918418439	3.4306693045272505
+Tan substrate	NC	45	wood_saprotroph	3	0.18390804597701149	0.31853807955289698
+Tan substrate	NC	90	Other assigned guilds	3	1.0788725678174664	0.82061877546833784
+Tan substrate	NC	90	Unassigned / unmapped	3	37.438335833749278	2.8106111399050153
+Tan substrate	NC	90	animal_parasite	3	0.15746420850555978	0.058239627294928431
+Tan substrate	NC	90	dung_saprotroph	3	0.010414245560450241	0.012249185727988166
+Tan substrate	NC	90	foliar_endophyte	3	2.5452736301872267	0.83961553789189669
+Tan substrate	NC	90	litter_saprotroph	3	7.1105627584068962	0.63645724883140686
+Tan substrate	NC	90	mycoparasite	3	5.642996071625344	2.8019847831462368
+Tan substrate	NC	90	nectar/tap_saprotroph	3	0.085231755524704356	0.06516798416857468
+Tan substrate	NC	90	plant_pathogen	3	14.880036009822698	1.5343730835221596
+Tan substrate	NC	90	protistan_parasite	3	7.3952279616460244	3.7010894030803536
+Tan substrate	NC	90	soil_saprotroph	3	5.2923715709501158	0.42951377679487668
+Tan substrate	NC	90	unspecified_saprotroph	3	18.107132781842203	1.3604262301321326
+Tan substrate	NC	90	wood_saprotroph	3	0.25608060436203178	0.048454363703949135
+Tan substrate	NC	135	Other assigned guilds	3	0.18303362707192139	0.10394399197421444
+Tan substrate	NC	135	Unassigned / unmapped	3	21.15703364026864	4.4476449476816367
+Tan substrate	NC	135	animal_parasite	3	0.29033664520627345	0.15770760142008491
+Tan substrate	NC	135	dung_saprotroph	3	0.012263618748620343	0.021241210757264692
+Tan substrate	NC	135	foliar_endophyte	3	2.197415727168043	0.11747563370941783
+Tan substrate	NC	135	litter_saprotroph	3	3.2517230999343254	0.6345773888587769
+Tan substrate	NC	135	mycoparasite	3	0.042927059286773435	0.014718353092769408
+Tan substrate	NC	135	nectar/tap_saprotroph	3	0.025123892671320629	0.023270626083920252
+Tan substrate	NC	135	plant_pathogen	3	8.3956149796058295	0.72138933895034862
+Tan substrate	NC	135	protistan_parasite	3	3.346737907810974	1.5942036072819332
+Tan substrate	NC	135	soil_saprotroph	3	3.142860470659373	1.283488272476035
+Tan substrate	NC	135	unspecified_saprotroph	3	57.725840381861133	5.6955054431573426
+Tan substrate	NC	135	wood_saprotroph	3	0.22908894970677984	0.11849458435423688

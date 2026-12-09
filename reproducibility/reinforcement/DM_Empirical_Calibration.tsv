@@ -1,0 +1,18 @@
+system	group	libraries	effective_vif	interpretation
+Greenhouse soil	('A',)	9	795.8317652141983	observed replicate heterogeneity; aggregate biological/technical
+Greenhouse soil	('M',)	9	965.21507336339209	observed replicate heterogeneity; aggregate biological/technical
+Covering soil	('cover', 'Fruit')	6	124.27814762597937	observed replicate heterogeneity; aggregate biological/technical
+Covering soil	('cover', 'Myc')	6	62.688618587560462	observed replicate heterogeneity; aggregate biological/technical
+Covering soil	('cover', 'Pre')	6	163.37135306435249	observed replicate heterogeneity; aggregate biological/technical
+Covering soil	('cover', 'Prim')	6	25.759868395452948	observed replicate heterogeneity; aggregate biological/technical
+Tan substrate	('C1', 0)	3	1696.4038494605659	observed replicate heterogeneity; aggregate biological/technical
+Tan substrate	('C1', 45)	3	322.41611254985224	observed replicate heterogeneity; aggregate biological/technical
+Tan substrate	('C1', 90)	3	596.28128425511716	observed replicate heterogeneity; aggregate biological/technical
+Tan substrate	('C1', 135)	3	261.7018061880438	observed replicate heterogeneity; aggregate biological/technical
+Tan substrate	('C2', 0)	3	93.419736459579013	observed replicate heterogeneity; aggregate biological/technical
+Tan substrate	('C2', 45)	3	54.085918294450479	observed replicate heterogeneity; aggregate biological/technical
+Tan substrate	('C2', 90)	3	526.70309776897341	observed replicate heterogeneity; aggregate biological/technical
+Tan substrate	('C2', 135)	3	347.00830483952058	observed replicate heterogeneity; aggregate biological/technical
+Tan substrate	('NC', 45)	3	15.135893939807341	observed replicate heterogeneity; aggregate biological/technical
+Tan substrate	('NC', 90)	3	331.94924489342355	observed replicate heterogeneity; aggregate biological/technical
+Tan substrate	('NC', 135)	3	477.81246075307467	observed replicate heterogeneity; aggregate biological/technical

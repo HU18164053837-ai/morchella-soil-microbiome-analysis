@@ -1,0 +1,188 @@
+system	treatment	stage	genus	percent	libraries
+Greenhouse		M	Morchella	29.895006722535378	9
+Greenhouse		M	Mortierella	2.414890692657673	9
+Greenhouse		M	Botryotrichum	2.2487743668221842	9
+Greenhouse		M	Humicola	5.944484520710547	9
+Greenhouse		M	Furcasterigmium	1.0007928572414233	9
+Greenhouse		M	Trichomonascus	0.0	9
+Greenhouse		M	Aspergillus	1.54737676294522	9
+Greenhouse		M	Neocucurbitaria	0.12040165144384332	9
+Greenhouse		M	Microascaceae_gen_Incertae_sedis	0.001157970309641111	9
+Greenhouse		M	Unclassified	1.574345964249831	9
+Greenhouse		M	Others	55.25276849108377	9
+Greenhouse		A	Morchella	0.0	9
+Greenhouse		A	Mortierella	15.457647676986921	9
+Greenhouse		A	Botryotrichum	15.259239004259872	9
+Greenhouse		A	Humicola	5.7258455939754045	9
+Greenhouse		A	Furcasterigmium	1.0021818484366725	9
+Greenhouse		A	Trichomonascus	0.0	9
+Greenhouse		A	Aspergillus	2.462289358786834	9
+Greenhouse		A	Neocucurbitaria	0.0015949917259799999	9
+Greenhouse		A	Microascaceae_gen_Incertae_sedis	0.0	9
+Greenhouse		A	Unclassified	2.402303989525663	9
+Greenhouse		A	Others	57.688897536302086	9
+Covering soil		ACK	Morchella	0.009578260780288332	6
+Covering soil		ACK	Mortierella	0.04645183569637	6
+Covering soil		ACK	Botryotrichum	0.0	6
+Covering soil		ACK	Humicola	0.27564450831699666	6
+Covering soil		ACK	Furcasterigmium	7.667299258853088	6
+Covering soil		ACK	Trichomonascus	12.528637351410934	6
+Covering soil		ACK	Aspergillus	6.412244333472848	6
+Covering soil		ACK	Neocucurbitaria	1.3537791990627999	6
+Covering soil		ACK	Microascaceae_gen_Incertae_sedis	0.0	6
+Covering soil		ACK	Unclassified	16.07125641105074	6
+Covering soil		ACK	Others	55.63510884135513	6
+Covering soil		AM	Morchella	55.19171967326149	6
+Covering soil		AM	Mortierella	0.8466363093241916	6
+Covering soil		AM	Botryotrichum	0.0	6
+Covering soil		AM	Humicola	0.003358280560351667	6
+Covering soil		AM	Furcasterigmium	18.4684082408635	6
+Covering soil		AM	Trichomonascus	3.066048709960345	6
+Covering soil		AM	Aspergillus	0.4856731208014066	6
+Covering soil		AM	Neocucurbitaria	0.014733255798443333	6
+Covering soil		AM	Microascaceae_gen_Incertae_sedis	0.0	6
+Covering soil		AM	Unclassified	5.599696277577342	6
+Covering soil		AM	Others	16.32372613185269	6
+Covering soil		AP	Morchella	85.51348158605747	6
+Covering soil		AP	Mortierella	0.004564646810451666	6
+Covering soil		AP	Botryotrichum	0.0	6
+Covering soil		AP	Humicola	0.010788586826001667	6
+Covering soil		AP	Furcasterigmium	1.2501686279395166	6
+Covering soil		AP	Trichomonascus	1.2574170635764417	6
+Covering soil		AP	Aspergillus	0.5100141310241717	6
+Covering soil		AP	Neocucurbitaria	0.013584754550108338	6
+Covering soil		AP	Microascaceae_gen_Incertae_sedis	0.0	6
+Covering soil		AP	Unclassified	1.96521403295505	6
+Covering soil		AP	Others	9.474766570260533	6
+Covering soil		AS	Morchella	51.51088813755374	6
+Covering soil		AS	Mortierella	1.27595461269524	6
+Covering soil		AS	Botryotrichum	0.0	6
+Covering soil		AS	Humicola	0.021166944653811668	6
+Covering soil		AS	Furcasterigmium	16.56030709765656	6
+Covering soil		AS	Trichomonascus	1.6535632471196766	6
+Covering soil		AS	Aspergillus	6.658539234286541	6
+Covering soil		AS	Neocucurbitaria	0.00660761644772	6
+Covering soil		AS	Microascaceae_gen_Incertae_sedis	0.0	6
+Covering soil		AS	Unclassified	7.845703844809755	6
+Covering soil		AS	Others	14.467269264776697	6
+Tan substrate	C1	0	Morchella	0.018893549774496664	3
+Tan substrate	C1	0	Mortierella	0.0	3
+Tan substrate	C1	0	Botryotrichum	0.12318408665395333	3
+Tan substrate	C1	0	Humicola	0.0	3
+Tan substrate	C1	0	Furcasterigmium	0.0	3
+Tan substrate	C1	0	Trichomonascus	0.004477879276373333	3
+Tan substrate	C1	0	Aspergillus	1.3301211846447434	3
+Tan substrate	C1	0	Neocucurbitaria	0.0	3
+Tan substrate	C1	0	Microascaceae_gen_Incertae_sedis	77.7301825429597	3
+Tan substrate	C1	0	Unclassified	2.1367696926905566	3
+Tan substrate	C1	0	Others	18.65637106400003	3
+Tan substrate	C1	45	Morchella	64.9152998373186	3
+Tan substrate	C1	45	Mortierella	0.0	3
+Tan substrate	C1	45	Botryotrichum	1.0836605717067966	3
+Tan substrate	C1	45	Humicola	0.0	3
+Tan substrate	C1	45	Furcasterigmium	0.0	3
+Tan substrate	C1	45	Trichomonascus	0.0	3
+Tan substrate	C1	45	Aspergillus	0.73927912291105	3
+Tan substrate	C1	45	Neocucurbitaria	0.40920310876985	3
+Tan substrate	C1	45	Microascaceae_gen_Incertae_sedis	1.7151902691995302	3
+Tan substrate	C1	45	Unclassified	18.91512865688153	3
+Tan substrate	C1	45	Others	12.22223843321245	3
+Tan substrate	C1	90	Morchella	39.99393218676667	3
+Tan substrate	C1	90	Mortierella	0.0	3
+Tan substrate	C1	90	Botryotrichum	37.54011051016421	3
+Tan substrate	C1	90	Humicola	0.08156934200618667	3
+Tan substrate	C1	90	Furcasterigmium	0.19699778599242332	3
+Tan substrate	C1	90	Trichomonascus	0.0	3
+Tan substrate	C1	90	Aspergillus	0.20907453316335667	3
+Tan substrate	C1	90	Neocucurbitaria	0.19004061798622002	3
+Tan substrate	C1	90	Microascaceae_gen_Incertae_sedis	3.3889691445844106	3
+Tan substrate	C1	90	Unclassified	10.165544450225942	3
+Tan substrate	C1	90	Others	8.233761429110352	3
+Tan substrate	C1	135	Morchella	5.038631949468766	3
+Tan substrate	C1	135	Mortierella	0.21391097466087997	3
+Tan substrate	C1	135	Botryotrichum	68.19639023679733	3
+Tan substrate	C1	135	Humicola	0.0	3
+Tan substrate	C1	135	Furcasterigmium	1.2521159014097132	3
+Tan substrate	C1	135	Trichomonascus	0.0	3
+Tan substrate	C1	135	Aspergillus	0.17644455901040001	3
+Tan substrate	C1	135	Neocucurbitaria	0.8459761214144567	3
+Tan substrate	C1	135	Microascaceae_gen_Incertae_sedis	5.42455531723382	3
+Tan substrate	C1	135	Unclassified	5.383311535808663	3
+Tan substrate	C1	135	Others	13.468663404195786	3
+Tan substrate	C2	0	Morchella	0.033764437966349994	3
+Tan substrate	C2	0	Mortierella	0.010613919006668866	3
+Tan substrate	C2	0	Botryotrichum	0.02393319426409667	3
+Tan substrate	C2	0	Humicola	0.0	3
+Tan substrate	C2	0	Furcasterigmium	0.0	3
+Tan substrate	C2	0	Trichomonascus	0.0	3
+Tan substrate	C2	0	Aspergillus	0.5432128357726467	3
+Tan substrate	C2	0	Neocucurbitaria	0.0	3
+Tan substrate	C2	0	Microascaceae_gen_Incertae_sedis	0.12040640349396334	3
+Tan substrate	C2	0	Unclassified	7.867465196922756	3
+Tan substrate	C2	0	Others	91.40060401257327	3
+Tan substrate	C2	45	Morchella	79.73464633334694	3
+Tan substrate	C2	45	Mortierella	0.0	3
+Tan substrate	C2	45	Botryotrichum	0.017658039453103333	3
+Tan substrate	C2	45	Humicola	0.21065279400335335	3
+Tan substrate	C2	45	Furcasterigmium	0.004927413046556667	3
+Tan substrate	C2	45	Trichomonascus	0.0	3
+Tan substrate	C2	45	Aspergillus	3.4060617216955906	3
+Tan substrate	C2	45	Neocucurbitaria	2.139145287017887	3
+Tan substrate	C2	45	Microascaceae_gen_Incertae_sedis	0.0	3
+Tan substrate	C2	45	Unclassified	5.019754838838957	3
+Tan substrate	C2	45	Others	9.467153572597416	3
+Tan substrate	C2	90	Morchella	37.0736916292442	3
+Tan substrate	C2	90	Mortierella	0.0	3
+Tan substrate	C2	90	Botryotrichum	11.185240112531014	3
+Tan substrate	C2	90	Humicola	0.0	3
+Tan substrate	C2	90	Furcasterigmium	0.0	3
+Tan substrate	C2	90	Trichomonascus	0.0	3
+Tan substrate	C2	90	Aspergillus	0.018462241481843333	3
+Tan substrate	C2	90	Neocucurbitaria	7.948895779660163	3
+Tan substrate	C2	90	Microascaceae_gen_Incertae_sedis	0.0	3
+Tan substrate	C2	90	Unclassified	3.013851131270853	3
+Tan substrate	C2	90	Others	40.75985910581181	3
+Tan substrate	C2	135	Morchella	8.269340086623195	3
+Tan substrate	C2	135	Mortierella	0.0	3
+Tan substrate	C2	135	Botryotrichum	19.35778838365809	3
+Tan substrate	C2	135	Humicola	0.0	3
+Tan substrate	C2	135	Furcasterigmium	0.0	3
+Tan substrate	C2	135	Trichomonascus	0.0	3
+Tan substrate	C2	135	Aspergillus	0.03768576604544333	3
+Tan substrate	C2	135	Neocucurbitaria	30.015029239543818	3
+Tan substrate	C2	135	Microascaceae_gen_Incertae_sedis	0.0	3
+Tan substrate	C2	135	Unclassified	3.7274078033260096	3
+Tan substrate	C2	135	Others	38.5927487208033	3
+Tan substrate	NC	45	Morchella	93.31570913869982	3
+Tan substrate	NC	45	Mortierella	0.0018871307121087744	3
+Tan substrate	NC	45	Botryotrichum	0.0	3
+Tan substrate	NC	45	Humicola	0.009435653560543334	3
+Tan substrate	NC	45	Furcasterigmium	0.0	3
+Tan substrate	NC	45	Trichomonascus	0.0	3
+Tan substrate	NC	45	Aspergillus	3.9329908570937233	3
+Tan substrate	NC	45	Neocucurbitaria	0.37244074255324333	3
+Tan substrate	NC	45	Microascaceae_gen_Incertae_sedis	0.0	3
+Tan substrate	NC	45	Unclassified	1.6151034365254267	3
+Tan substrate	NC	45	Others	0.7524330408550617	3
+Tan substrate	NC	90	Morchella	15.979116302576923	3
+Tan substrate	NC	90	Mortierella	0.008966506649006667	3
+Tan substrate	NC	90	Botryotrichum	0.03310710147326334	3
+Tan substrate	NC	90	Humicola	0.031426623904436665	3
+Tan substrate	NC	90	Furcasterigmium	1.22530868354595	3
+Tan substrate	NC	90	Trichomonascus	0.0	3
+Tan substrate	NC	90	Aspergillus	0.9524318819315333	3
+Tan substrate	NC	90	Neocucurbitaria	14.06098701687635	3
+Tan substrate	NC	90	Microascaceae_gen_Incertae_sedis	0.018321729571270002	3
+Tan substrate	NC	90	Unclassified	28.91447289037354	3
+Tan substrate	NC	90	Others	38.7758612630974	3
+Tan substrate	NC	135	Morchella	32.34290773361273	3
+Tan substrate	NC	135	Mortierella	1.5676721678660033	3
+Tan substrate	NC	135	Botryotrichum	0.004387779407523333	3
+Tan substrate	NC	135	Humicola	0.03529135687289667	3
+Tan substrate	NC	135	Furcasterigmium	0.13435966795265333	3
+Tan substrate	NC	135	Trichomonascus	0.0	3
+Tan substrate	NC	135	Aspergillus	5.791768921623813	3
+Tan substrate	NC	135	Neocucurbitaria	33.54069616804296	3
+Tan substrate	NC	135	Microascaceae_gen_Incertae_sedis	0.0081487331854	3
+Tan substrate	NC	135	Unclassified	8.374831862946182	3
+Tan substrate	NC	135	Others	18.19993560848957	3

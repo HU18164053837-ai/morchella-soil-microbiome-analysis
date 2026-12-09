@@ -1,0 +1,8 @@
+study	marker	feature_set	treatment	contrast	genus	historical_candidate	pseudocount	mean_base	mean_follow	CLR_delta	inference
+Tan2021	ITS1	Fungi	OF1	0_to_135	Botryotrichum	True	0.5	0.0012318408665395	0.6819639023679732	5.534453488455892	descriptive_only
+Tan2021	ITS1	Fungi	NF	45_to_135	Neocucurbitaria	False	0.5	0.0037244074255324	0.3354069616804296	2.8644529971304653	descriptive_only
+Tan2021	ITS1	Fungi	OF2	0_to_135	Neocucurbitaria	False	0.5	0.0	0.3001502923954381	10.806874519555851	descriptive_only
+Tan2021	ITS1	Fungi	OF2	0_to_135	Enterocarpus	False	0.5	0.000928239464143	0.2559701656925436	6.4397902232640405	descriptive_only
+Tan2021	ITS1	Fungi	OF2	0_to_135	Botryotrichum	True	0.5	0.0002393319426409	0.1935778838365809	8.096835769896796	descriptive_only
+Tan2021	ITS1	Fungi	OF1	0_to_135	Neocucurbitaria	False	0.5	0.0	0.0084597612141446	5.632029872561771	descriptive_only
+Tan2021	ITS1	Fungi	OF1	0_to_135	Enterocarpus	False	0.5	0.0002223034502835	0.0056772437834695	3.0656651305199936	descriptive_only

@@ -1,0 +1,76 @@
+system	material	marker	branch	treatment	stage	sample	effective_depth	Morchella_reads	fraction	any_detected	robust_detected	percent	paired_position
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		A	A2-1	26328	0	0.0	False	False	0.0	2-1
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		A	A2-2	24386	0	0.0	False	False	0.0	2-2
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		A	A2-3	23208	0	0.0	False	False	0.0	2-3
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		A	A3-1	24860	0	0.0	False	False	0.0	3-1
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		A	A3-2	16718	0	0.0	False	False	0.0	3-2
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		A	A3-3	22853	0	0.0	False	False	0.0	3-3
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		A	A4-1	30907	0	0.0	False	False	0.0	4-1
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		A	A4-2	28662	0	0.0	False	False	0.0	4-2
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		A	A4-3	27865	0	0.0	False	False	0.0	4-3
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		M	M2-1	35405	11678	0.3298404180200536	True	True	32.98404180200536	2-1
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		M	M2-2	30284	309	0.0102034077400607	True	True	1.02034077400607	2-2
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		M	M2-3	28893	476	0.0164745786176582	True	True	1.64745786176582	2-3
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		M	M3-1	32410	25547	0.7882443690219069	True	True	78.82443690219068	3-1
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		M	M3-2	18318	15377	0.8394475379408233	True	True	83.94475379408233	3-2
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		M	M3-3	30712	21638	0.7045454545454546	True	True	70.45454545454545	3-3
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		M	M4-1	26740	37	0.0013836948391922	True	True	0.13836948391922	4-1
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		M	M4-2	34466	1	2.901410085301457e-05	True	False	0.0029014100853014	4-2
+Greenhouse	greenhouse_soil	full_length_ITS	Fungi		M	M4-3	28786	11	0.0003821302021816	True	False	0.03821302021816	4-3
+Covering soil	cover_soil	ITS1	Fungi		AM	SRR40900377	35698	19353	0.5421312118325957	True	True	54.21312118325957	
+Covering soil	cover_soil	ITS1	Fungi		AM	SRR40900378	37056	20348	0.5491148531951641	True	True	54.91148531951641	
+Covering soil	cover_soil	ITS1	Fungi		AM	SRR40900379	34768	19628	0.5645421076852278	True	True	56.45421076852279	
+Covering soil	cover_soil	ITS1	Fungi		AM	SRR40900380	37278	20294	0.5443961585921991	True	True	54.43961585921991	
+Covering soil	cover_soil	ITS1	Fungi		ACK	SRR40900381	68896	7	0.0001016024152345	True	False	0.01016024152345	
+Covering soil	cover_soil	ITS1	Fungi		ACK	SRR40900382	65410	0	0.0	False	False	0.0	
+Covering soil	cover_soil	ITS1	Fungi		ACK	SRR40900383	62396	0	0.0	False	False	0.0	
+Covering soil	cover_soil	ITS1	Fungi		AS	SRR40900384	42684	17219	0.4034064286383657	True	True	40.34064286383657	
+Covering soil	cover_soil	ITS1	Fungi		AS	SRR40900385	38593	20849	0.5402275023968077	True	True	54.022750239680775	
+Covering soil	cover_soil	ITS1	Fungi		AS	SRR40900386	37329	20262	0.5427951458651451	True	True	54.27951458651451	
+Covering soil	cover_soil	ITS1	Fungi		AS	SRR40900387	37718	20448	0.5421284267458508	True	True	54.21284267458508	
+Covering soil	cover_soil	ITS1	Fungi		ACK	SRR40900388	72857	9	0.0001235296539797	True	False	0.01235296539797	
+Covering soil	cover_soil	ITS1	Fungi		AS	SRR40900389	34645	18433	0.5320536874007793	True	True	53.20536874007793	
+Covering soil	cover_soil	ITS1	Fungi		AS	SRR40900390	36582	19390	0.5300420972062763	True	True	53.00420972062763	
+Covering soil	cover_soil	ITS1	Fungi		AP	SRR40900391	92394	81324	0.880187025131502	True	True	88.0187025131502	
+Covering soil	cover_soil	ITS1	Fungi		AP	SRR40900392	102916	90865	0.8829045046445645	True	True	88.29045046445646	
+Covering soil	cover_soil	ITS1	Fungi		AP	SRR40900393	89860	78077	0.8688738036946361	True	True	86.88738036946361	
+Covering soil	cover_soil	ITS1	Fungi		AP	SRR40900394	58420	49300	0.843889079082506	True	True	84.3889079082506	
+Covering soil	cover_soil	ITS1	Fungi		AP	SRR40900395	73728	62471	0.8473171657986112	True	True	84.73171657986111	
+Covering soil	cover_soil	ITS1	Fungi		AP	SRR40900396	33572	27114	0.8076373168116288	True	True	80.76373168116288	
+Covering soil	cover_soil	ITS1	Fungi		AM	SRR40900397	34740	19244	0.553943580886586	True	True	55.3943580886586	
+Covering soil	cover_soil	ITS1	Fungi		AM	SRR40900398	36819	20522	0.5573752682039165	True	True	55.73752682039165	
+Covering soil	cover_soil	ITS1	Fungi		ACK	SRR40900399	76524	12	0.0001568135486906	True	False	0.01568135486906	
+Covering soil	cover_soil	ITS1	Fungi		ACK	SRR40900400	77821	15	0.0001927500289125	True	False	0.01927500289125	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C1	45	SRR12932904	53885	38960	0.7230212489561102	True	True	72.30212489561102	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	NC	45	SRR12932905	35327	32427	0.9179098140232684	True	True	91.79098140232684	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	NC	45	SRR12932906	35848	34011	0.9487558580673956	True	True	94.87558580673956	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	NC	45	SRR12932907	32845	30638	0.9328056020703304	True	True	93.28056020703303	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C2	0	SRR12932908	32050	16	0.0004992199687987	True	False	0.04992199687987	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C2	0	SRR12932909	47272	11	0.000232695887629	True	False	0.0232695887629	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C2	135	SRR12932910	25332	2449	0.0966761408495184	True	True	9.66761408495184	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C2	135	SRR12932911	36051	3071	0.0851848769798341	True	True	8.51848769798341	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C2	135	SRR12932912	40970	2713	0.0662191847693434	True	True	6.621918476934339	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C2	0	SRR12932913	35585	10	0.0002810172825628	True	False	0.0281017282562799	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C1	135	SRR12932914	44574	2229	0.0500067303809395	True	True	5.00067303809395	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C1	135	SRR12932915	48465	2439	0.0503249767873723	True	True	5.03249767873723	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C1	135	SRR12932916	34391	1748	0.0508272513157512	True	True	5.08272513157512	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	NC	135	SRR12932917	53472	25582	0.4784186116098144	True	True	47.841861160981445	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	NC	135	SRR12932918	29359	7591	0.2585578527879015	True	True	25.85578527879015	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	NC	135	SRR12932919	53178	12407	0.233310767610666	True	True	23.3310767610666	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C2	90	SRR12932920	24502	8301	0.3387886703126275	True	True	33.87886703126275	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C2	90	SRR12932921	37305	14118	0.3784479292320064	True	True	37.84479292320064	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C2	90	SRR12932922	41585	16425	0.3949741493326921	True	True	39.49741493326921	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C1	90	SRR12932923	30812	13097	0.4250616642866415	True	True	42.50616642866415	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C1	0	SRR12932924	37220	12	0.0003224073078989	True	False	0.0322407307898899	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C1	90	SRR12932925	49860	21245	0.4260930605695948	True	True	42.60930605695948	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C1	90	SRR12932926	46119	16080	0.3486632407467638	True	True	34.86632407467638	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	NC	90	SRR12932927	54580	8574	0.157090509344082	True	True	15.7090509344082	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	NC	90	SRR12932928	49893	8981	0.180005211151865	True	True	18.000521115186498	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	NC	90	SRR12932929	48328	6876	0.1422777685813607	True	True	14.227776858136073	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C2	45	SRR12932930	26428	19856	0.7513243529589829	True	True	75.13243529589829	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C2	45	SRR12932931	54119	44398	0.8203773166540401	True	True	82.03773166540401	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C2	45	SRR12932932	32216	26428	0.8203377203873852	True	True	82.03377203873852	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C1	45	SRR12932933	38470	24706	0.6422147127631921	True	True	64.2214712763192	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C1	45	SRR12932934	49311	28710	0.5822230334002555	True	True	58.22230334002555	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C1	0	SRR12932935	29062	0	0.0	False	False	0.0	
+Tan substrate	semi_synthetic_substrate	ITS1	Fungi	C1	0	SRR12932936	49100	12	0.000244399185336	True	False	0.0244399185336	

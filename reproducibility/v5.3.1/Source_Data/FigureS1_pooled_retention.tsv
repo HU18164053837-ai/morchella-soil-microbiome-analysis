@@ -1,0 +1,11 @@
+marker	stage	percent_raw_pairs
+ITS	raw_pairs	100.0
+ITS	primer_retained	98.36376613704071
+ITS	filtered	88.598001489573
+ITS	merged	85.07876117179742
+ITS	nonchim_reads	83.01353028798411
+16S	raw_pairs	100.0
+16S	primer_retained	97.55927979905712
+16S	filtered	91.90084282347287
+16S	merged	78.73050888862441
+16S	nonchim_reads	74.40273193020299

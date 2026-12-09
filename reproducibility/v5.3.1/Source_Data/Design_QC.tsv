@@ -1,0 +1,6 @@
+system	marker	libraries	primer_retained	nonchimeric	ASVs_with_reads	input_definition
+Greenhouse	16S	18	1021682	91872	5739	Primer-recognized input
+Greenhouse	ITS	18	989230	693510	6636	Primer-recognized input
+Covering soil	ITS	24	1570402	1318704	2228	Primer-recognized input
+Tan substrate	16S	33	1713259	1306602	3560	Primer-recognized input
+Tan substrate	ITS	33	1584837	1337514	1239	Primer-recognized input

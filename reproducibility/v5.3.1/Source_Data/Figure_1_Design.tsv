@@ -1,0 +1,4 @@
+system	marker	stages	units	limit
+Greenhouse soil	PacBio full-length ITS and 16S	M · before|A · after	9 matched positions nested within 3 greenhouses	Sampling stage and sequencing movie confounded
+Covering soil	Illumina ITS1	ACK · before sowing|AM · mycelium|AP · primordia|AS · fruiting	6 samples per stage · 24 libraries	Field units, pairing and batches unresolved
+Semi-synthetic substrate	Illumina ITS1 and 16S V4–V5	Day 0|Day 45|Day 90|Day 135	OF1, OF2, NF · 3 tray samples per observed treatment–day cell	NF day 0 unavailable · 33 libraries per marker

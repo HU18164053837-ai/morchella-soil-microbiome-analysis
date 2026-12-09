@@ -2,6 +2,13 @@
 
 The v5.3 study reproducibility files are in [reproducibility/v5.3](reproducibility/v5.3/README.md). Study reads are archived under [PRJNA1521592](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1521592) (48 runs from 24 soil samples). Public comparison accessions are PRJNA1536759, PRJNA670291 and PRJNA669301. See the versioned directory for processed matrices, scripts, source data, provenance and licenses.
 
+## Versioned reproducibility materials
+
+- [v5.3 core scientific analyses and processed data](reproducibility/v5.3/README.md) ([release](../../releases/tag/v5.3)). This is the frozen analytical baseline.
+- [v5.3.1 final figures and visualization workflow](reproducibility/v5.3.1/README_v5.3.1.md) ([release](../../releases/tag/v5.3.1)). This update adds the final five main and four supplementary figures, their source tables, captions, plotting code and environment requirements.
+
+For v5.3.1, run the figure workflow from the versioned figure directory using its README. The [v5.3 license scope](reproducibility/v5.3/DATA_LICENSE.md) also applies to this update. Reproducibility coverage starts with processed data and includes statistical analysis and figure generation.
+
 ## Historical workflow archive
 
 
@@ -34,7 +41,7 @@ This repository is a sanitized code snapshot. Machine-specific paths were replac
 
 Set these paths for your environment before running a script. Slurm partitions, container locations, memory, CPUs, database paths, and module names must also be adapted to the target cluster.
 
-The repository intentionally does not contain raw sequences, private metadata, large derived objects, database files, third-party FUNGuild source code, manuscripts, or unpublished result tables. Raw reads will be linked through NCBI accessions after public release.
+The repository intentionally does not contain raw sequences, private metadata, large derived objects, database files, third-party FUNGuild source code, manuscripts, or unpublished result tables. Raw reads are linked in the Data availability section.
 
 ## Main computational stages
 
@@ -53,9 +60,9 @@ Core software includes R, DADA2, phyloseq, vegan, ggplot2, Python 3, Cutadapt, B
 
 ## Data availability
 
-NCBI BioProject: `TO_BE_ADDED`
+NCBI BioProject: [PRJNA1521592](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1521592)
 
-GitHub release/DOI: `TO_BE_ADDED`
+See the v5.3 and v5.3.1 releases linked above.
 
 ## Citation
 

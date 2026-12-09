@@ -1,0 +1,375 @@
+system	treatment	stage	sample	genus	percent	libraries	cell_status
+Greenhouse		M	M2-1	Mortierella	0.64483499810342	1	observed
+Greenhouse		M	M2-1	Botryotrichum	0.16436970539891	1	observed
+Greenhouse		M	M2-1	Alternaria	0.25287646984448	1	observed
+Greenhouse		M	M2-1	Humicola	1.16744636911535	1	observed
+Greenhouse		M	M2-1	Pseudogymnoascus	0.28659333249040997	1	observed
+Greenhouse		M	M2-1	Furcasterigmium	0.0	1	zero_assigned_reads
+Greenhouse		M	M2-1	Clonostachys	2.1915960719855	1	observed
+Greenhouse		M	M2-1	Trichomonascus		1	no_genus_assignment
+Greenhouse		M	M2-1	Aspergillus	9.71888565768955	1	observed
+Greenhouse		M	M2-1	Neocucurbitaria	0.0	1	zero_assigned_reads
+Greenhouse		M	M2-1	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		A	A2-1	Mortierella	11.77073837739289	1	observed
+Greenhouse		A	A2-1	Botryotrichum	22.99453053783045	1	observed
+Greenhouse		A	A2-1	Alternaria	0.07216651473716	1	observed
+Greenhouse		A	A2-1	Humicola	3.71087815253722	1	observed
+Greenhouse		A	A2-1	Pseudogymnoascus	5.56061987237921	1	observed
+Greenhouse		A	A2-1	Furcasterigmium	0.0	1	zero_assigned_reads
+Greenhouse		A	A2-1	Clonostachys	6.81403828623518	1	observed
+Greenhouse		A	A2-1	Trichomonascus		1	no_genus_assignment
+Greenhouse		A	A2-1	Aspergillus	6.593740504405949	1	observed
+Greenhouse		A	A2-1	Neocucurbitaria	0.0	1	zero_assigned_reads
+Greenhouse		A	A2-1	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		M	M2-2	Mortierella	0.5371142618849	1	observed
+Greenhouse		M	M2-2	Botryotrichum	0.17347789824854	1	observed
+Greenhouse		M	M2-2	Alternaria	0.3069224353628	1	observed
+Greenhouse		M	M2-2	Humicola	0.77064220183486	1	observed
+Greenhouse		M	M2-2	Pseudogymnoascus	1.33778148457047	1	observed
+Greenhouse		M	M2-2	Furcasterigmium	0.0	1	zero_assigned_reads
+Greenhouse		M	M2-2	Clonostachys	0.37698081734778	1	observed
+Greenhouse		M	M2-2	Trichomonascus		1	no_genus_assignment
+Greenhouse		M	M2-2	Aspergillus	0.6705587989991599	1	observed
+Greenhouse		M	M2-2	Neocucurbitaria	0.0	1	zero_assigned_reads
+Greenhouse		M	M2-2	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		A	A2-2	Mortierella	10.96530796358566	1	observed
+Greenhouse		A	A2-2	Botryotrichum	21.48363815303862	1	observed
+Greenhouse		A	A2-2	Alternaria	0.06151070286229	1	observed
+Greenhouse		A	A2-2	Humicola	3.44049864676453	1	observed
+Greenhouse		A	A2-2	Pseudogymnoascus	3.69064217173788	1	observed
+Greenhouse		A	A2-2	Furcasterigmium	0.004100713524153202	1	observed
+Greenhouse		A	A2-2	Clonostachys	5.5154596899860495	1	observed
+Greenhouse		A	A2-2	Trichomonascus		1	no_genus_assignment
+Greenhouse		A	A2-2	Aspergillus	6.42171737882391	1	observed
+Greenhouse		A	A2-2	Neocucurbitaria	0.0	1	zero_assigned_reads
+Greenhouse		A	A2-2	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		M	M2-3	Mortierella	4.43748460428616	1	observed
+Greenhouse		M	M2-3	Botryotrichum	5.49319069571031	1	observed
+Greenhouse		M	M2-3	Alternaria	1.7454340711545901	1	observed
+Greenhouse		M	M2-3	Humicola	10.34591969595664	1	observed
+Greenhouse		M	M2-3	Pseudogymnoascus	2.8011401625787298	1	observed
+Greenhouse		M	M2-3	Furcasterigmium	0.0	1	zero_assigned_reads
+Greenhouse		M	M2-3	Clonostachys	0.08445648731393	1	observed
+Greenhouse		M	M2-3	Trichomonascus		1	no_genus_assignment
+Greenhouse		M	M2-3	Aspergillus	1.37241791885139	1	observed
+Greenhouse		M	M2-3	Neocucurbitaria	0.0	1	zero_assigned_reads
+Greenhouse		M	M2-3	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		A	A2-3	Mortierella	14.973285074112368	1	observed
+Greenhouse		A	A2-3	Botryotrichum	26.25818683212685	1	observed
+Greenhouse		A	A2-3	Alternaria	0.0	1	zero_assigned_reads
+Greenhouse		A	A2-3	Humicola	3.68407445708376	1	observed
+Greenhouse		A	A2-3	Pseudogymnoascus	2.92140641158221	1	observed
+Greenhouse		A	A2-3	Furcasterigmium	0.012926577042390001	1	observed
+Greenhouse		A	A2-3	Clonostachys	2.72750775594622	1	observed
+Greenhouse		A	A2-3	Trichomonascus		1	no_genus_assignment
+Greenhouse		A	A2-3	Aspergillus	3.90813512581868	1	observed
+Greenhouse		A	A2-3	Neocucurbitaria	0.0	1	zero_assigned_reads
+Greenhouse		A	A2-3	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		M	M3-1	Mortierella	7.37286900772257	1	observed
+Greenhouse		M	M3-1	Botryotrichum	2.94331924814221	1	observed
+Greenhouse		M	M3-1	Alternaria	0.24770508523969	1	observed
+Greenhouse		M	M3-1	Humicola	5.14352324056535	1	observed
+Greenhouse		M	M3-1	Pseudogymnoascus	2.4187673029287398	1	observed
+Greenhouse		M	M3-1	Furcasterigmium	0.0	1	zero_assigned_reads
+Greenhouse		M	M3-1	Clonostachys	0.6119772694157	1	observed
+Greenhouse		M	M3-1	Trichomonascus		1	no_genus_assignment
+Greenhouse		M	M3-1	Aspergillus	2.9724610228762898	1	observed
+Greenhouse		M	M3-1	Neocucurbitaria	0.0	1	zero_assigned_reads
+Greenhouse		M	M3-1	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		A	A3-1	Mortierella	31.55671761866452	1	observed
+Greenhouse		A	A3-1	Botryotrichum	22.41753821399839	1	observed
+Greenhouse		A	A3-1	Alternaria	0.0	1	zero_assigned_reads
+Greenhouse		A	A3-1	Humicola	2.26870474658085	1	observed
+Greenhouse		A	A3-1	Pseudogymnoascus	1.3515687851970999	1	observed
+Greenhouse		A	A3-1	Furcasterigmium	0.004022526146419952	1	observed
+Greenhouse		A	A3-1	Clonostachys	0.55510860820595	1	observed
+Greenhouse		A	A3-1	Trichomonascus		1	no_genus_assignment
+Greenhouse		A	A3-1	Aspergillus	1.6773934030571198	1	observed
+Greenhouse		A	A3-1	Neocucurbitaria	0.0	1	zero_assigned_reads
+Greenhouse		A	A3-1	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		M	M3-2	Mortierella	11.56069364161849	1	observed
+Greenhouse		M	M3-2	Botryotrichum	4.45426725603536	1	observed
+Greenhouse		M	M3-2	Alternaria	0.44202652159129	1	observed
+Greenhouse		M	M3-2	Humicola	3.06018361101666	1	observed
+Greenhouse		M	M3-2	Pseudogymnoascus	3.12818769126147	1	observed
+Greenhouse		M	M3-2	Furcasterigmium	0.0	1	zero_assigned_reads
+Greenhouse		M	M3-2	Clonostachys	0.30601836110166	1	observed
+Greenhouse		M	M3-2	Trichomonascus		1	no_genus_assignment
+Greenhouse		M	M3-2	Aspergillus	2.44814688881332	1	observed
+Greenhouse		M	M3-2	Neocucurbitaria	0.0	1	zero_assigned_reads
+Greenhouse		M	M3-2	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		A	A3-2	Mortierella	34.615384615384606	1	observed
+Greenhouse		A	A3-2	Botryotrichum	18.97356143079315	1	observed
+Greenhouse		A	A3-2	Alternaria	0.0	1	zero_assigned_reads
+Greenhouse		A	A3-2	Humicola	4.95274554372532	1	observed
+Greenhouse		A	A3-2	Pseudogymnoascus	1.4056705347529599	1	observed
+Greenhouse		A	A3-2	Furcasterigmium	0.005981576743629621	1	observed
+Greenhouse		A	A3-2	Clonostachys	0.28113410695059	1	observed
+Greenhouse		A	A3-2	Trichomonascus		1	no_genus_assignment
+Greenhouse		A	A3-2	Aspergillus	1.45352314870199	1	observed
+Greenhouse		A	A3-2	Neocucurbitaria	0.0	1	zero_assigned_reads
+Greenhouse		A	A3-2	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		M	M3-3	Mortierella	24.98346925281022	1	observed
+Greenhouse		M	M3-3	Botryotrichum	2.9314525016530704	1	observed
+Greenhouse		M	M3-3	Alternaria	0.05510249063257	1	observed
+Greenhouse		M	M3-3	Humicola	1.34450077143486	1	observed
+Greenhouse		M	M3-3	Pseudogymnoascus	6.42495040775843	1	observed
+Greenhouse		M	M3-3	Furcasterigmium	0.0	1	zero_assigned_reads
+Greenhouse		M	M3-3	Clonostachys	0.18734846815076	1	observed
+Greenhouse		M	M3-3	Trichomonascus		1	no_genus_assignment
+Greenhouse		M	M3-3	Aspergillus	0.9698038351333401	1	observed
+Greenhouse		M	M3-3	Neocucurbitaria	0.0	1	zero_assigned_reads
+Greenhouse		M	M3-3	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		A	A3-3	Mortierella	23.817441911346428	1	observed
+Greenhouse		A	A3-3	Botryotrichum	15.94101430884347	1	observed
+Greenhouse		A	A3-3	Alternaria	0.0131273793375	1	observed
+Greenhouse		A	A3-3	Humicola	2.9580361440511	1	observed
+Greenhouse		A	A3-3	Pseudogymnoascus	1.75906883122565	1	observed
+Greenhouse		A	A3-3	Furcasterigmium	0.0	1	zero_assigned_reads
+Greenhouse		A	A3-3	Clonostachys	0.51634358727519	1	observed
+Greenhouse		A	A3-3	Trichomonascus		1	no_genus_assignment
+Greenhouse		A	A3-3	Aspergillus	1.13333041613792	1	observed
+Greenhouse		A	A3-3	Neocucurbitaria	0.0	1	zero_assigned_reads
+Greenhouse		A	A3-3	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		M	M4-1	Mortierella	1.5091937235516601	1	observed
+Greenhouse		M	M4-1	Botryotrichum	3.5314384151593403	1	observed
+Greenhouse		M	M4-1	Alternaria	0.68531625660038	1	observed
+Greenhouse		M	M4-1	Humicola	25.65629330037823	1	observed
+Greenhouse		M	M4-1	Pseudogymnoascus	11.26090701419316	1	observed
+Greenhouse		M	M4-1	Furcasterigmium	6.12290753847882	1	observed
+Greenhouse		M	M4-1	Clonostachys	0.75646931056435	1	observed
+Greenhouse		M	M4-1	Trichomonascus		1	no_genus_assignment
+Greenhouse		M	M4-1	Aspergillus	0.14979590308204999	1	observed
+Greenhouse		M	M4-1	Neocucurbitaria	0.044938770924609996	1	observed
+Greenhouse		M	M4-1	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		A	A4-1	Mortierella	3.7143689131911803	1	observed
+Greenhouse		A	A4-1	Botryotrichum	2.93784579545086	1	observed
+Greenhouse		A	A4-1	Alternaria	0.01617756495292	1	observed
+Greenhouse		A	A4-1	Humicola	10.479826576503699	1	observed
+Greenhouse		A	A4-1	Pseudogymnoascus	5.13152360306726	1	observed
+Greenhouse		A	A4-1	Furcasterigmium	2.5722328275148	1	observed
+Greenhouse		A	A4-1	Clonostachys	0.49503348755945004	1	observed
+Greenhouse		A	A4-1	Trichomonascus		1	no_genus_assignment
+Greenhouse		A	A4-1	Aspergillus	0.39149707186074006	1	observed
+Greenhouse		A	A4-1	Neocucurbitaria	0.0	1	zero_assigned_reads
+Greenhouse		A	A4-1	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		M	M4-2	Mortierella	1.6161323081386898	1	observed
+Greenhouse		M	M4-2	Botryotrichum	7.079646017699109	1	observed
+Greenhouse		M	M4-2	Alternaria	0.02031045988684	1	observed
+Greenhouse		M	M4-2	Humicola	6.79239808501378	1	observed
+Greenhouse		M	M4-2	Pseudogymnoascus	20.9690990860293	1	observed
+Greenhouse		M	M4-2	Furcasterigmium	1.8540548382416902	1	observed
+Greenhouse		M	M4-2	Clonostachys	3.0726824314521903	1	observed
+Greenhouse		M	M4-2	Trichomonascus		1	no_genus_assignment
+Greenhouse		M	M4-2	Aspergillus	2.54461047439431	1	observed
+Greenhouse		M	M4-2	Neocucurbitaria	0.01740896561729	1	observed
+Greenhouse		M	M4-2	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		A	A4-2	Mortierella	3.99483636871118	1	observed
+Greenhouse		A	A4-2	Botryotrichum	3.26564789616914	1	observed
+Greenhouse		A	A4-2	Alternaria	0.0	1	zero_assigned_reads
+Greenhouse		A	A4-2	Humicola	7.83615937478194	1	observed
+Greenhouse		A	A4-2	Pseudogymnoascus	4.88102714395366	1	observed
+Greenhouse		A	A4-2	Furcasterigmium	2.25385527876631	1	observed
+Greenhouse		A	A4-2	Clonostachys	0.30702672528085	1	observed
+Greenhouse		A	A4-2	Trichomonascus		1	no_genus_assignment
+Greenhouse		A	A4-2	Aspergillus	0.25469262438071	1	observed
+Greenhouse		A	A4-2	Neocucurbitaria	0.0	1	zero_assigned_reads
+Greenhouse		A	A4-2	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		M	M4-3	Mortierella	2.48479582971329	1	observed
+Greenhouse		M	M4-3	Botryotrichum	1.7445699391833098	1	observed
+Greenhouse		M	M4-3	Alternaria	0.14596003475238	1	observed
+Greenhouse		M	M4-3	Humicola	7.39183318853171	1	observed
+Greenhouse		M	M4-3	Pseudogymnoascus	9.18853171155517	1	observed
+Greenhouse		M	M4-3	Furcasterigmium	1.0390964378801	1	observed
+Greenhouse		M	M4-3	Clonostachys	0.93136403127715	1	observed
+Greenhouse		M	M4-3	Trichomonascus		1	no_genus_assignment
+Greenhouse		M	M4-3	Aspergillus	1.39704604691572	1	observed
+Greenhouse		M	M4-3	Neocucurbitaria	1.02172024326672	1	observed
+Greenhouse		M	M4-3	Sodiomyces	0.0	1	zero_assigned_reads
+Greenhouse		A	A4-3	Mortierella	3.71074825049345	1	observed
+Greenhouse		A	A4-3	Botryotrichum	3.0611878700879203	1	observed
+Greenhouse		A	A4-3	Alternaria	0.01794365691727	1	observed
+Greenhouse		A	A4-3	Humicola	12.20168670375022	1	observed
+Greenhouse		A	A4-3	Pseudogymnoascus	4.09833123990669	1	observed
+Greenhouse		A	A4-3	Furcasterigmium	4.16651713619235	1	observed
+Greenhouse		A	A4-3	Clonostachys	0.79669836712722	1	observed
+Greenhouse		A	A4-3	Trichomonascus		1	no_genus_assignment
+Greenhouse		A	A4-3	Aspergillus	0.32657455589448997	1	observed
+Greenhouse		A	A4-3	Neocucurbitaria	0.01435492553382	1	observed
+Greenhouse		A	A4-3	Sodiomyces	0.007177462766911898	1	observed
+Covering soil		ACK		Mortierella	0.04645643701547833	6	observed
+Covering soil		ACK		Botryotrichum		6	no_genus_assignment
+Covering soil		ACK		Alternaria	0.9579740285179382	6	observed
+Covering soil		ACK		Humicola	0.27567153392192667	6	observed
+Covering soil		ACK		Pseudogymnoascus	0.1865989269502533	6	observed
+Covering soil		ACK		Furcasterigmium	7.668052876075547	6	observed
+Covering soil		ACK		Clonostachys	1.42233807989774	6	observed
+Covering soil		ACK		Trichomonascus	12.529861333366101	6	observed
+Covering soil		ACK		Aspergillus	6.412876993841756	6	observed
+Covering soil		ACK		Neocucurbitaria	1.35391306801111	6	observed
+Covering soil		ACK		Sodiomyces	0.015192880535815	6	observed
+Covering soil		AM		Mortierella	1.888604739406223	6	observed
+Covering soil		AM		Botryotrichum		6	no_genus_assignment
+Covering soil		AM		Alternaria	0.9426553862072932	6	observed
+Covering soil		AM		Humicola	0.007528824642918333	6	observed
+Covering soil		AM		Pseudogymnoascus	0.054294124145406665	6	observed
+Covering soil		AM		Furcasterigmium	41.21603194061722	6	observed
+Covering soil		AM		Clonostachys	2.073952489719782	6	observed
+Covering soil		AM		Trichomonascus	6.846400256595182	6	observed
+Covering soil		AM		Aspergillus	1.0821348912878734	6	observed
+Covering soil		AM		Neocucurbitaria	0.03312592613601	6	observed
+Covering soil		AM		Sodiomyces	0.0	6	zero_assigned_reads
+Covering soil		AP		Mortierella	0.02923976608187	6	observed
+Covering soil		AP		Botryotrichum		6	no_genus_assignment
+Covering soil		AP		Alternaria	1.3094459559523066	6	observed
+Covering soil		AP		Humicola	0.06878068501059166	6	observed
+Covering soil		AP		Pseudogymnoascus	0.17096017723426163	6	observed
+Covering soil		AP		Furcasterigmium	8.563654700390758	6	observed
+Covering soil		AP		Clonostachys	31.683340020973656	6	observed
+Covering soil		AP		Trichomonascus	8.669738638059494	6	observed
+Covering soil		AP		Aspergillus	3.4850448480469236	6	observed
+Covering soil		AP		Neocucurbitaria	0.09980835591509	6	observed
+Covering soil		AP		Sodiomyces	0.0	6	zero_assigned_reads
+Covering soil		AS		Mortierella	2.609940142511755	6	observed
+Covering soil		AS		Botryotrichum		6	no_genus_assignment
+Covering soil		AS		Alternaria	0.510355534982975	6	observed
+Covering soil		AS		Humicola	0.04343936838312334	6	observed
+Covering soil		AS		Pseudogymnoascus	0.06032090238067333	6	observed
+Covering soil		AS		Furcasterigmium	34.29598796491458	6	observed
+Covering soil		AS		Clonostachys	0.9383863832113767	6	observed
+Covering soil		AS		Trichomonascus	3.388055427773438	6	observed
+Covering soil		AS		Aspergillus	13.741523815850606	6	observed
+Covering soil		AS		Neocucurbitaria	0.014099621384728334	6	observed
+Covering soil		AS		Sodiomyces	0.0	6	zero_assigned_reads
+Tan substrate	C1	0		Mortierella	0.0	3	zero_assigned_reads
+Tan substrate	C1	0		Botryotrichum	0.12320409755568999	3	observed
+Tan substrate	C1	0		Alternaria	0.0	3	zero_assigned_reads
+Tan substrate	C1	0		Humicola	0.0	3	zero_assigned_reads
+Tan substrate	C1	0		Pseudogymnoascus	0.0033952629291600003	3	observed
+Tan substrate	C1	0		Furcasterigmium	0.0	3	zero_assigned_reads
+Tan substrate	C1	0		Clonostachys	0.0	3	zero_assigned_reads
+Tan substrate	C1	0		Trichomonascus	0.004479323442986666	3	observed
+Tan substrate	C1	0		Aspergillus	1.3303155281521233	3	observed
+Tan substrate	C1	0		Neocucurbitaria	0.0	3	zero_assigned_reads
+Tan substrate	C1	0		Sodiomyces	1.0283024618073666	3	observed
+Tan substrate	C1	45		Mortierella	0.0	3	zero_assigned_reads
+Tan substrate	C1	45		Botryotrichum	2.980498933706816	3	observed
+Tan substrate	C1	45		Alternaria	0.122759775517	3	observed
+Tan substrate	C1	45		Humicola	0.0	3	zero_assigned_reads
+Tan substrate	C1	45		Pseudogymnoascus	0.011326311020500001	3	observed
+Tan substrate	C1	45		Furcasterigmium	0.0	3	zero_assigned_reads
+Tan substrate	C1	45		Clonostachys	0.0	3	zero_assigned_reads
+Tan substrate	C1	45		Trichomonascus	0.0	3	zero_assigned_reads
+Tan substrate	C1	45		Aspergillus	2.0745797902802168	3	observed
+Tan substrate	C1	45		Neocucurbitaria	1.0895131844090866	3	observed
+Tan substrate	C1	45		Sodiomyces	1.2730477913778233	3	observed
+Tan substrate	C1	90		Mortierella	0.0	3	zero_assigned_reads
+Tan substrate	C1	90		Botryotrichum	62.40111709877575	3	observed
+Tan substrate	C1	90		Alternaria	0.08306884450185001	3	observed
+Tan substrate	C1	90		Humicola	0.13277667969965665	3	observed
+Tan substrate	C1	90		Pseudogymnoascus	0.035654655627516664	3	observed
+Tan substrate	C1	90		Furcasterigmium	0.33245865299601	3	observed
+Tan substrate	C1	90		Clonostachys	0.0	3	zero_assigned_reads
+Tan substrate	C1	90		Trichomonascus	0.0	3	zero_assigned_reads
+Tan substrate	C1	90		Aspergillus	0.35168822765950997	3	observed
+Tan substrate	C1	90		Neocucurbitaria	0.32070416712772665	3	observed
+Tan substrate	C1	90		Sodiomyces	0.2549707155054333	3	observed
+Tan substrate	C1	135		Mortierella	0.22527196739820665	3	observed
+Tan substrate	C1	135		Botryotrichum	71.81541666226101	3	observed
+Tan substrate	C1	135		Alternaria	0.06751478350738334	3	observed
+Tan substrate	C1	135		Humicola	0.0	3	zero_assigned_reads
+Tan substrate	C1	135		Pseudogymnoascus	0.046265230874176666	3	observed
+Tan substrate	C1	135		Furcasterigmium	1.3185321174557167	3	observed
+Tan substrate	C1	135		Clonostachys	0.0	3	zero_assigned_reads
+Tan substrate	C1	135		Trichomonascus	0.0	3	zero_assigned_reads
+Tan substrate	C1	135		Aspergillus	0.18578837484249666	3	observed
+Tan substrate	C1	135		Neocucurbitaria	0.89084100840557	3	observed
+Tan substrate	C1	135		Sodiomyces	0.10668639976190668	3	observed
+Tan substrate	C2	0		Mortierella	0.01061758389090102	3	observed
+Tan substrate	C2	0		Botryotrichum	0.023939308161223333	3	observed
+Tan substrate	C2	0		Alternaria	0.05720730124988999	3	observed
+Tan substrate	C2	0		Humicola	0.0	3	zero_assigned_reads
+Tan substrate	C2	0		Pseudogymnoascus	0.0	3	zero_assigned_reads
+Tan substrate	C2	0		Furcasterigmium	0.0	3	zero_assigned_reads
+Tan substrate	C2	0		Clonostachys	0.002115909523708766	3	observed
+Tan substrate	C2	0		Trichomonascus	0.0	3	zero_assigned_reads
+Tan substrate	C2	0		Aspergillus	0.5434112334151767	3	observed
+Tan substrate	C2	0		Neocucurbitaria	0.0	3	zero_assigned_reads
+Tan substrate	C2	0		Sodiomyces	50.29609469265066	3	observed
+Tan substrate	C2	45		Mortierella	0.0	3	zero_assigned_reads
+Tan substrate	C2	45		Botryotrichum	0.07100831811726332	3	observed
+Tan substrate	C2	45		Alternaria	0.2938331409942733	3	observed
+Tan substrate	C2	45		Humicola	1.0770805048804435	3	observed
+Tan substrate	C2	45		Pseudogymnoascus	0.0	3	zero_assigned_reads
+Tan substrate	C2	45		Furcasterigmium	0.027432020025373333	3	observed
+Tan substrate	C2	45		Clonostachys	0.0	3	zero_assigned_reads
+Tan substrate	C2	45		Trichomonascus	0.0	3	zero_assigned_reads
+Tan substrate	C2	45		Aspergillus	16.66575907942396	3	observed
+Tan substrate	C2	45		Neocucurbitaria	10.418786695283297	3	observed
+Tan substrate	C2	45		Sodiomyces	22.64746111231382	3	observed
+Tan substrate	C2	90		Mortierella	0.0	3	zero_assigned_reads
+Tan substrate	C2	90		Botryotrichum	17.944525009419866	3	observed
+Tan substrate	C2	90		Alternaria	0.0	3	zero_assigned_reads
+Tan substrate	C2	90		Humicola	0.0	3	zero_assigned_reads
+Tan substrate	C2	90		Pseudogymnoascus	0.0	3	zero_assigned_reads
+Tan substrate	C2	90		Furcasterigmium	0.0	3	zero_assigned_reads
+Tan substrate	C2	90		Clonostachys	0.0	3	zero_assigned_reads
+Tan substrate	C2	90		Trichomonascus	0.0	3	zero_assigned_reads
+Tan substrate	C2	90		Aspergillus	0.03016138984188667	3	observed
+Tan substrate	C2	90		Neocucurbitaria	12.594937383683671	3	observed
+Tan substrate	C2	90		Sodiomyces	2.1498545438769434	3	observed
+Tan substrate	C2	135		Mortierella	0.0	3	zero_assigned_reads
+Tan substrate	C2	135		Botryotrichum	21.11770026158763	3	observed
+Tan substrate	C2	135		Alternaria	0.0	3	zero_assigned_reads
+Tan substrate	C2	135		Humicola	0.0	3	zero_assigned_reads
+Tan substrate	C2	135		Pseudogymnoascus	0.0	3	zero_assigned_reads
+Tan substrate	C2	135		Furcasterigmium	0.0	3	zero_assigned_reads
+Tan substrate	C2	135		Clonostachys	0.0	3	zero_assigned_reads
+Tan substrate	C2	135		Trichomonascus	0.0	3	zero_assigned_reads
+Tan substrate	C2	135		Aspergillus	0.040707237100643334	3	observed
+Tan substrate	C2	135		Neocucurbitaria	32.721752062781654	3	observed
+Tan substrate	C2	135		Sodiomyces	0.59740691325668	3	observed
+Tan substrate	NC	0		Mortierella		0	missing_stage
+Tan substrate	NC	0		Botryotrichum		0	missing_stage
+Tan substrate	NC	0		Alternaria		0	missing_stage
+Tan substrate	NC	0		Humicola		0	missing_stage
+Tan substrate	NC	0		Pseudogymnoascus		0	missing_stage
+Tan substrate	NC	0		Furcasterigmium		0	missing_stage
+Tan substrate	NC	0		Clonostachys		0	missing_stage
+Tan substrate	NC	0		Trichomonascus		0	missing_stage
+Tan substrate	NC	0		Aspergillus		0	missing_stage
+Tan substrate	NC	0		Neocucurbitaria		0	missing_stage
+Tan substrate	NC	0		Sodiomyces		0	missing_stage
+Tan substrate	NC	45		Mortierella	0.02298850574712333	3	observed
+Tan substrate	NC	45		Botryotrichum	0.0	3	zero_assigned_reads
+Tan substrate	NC	45		Alternaria	0.0	3	zero_assigned_reads
+Tan substrate	NC	45		Humicola	0.11494252873563	3	observed
+Tan substrate	NC	45		Pseudogymnoascus	0.0	3	zero_assigned_reads
+Tan substrate	NC	45		Furcasterigmium	0.0	3	zero_assigned_reads
+Tan substrate	NC	45		Clonostachys	0.0	3	zero_assigned_reads
+Tan substrate	NC	45		Trichomonascus	0.0	3	zero_assigned_reads
+Tan substrate	NC	45		Aspergillus	58.65397632521722	3	observed
+Tan substrate	NC	45		Neocucurbitaria	5.499949065908219	3	observed
+Tan substrate	NC	45		Sodiomyces	0.0	3	zero_assigned_reads
+Tan substrate	NC	90		Mortierella	0.010453858277846666	3	observed
+Tan substrate	NC	90		Botryotrichum	0.03859886133359	3	observed
+Tan substrate	NC	90		Alternaria	0.15905832655762334	3	observed
+Tan substrate	NC	90		Humicola	0.03701501121037667	3	observed
+Tan substrate	NC	90		Pseudogymnoascus	0.022603747468743333	3	observed
+Tan substrate	NC	90		Furcasterigmium	1.4608369693864	3	observed
+Tan substrate	NC	90		Clonostachys	0.0	3	zero_assigned_reads
+Tan substrate	NC	90		Trichomonascus	0.0	3	zero_assigned_reads
+Tan substrate	NC	90		Aspergillus	1.1279789019728	3	observed
+Tan substrate	NC	90		Neocucurbitaria	16.739752357933607	3	observed
+Tan substrate	NC	90		Sodiomyces	0.0	3	zero_assigned_reads
+Tan substrate	NC	135		Mortierella	2.242059609640107	3	observed
+Tan substrate	NC	135		Botryotrichum	0.005723022082686667	3	observed
+Tan substrate	NC	135		Alternaria	0.3013063623910967	3	observed
+Tan substrate	NC	135		Humicola	0.04648468123483334	3	observed
+Tan substrate	NC	135		Pseudogymnoascus	0.04360333927746667	3	observed
+Tan substrate	NC	135		Furcasterigmium	0.19746406787431334	3	observed
+Tan substrate	NC	135		Clonostachys	0.0	3	zero_assigned_reads
+Tan substrate	NC	135		Trichomonascus	0.0	3	zero_assigned_reads
+Tan substrate	NC	135		Aspergillus	8.35686375286444	3	observed
+Tan substrate	NC	135		Neocucurbitaria	49.045612285979615	3	observed
+Tan substrate	NC	135		Sodiomyces	0.0	3	zero_assigned_reads

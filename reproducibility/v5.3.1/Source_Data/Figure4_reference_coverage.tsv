@@ -1,0 +1,13 @@
+study	feature_set	metric	available	above_null95
+local	Fungi	Bray	9	9
+local	Fungi	Aitchison	0	0
+local	all	Bray	9	9
+local	all	Aitchison	0	0
+PRJNA1536759	Fungi	Bray	3	3
+PRJNA1536759	Fungi	Aitchison	0	0
+PRJNA1536759	all	Bray	3	3
+PRJNA1536759	all	Aitchison	0	0
+Tan2021	Fungi	Bray	8	8
+Tan2021	Fungi	Aitchison	8	8
+Tan2021	all	Bray	8	8
+Tan2021	all	Aitchison	8	8

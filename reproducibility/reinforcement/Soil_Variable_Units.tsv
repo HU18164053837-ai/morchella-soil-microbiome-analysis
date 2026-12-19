@@ -1,0 +1,9 @@
+variable	unit	workbook_label
+pH	unitless	PH
+Total N	g/kg	全氮g/kg
+Total P	g/kg	全磷g/kg
+Total K	g/kg	全钾g/kg
+Available N	g/kg	速效氮g/kg
+Available P	mg/kg	有效磷mg/kg
+Available K	mg/kg	速效钾mg/kg
+Organic matter	g/kg	有机质g/kg

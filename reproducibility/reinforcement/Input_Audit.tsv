@@ -1,0 +1,4 @@
+path	structure	core_overlap	missing_measurements	sha256
+Original soil chemistry workbook (author archive)	Sheet1 22×10; 18 matched sample rows × 8 measurements	18	0	c17f14bd2cd8c5195ff34fd02d30ae6fd36fccaf1c732c6dd6dfab52749c2518
+FungalTraits_Polme2020_TableS1.xlsx	data 10771×25; genus/lifestyle agrees with pinned GloBI transcription	not applicable	1322	8f8f13b77fb50b5324ea099c876feb749529cb0f1a6ae86de0700f4430de5e44
+FungalTraits_Polme2020_TableS1_GloBI.csv	10771×26			e4e75c5bc4e915b3a1ab76de1ec22f7f29f10d705a1059942e36f58a3b09f3e6

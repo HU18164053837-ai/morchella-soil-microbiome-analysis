@@ -1,0 +1,976 @@
+system	sample	unit	stage	guild	percentage
+Covering soil	SRR40900377	cover	Myc	Unassigned / unmapped	23.034567145916181
+Covering soil	SRR40900378	cover	Myc	Unassigned / unmapped	24.539142925544649
+Covering soil	SRR40900379	cover	Myc	Unassigned / unmapped	23.989431968295904
+Covering soil	SRR40900380	cover	Myc	Unassigned / unmapped	23.822421102213845
+Covering soil	SRR40900381	cover	Pre	Unassigned / unmapped	24.031412852559914
+Covering soil	SRR40900382	cover	Pre	Unassigned / unmapped	24.221067115120011
+Covering soil	SRR40900383	cover	Pre	Unassigned / unmapped	25.060901339829478
+Covering soil	SRR40900384	cover	Fruit	Unassigned / unmapped	25.183585313174945
+Covering soil	SRR40900385	cover	Fruit	Unassigned / unmapped	22.069431920649237
+Covering soil	SRR40900386	cover	Fruit	Unassigned / unmapped	20.636315696959041
+Covering soil	SRR40900387	cover	Fruit	Unassigned / unmapped	21.627099015634048
+Covering soil	SRR40900388	cover	Pre	Unassigned / unmapped	24.225785196573685
+Covering soil	SRR40900389	cover	Fruit	Unassigned / unmapped	24.167283493708361
+Covering soil	SRR40900390	cover	Fruit	Unassigned / unmapped	22.109120521172638
+Covering soil	SRR40900391	cover	Prim	Unassigned / unmapped	18.644986449864501
+Covering soil	SRR40900392	cover	Prim	Unassigned / unmapped	20.637291511077919
+Covering soil	SRR40900393	cover	Prim	Unassigned / unmapped	18.025969617245185
+Covering soil	SRR40900394	cover	Prim	Unassigned / unmapped	15.975877192982457
+Covering soil	SRR40900395	cover	Prim	Unassigned / unmapped	17.882206626987649
+Covering soil	SRR40900396	cover	Prim	Unassigned / unmapped	16.150510994115827
+Covering soil	SRR40900397	cover	Myc	Unassigned / unmapped	21.547496128033043
+Covering soil	SRR40900398	cover	Myc	Unassigned / unmapped	22.580843099957047
+Covering soil	SRR40900399	cover	Pre	Unassigned / unmapped	23.094416562107902
+Covering soil	SRR40900400	cover	Pre	Unassigned / unmapped	22.957098424286048
+Greenhouse soil	A2-1	GH2	A	Unassigned / unmapped	18.896232148283197
+Greenhouse soil	A2-2	GH2	A	Unassigned / unmapped	20.630689740014763
+Greenhouse soil	A2-3	GH2	A	Unassigned / unmapped	13.801275422268183
+Greenhouse soil	A3-1	GH3	A	Unassigned / unmapped	23.278358809332257
+Greenhouse soil	A3-2	GH3	A	Unassigned / unmapped	12.375882282569687
+Greenhouse soil	A3-3	GH3	A	Unassigned / unmapped	20.133024110620045
+Greenhouse soil	A4-1	GH4	A	Unassigned / unmapped	29.051671142459632
+Greenhouse soil	A4-2	GH4	A	Unassigned / unmapped	27.402135231316727
+Greenhouse soil	A4-3	GH4	A	Unassigned / unmapped	19.411448053113226
+Greenhouse soil	M2-1	GH2	M	Unassigned / unmapped	13.80284064567792
+Greenhouse soil	M2-2	GH2	M	Unassigned / unmapped	13.397831526271894
+Greenhouse soil	M2-3	GH2	M	Unassigned / unmapped	23.707639793081604
+Greenhouse soil	M3-1	GH3	M	Unassigned / unmapped	23.823400845111465
+Greenhouse soil	M3-2	GH3	M	Unassigned / unmapped	27.337640258415501
+Greenhouse soil	M3-3	GH3	M	Unassigned / unmapped	8.4417015649107334
+Greenhouse soil	M4-1	GH4	M	Unassigned / unmapped	21.349661086769277
+Greenhouse soil	M4-2	GH4	M	Unassigned / unmapped	16.846075729000436
+Greenhouse soil	M4-3	GH4	M	Unassigned / unmapped	28.924413553431798
+Tan substrate	SRR12932904	C1	45	Unassigned / unmapped	47.430485762144059
+Tan substrate	SRR12932905	NC	45	Unassigned / unmapped	24.137931034482758
+Tan substrate	SRR12932906	NC	45	Unassigned / unmapped	26.238432226456176
+Tan substrate	SRR12932907	NC	45	Unassigned / unmapped	22.609877661984594
+Tan substrate	SRR12932908	C2	0	Unassigned / unmapped	8.2100268464756176
+Tan substrate	SRR12932909	C2	0	Unassigned / unmapped	8.4657540043587751
+Tan substrate	SRR12932910	C2	135	Unassigned / unmapped	4.0117117510815898
+Tan substrate	SRR12932911	C2	135	Unassigned / unmapped	4.8605215281989089
+Tan substrate	SRR12932912	C2	135	Unassigned / unmapped	3.4895574666074181
+Tan substrate	SRR12932913	C2	0	Unassigned / unmapped	7.5277582572030921
+Tan substrate	SRR12932914	C1	135	Unassigned / unmapped	13.893021608218209
+Tan substrate	SRR12932915	C1	135	Unassigned / unmapped	10.90470603571894
+Tan substrate	SRR12932916	C1	135	Unassigned / unmapped	10.771068835584966
+Tan substrate	SRR12932917	NC	135	Unassigned / unmapped	26.292577984940834
+Tan substrate	SRR12932918	NC	135	Unassigned / unmapped	18.623667769202502
+Tan substrate	SRR12932919	NC	135	Unassigned / unmapped	18.554855166662581
+Tan substrate	SRR12932920	C2	90	Unassigned / unmapped	4.2096166903277572
+Tan substrate	SRR12932921	C2	90	Unassigned / unmapped	4.4982102039936178
+Tan substrate	SRR12932922	C2	90	Unassigned / unmapped	5.7591414944356112
+Tan substrate	SRR12932923	C1	90	Unassigned / unmapped	34.761501552356762
+Tan substrate	SRR12932924	C1	0	Unassigned / unmapped	79.03407869275425
+Tan substrate	SRR12932925	C1	90	Unassigned / unmapped	14.282718853748033
+Tan substrate	SRR12932926	C1	90	Unassigned / unmapped	19.7443323679217
+Tan substrate	SRR12932927	NC	90	Unassigned / unmapped	40.512107116463071
+Tan substrate	SRR12932928	NC	90	Unassigned / unmapped	36.803382870551424
+Tan substrate	SRR12932929	NC	90	Unassigned / unmapped	34.999517514233332
+Tan substrate	SRR12932930	C2	45	Unassigned / unmapped	24.954351795496041
+Tan substrate	SRR12932931	C2	45	Unassigned / unmapped	30.305524123032608
+Tan substrate	SRR12932932	C2	45	Unassigned / unmapped	19.160331720801658
+Tan substrate	SRR12932933	C1	45	Unassigned / unmapped	64.232781168265049
+Tan substrate	SRR12932934	C1	45	Unassigned / unmapped	62.327071501383422
+Tan substrate	SRR12932935	C1	0	Unassigned / unmapped	77.451655082237963
+Tan substrate	SRR12932936	C1	0	Unassigned / unmapped	83.21382007822686
+Covering soil	SRR40900377	cover	Myc	animal_parasite	0.14071581523401652
+Covering soil	SRR40900378	cover	Myc	animal_parasite	0.32319846779985639
+Covering soil	SRR40900379	cover	Myc	animal_parasite	0.31704095112285335
+Covering soil	SRR40900380	cover	Myc	animal_parasite	0.34149788035798395
+Covering soil	SRR40900381	cover	Pre	animal_parasite	1.9335452684753733
+Covering soil	SRR40900382	cover	Pre	animal_parasite	2.011924782143403
+Covering soil	SRR40900383	cover	Pre	animal_parasite	2.1315468940316689
+Covering soil	SRR40900384	cover	Fruit	animal_parasite	1.7671313567641862
+Covering soil	SRR40900385	cover	Fruit	animal_parasite	1.6850766456266906
+Covering soil	SRR40900386	cover	Fruit	animal_parasite	1.4003632741548013
+Covering soil	SRR40900387	cover	Fruit	animal_parasite	0.94383323682686748
+Covering soil	SRR40900388	cover	Pre	animal_parasite	2.1263452668570175
+Covering soil	SRR40900389	cover	Fruit	animal_parasite	1.8628176659264744
+Covering soil	SRR40900390	cover	Fruit	animal_parasite	1.2971149371800839
+Covering soil	SRR40900391	cover	Prim	animal_parasite	4.1102077687443543
+Covering soil	SRR40900392	cover	Prim	animal_parasite	3.6345531491162557
+Covering soil	SRR40900393	cover	Prim	animal_parasite	4.6422812526521255
+Covering soil	SRR40900394	cover	Prim	animal_parasite	4.6710526315789469
+Covering soil	SRR40900395	cover	Prim	animal_parasite	4.1041129963578218
+Covering soil	SRR40900396	cover	Prim	animal_parasite	4.6918550634871474
+Covering soil	SRR40900397	cover	Myc	animal_parasite	0.33557046979865773
+Covering soil	SRR40900398	cover	Myc	animal_parasite	0.59520157084125902
+Covering soil	SRR40900399	cover	Pre	animal_parasite	1.6128189042241738
+Covering soil	SRR40900400	cover	Pre	animal_parasite	2.0923836208004523
+Greenhouse soil	A2-1	GH2	A	animal_parasite	0.10255241567912489
+Greenhouse soil	A2-2	GH2	A	animal_parasite	0.086114984007217246
+Greenhouse soil	A2-3	GH2	A	animal_parasite	0.030162013098931403
+Greenhouse soil	A3-1	GH3	A	animal_parasite	0.036202735317779559
+Greenhouse soil	A3-2	GH3	A	animal_parasite	0.11364995812896279
+Greenhouse soil	A3-3	GH3	A	animal_parasite	0.20128648317507547
+Greenhouse soil	A4-1	GH4	A	animal_parasite	0.43032322774775944
+Greenhouse soil	A4-2	GH4	A	animal_parasite	0.27562626474077173
+Greenhouse soil	A4-3	GH4	A	animal_parasite	1.2883545666606855
+Greenhouse soil	M2-1	GH2	M	animal_parasite	0.24866186201373963
+Greenhouse soil	M2-2	GH2	M	animal_parasite	0.11676396997497913
+Greenhouse soil	M2-3	GH2	M	animal_parasite	0.035190203047471585
+Greenhouse soil	M3-1	GH3	M	animal_parasite	0.49541017047938218
+Greenhouse soil	M3-2	GH3	M	animal_parasite	0.30601836110166608
+Greenhouse soil	M3-3	GH3	M	animal_parasite	0.044081992506061277
+Greenhouse soil	M4-1	GH4	M	animal_parasite	0.58045912444294645
+Greenhouse soil	M4-2	GH4	M	animal_parasite	1.9207892064413175
+Greenhouse soil	M4-3	GH4	M	animal_parasite	5.7271937445699388
+Tan substrate	SRR12932904	C1	45	animal_parasite	2.2110552763819098
+Tan substrate	SRR12932905	NC	45	animal_parasite	0.20689655172413793
+Tan substrate	SRR12932906	NC	45	animal_parasite	0
+Tan substrate	SRR12932907	NC	45	animal_parasite	0
+Tan substrate	SRR12932908	C2	0	animal_parasite	0.72735218829993131
+Tan substrate	SRR12932909	C2	0	animal_parasite	0.49723873807156005
+Tan substrate	SRR12932910	C2	135	animal_parasite	0.0087401127474544434
+Tan substrate	SRR12932911	C2	135	animal_parasite	0
+Tan substrate	SRR12932912	C2	135	animal_parasite	0
+Tan substrate	SRR12932913	C2	0	animal_parasite	0.6043569922698524
+Tan substrate	SRR12932914	C1	135	animal_parasite	0.3093635612232849
+Tan substrate	SRR12932915	C1	135	animal_parasite	0.20205970538391343
+Tan substrate	SRR12932916	C1	135	animal_parasite	0.22975829427442329
+Tan substrate	SRR12932917	NC	135	animal_parasite	0.43026174256005739
+Tan substrate	SRR12932918	NC	135	animal_parasite	0.11944138184490996
+Tan substrate	SRR12932919	NC	135	animal_parasite	0.32130681121385296
+Tan substrate	SRR12932920	C2	90	animal_parasite	0
+Tan substrate	SRR12932921	C2	90	animal_parasite	0
+Tan substrate	SRR12932922	C2	90	animal_parasite	0
+Tan substrate	SRR12932923	C1	90	animal_parasite	0.58142816821902343
+Tan substrate	SRR12932924	C1	0	animal_parasite	7.7778972264029242
+Tan substrate	SRR12932925	C1	90	animal_parasite	0.52420059409400666
+Tan substrate	SRR12932926	C1	90	animal_parasite	0.53596990578914083
+Tan substrate	SRR12932927	NC	90	animal_parasite	0.10868147632917446
+Tan substrate	SRR12932928	NC	90	animal_parasite	0.14176769651935861
+Tan substrate	SRR12932929	NC	90	animal_parasite	0.2219434526681463
+Tan substrate	SRR12932930	C2	45	animal_parasite	0.30432136335970783
+Tan substrate	SRR12932931	C2	45	animal_parasite	0
+Tan substrate	SRR12932932	C2	45	animal_parasite	0.31098825155494125
+Tan substrate	SRR12932933	C1	45	animal_parasite	2.7172333623946527
+Tan substrate	SRR12932934	C1	45	animal_parasite	1.7766127857870979
+Tan substrate	SRR12932935	C1	0	animal_parasite	7.6491638565824793
+Tan substrate	SRR12932936	C1	0	animal_parasite	5.8975717079530643
+Covering soil	SRR40900377	cover	Myc	dung_saprotroph	0.20189660446619762
+Covering soil	SRR40900378	cover	Myc	dung_saprotroph	0.083792195355518309
+Covering soil	SRR40900379	cover	Myc	dung_saprotroph	0
+Covering soil	SRR40900380	cover	Myc	dung_saprotroph	0.1295336787564767
+Covering soil	SRR40900381	cover	Pre	dung_saprotroph	0.80999869355049448
+Covering soil	SRR40900382	cover	Pre	dung_saprotroph	0.67879529123987159
+Covering soil	SRR40900383	cover	Pre	dung_saprotroph	0.76607474838130651
+Covering soil	SRR40900384	cover	Fruit	dung_saprotroph	0.15315138425289612
+Covering soil	SRR40900385	cover	Fruit	dung_saprotroph	0.033814247069431924
+Covering soil	SRR40900386	cover	Fruit	dung_saprotroph	0.14648151403292903
+Covering soil	SRR40900387	cover	Fruit	dung_saprotroph	0.30689056166763168
+Covering soil	SRR40900388	cover	Pre	dung_saprotroph	0.95404129145618266
+Covering soil	SRR40900389	cover	Fruit	dung_saprotroph	0.1233654083395016
+Covering soil	SRR40900390	cover	Fruit	dung_saprotroph	0.063983248022335973
+Covering soil	SRR40900391	cover	Prim	dung_saprotroph	0.27100271002710025
+Covering soil	SRR40900392	cover	Prim	dung_saprotroph	0.082980665504937351
+Covering soil	SRR40900393	cover	Prim	dung_saprotroph	0.22065687855384875
+Covering soil	SRR40900394	cover	Prim	dung_saprotroph	0.3289473684210526
+Covering soil	SRR40900395	cover	Prim	dung_saprotroph	0.097716976103757666
+Covering soil	SRR40900396	cover	Prim	dung_saprotroph	0.17033137194177764
+Covering soil	SRR40900397	cover	Myc	dung_saprotroph	0.18069179143004646
+Covering soil	SRR40900398	cover	Myc	dung_saprotroph	0.19021905872246425
+Covering soil	SRR40900399	cover	Pre	dung_saprotroph	0.87045169385194487
+Covering soil	SRR40900400	cover	Pre	dung_saprotroph	1.2004215613191787
+Greenhouse soil	A2-1	GH2	A	dung_saprotroph	1.9333029474323911
+Greenhouse soil	A2-2	GH2	A	dung_saprotroph	1.9560403510210778
+Greenhouse soil	A2-3	GH2	A	dung_saprotroph	2.4258876249569115
+Greenhouse soil	A3-1	GH3	A	dung_saprotroph	1.7819790828640387
+Greenhouse soil	A3-2	GH3	A	dung_saprotroph	1.7585835626271085
+Greenhouse soil	A3-3	GH3	A	dung_saprotroph	2.0960049008882859
+Greenhouse soil	A4-1	GH4	A	dung_saprotroph	11.903452292360955
+Greenhouse soil	A4-2	GH4	A	dung_saprotroph	18.749563882492499
+Greenhouse soil	A4-3	GH4	A	dung_saprotroph	9.3737663735869372
+Greenhouse soil	M2-1	GH2	M	dung_saprotroph	0.06743372529186159
+Greenhouse soil	M2-2	GH2	M	dung_saprotroph	0.23352793994995827
+Greenhouse soil	M2-3	GH2	M	dung_saprotroph	0.53137206601682097
+Greenhouse soil	M3-1	GH3	M	dung_saprotroph	0.43712662101121952
+Greenhouse soil	M3-2	GH3	M	dung_saprotroph	0.85005100306018366
+Greenhouse soil	M3-3	GH3	M	dung_saprotroph	0.022040996253030638
+Greenhouse soil	M4-1	GH4	M	dung_saprotroph	0.37823465528217803
+Greenhouse soil	M4-2	GH4	M	dung_saprotroph	0.38589873784999279
+Greenhouse soil	M4-3	GH4	M	dung_saprotroph	1.0286707211120762
+Tan substrate	SRR12932904	C1	45	dung_saprotroph	8.8442211055276392
+Tan substrate	SRR12932905	NC	45	dung_saprotroph	0
+Tan substrate	SRR12932906	NC	45	dung_saprotroph	0
+Tan substrate	SRR12932907	NC	45	dung_saprotroph	0
+Tan substrate	SRR12932908	C2	0	dung_saprotroph	0.53068614596990693
+Tan substrate	SRR12932909	C2	0	dung_saprotroph	0.23063413808425554
+Tan substrate	SRR12932910	C2	135	dung_saprotroph	32.076213783157804
+Tan substrate	SRR12932911	C2	135	dung_saprotroph	22.255912674348089
+Tan substrate	SRR12932912	C2	135	dung_saprotroph	31.189063439370575
+Tan substrate	SRR12932913	C2	0	dung_saprotroph	0.26423049894588896
+Tan substrate	SRR12932914	C1	135	dung_saprotroph	2.0639981107568777
+Tan substrate	SRR12932915	C1	135	dung_saprotroph	0.90166427671316207
+Tan substrate	SRR12932916	C1	135	dung_saprotroph	0.87001807431914968
+Tan substrate	SRR12932917	NC	135	dung_saprotroph	0
+Tan substrate	SRR12932918	NC	135	dung_saprotroph	0
+Tan substrate	SRR12932919	NC	135	dung_saprotroph	0.03679085624586103
+Tan substrate	SRR12932920	C2	90	dung_saprotroph	59.471637553237464
+Tan substrate	SRR12932921	C2	90	dung_saprotroph	54.621123905636779
+Tan substrate	SRR12932922	C2	90	dung_saprotroph	46.220190779014317
+Tan substrate	SRR12932923	C1	90	dung_saprotroph	1.2757550098786339
+Tan substrate	SRR12932924	C1	0	dung_saprotroph	0.22575790152655345
+Tan substrate	SRR12932925	C1	90	dung_saprotroph	1.2580814258256159
+Tan substrate	SRR12932926	C1	90	dung_saprotroph	1.4581044641965446
+Tan substrate	SRR12932927	NC	90	dung_saprotroph	0.02390992479241838
+Tan substrate	SRR12932928	NC	90	dung_saprotroph	0.0073328118889323425
+Tan substrate	SRR12932929	NC	90	dung_saprotroph	0
+Tan substrate	SRR12932930	C2	45	dung_saprotroph	0.2130249543517955
+Tan substrate	SRR12932931	C2	45	dung_saprotroph	0.5657854130233515
+Tan substrate	SRR12932932	C2	45	dung_saprotroph	0.81202487906012444
+Tan substrate	SRR12932933	C1	45	dung_saprotroph	3.9668700959023542
+Tan substrate	SRR12932934	C1	45	dung_saprotroph	4.4658026309402459
+Tan substrate	SRR12932935	C1	0	dung_saprotroph	0.22710068130204392
+Tan substrate	SRR12932936	C1	0	dung_saprotroph	0.16500977835723596
+Covering soil	SRR40900377	cover	Myc	foliar_endophyte	0.048944631385744876
+Covering soil	SRR40900378	cover	Myc	foliar_endophyte	0
+Covering soil	SRR40900379	cover	Myc	foliar_endophyte	0
+Covering soil	SRR40900380	cover	Myc	foliar_endophyte	0.04121526142251531
+Covering soil	SRR40900381	cover	Pre	foliar_endophyte	0.39483807284181793
+Covering soil	SRR40900382	cover	Pre	foliar_endophyte	0.20027518728023241
+Covering soil	SRR40900383	cover	Pre	foliar_endophyte	0.23238669145458041
+Covering soil	SRR40900384	cover	Fruit	foliar_endophyte	0.035342627135283723
+Covering soil	SRR40900385	cover	Fruit	foliar_endophyte	0
+Covering soil	SRR40900386	cover	Fruit	foliar_endophyte	0
+Covering soil	SRR40900387	cover	Fruit	foliar_endophyte	0
+Covering soil	SRR40900388	cover	Pre	foliar_endophyte	0.22649901164067651
+Covering soil	SRR40900389	cover	Fruit	foliar_endophyte	0.030841352084875401
+Covering soil	SRR40900390	cover	Fruit	foliar_endophyte	0.017449976733364358
+Covering soil	SRR40900391	cover	Prim	foliar_endophyte	0.045167118337850046
+Covering soil	SRR40900392	cover	Prim	foliar_endophyte	0
+Covering soil	SRR40900393	cover	Prim	foliar_endophyte	0.025460409063905627
+Covering soil	SRR40900394	cover	Prim	foliar_endophyte	0
+Covering soil	SRR40900395	cover	Prim	foliar_endophyte	0.026650084391933906
+Covering soil	SRR40900396	cover	Prim	foliar_endophyte	0
+Covering soil	SRR40900397	cover	Myc	foliar_endophyte	0
+Covering soil	SRR40900398	cover	Myc	foliar_endophyte	0
+Covering soil	SRR40900399	cover	Pre	foliar_endophyte	0.21173149309912173
+Covering soil	SRR40900400	cover	Pre	foliar_endophyte	0.23005937845410382
+Greenhouse soil	A2-1	GH2	A	foliar_endophyte	0
+Greenhouse soil	A2-2	GH2	A	foliar_endophyte	0
+Greenhouse soil	A2-3	GH2	A	foliar_endophyte	0.012926577042399174
+Greenhouse soil	A3-1	GH3	A	foliar_endophyte	0
+Greenhouse soil	A3-2	GH3	A	foliar_endophyte	0
+Greenhouse soil	A3-3	GH3	A	foliar_endophyte	0
+Greenhouse soil	A4-1	GH4	A	foliar_endophyte	1.255379040346847
+Greenhouse soil	A4-2	GH4	A	foliar_endophyte	1.0571488381829599
+Greenhouse soil	A4-3	GH4	A	foliar_endophyte	2.006100843351875
+Greenhouse soil	M2-1	GH2	M	foliar_endophyte	0.0084292156614826988
+Greenhouse soil	M2-2	GH2	M	foliar_endophyte	0.003336113427856547
+Greenhouse soil	M2-3	GH2	M	foliar_endophyte	0.024633142133230111
+Greenhouse soil	M3-1	GH3	M	foliar_endophyte	0
+Greenhouse soil	M3-2	GH3	M	foliar_endophyte	0
+Greenhouse soil	M3-3	GH3	M	foliar_endophyte	0
+Greenhouse soil	M4-1	GH4	M	foliar_endophyte	0.51305096805602368
+Greenhouse soil	M4-2	GH4	M	foliar_endophyte	0.22051356448571013
+Greenhouse soil	M4-3	GH4	M	foliar_endophyte	0.74370112945264999
+Tan substrate	SRR12932904	C1	45	foliar_endophyte	4.6968174204355106
+Tan substrate	SRR12932905	NC	45	foliar_endophyte	0.068965517241379309
+Tan substrate	SRR12932906	NC	45	foliar_endophyte	0
+Tan substrate	SRR12932907	NC	45	foliar_endophyte	0
+Tan substrate	SRR12932908	C2	0	foliar_endophyte	3.9832677779858896
+Tan substrate	SRR12932909	C2	0	foliar_endophyte	3.6795666617295448
+Tan substrate	SRR12932910	C2	135	foliar_endophyte	0.80409037276580864
+Tan substrate	SRR12932911	C2	135	foliar_endophyte	1.0855063674954517
+Tan substrate	SRR12932912	C2	135	foliar_endophyte	0.77371461431894817
+Tan substrate	SRR12932913	C2	0	foliar_endophyte	4.7364722417427965
+Tan substrate	SRR12932914	C1	135	foliar_endophyte	0.93753689927972617
+Tan substrate	SRR12932915	C1	135	foliar_endophyte	0.47799070090818235
+Tan substrate	SRR12932916	C1	135	foliar_endophyte	0.62800600435009035
+Tan substrate	SRR12932917	NC	135	foliar_endophyte	2.0724273933309432
+Tan substrate	SRR12932918	NC	135	foliar_endophyte	2.2142594634325614
+Tan substrate	SRR12932919	NC	135	foliar_endophyte	2.3055603247406244
+Tan substrate	SRR12932920	C2	90	foliar_endophyte	1.1480772791802973
+Tan substrate	SRR12932921	C2	90	foliar_endophyte	1.8242980980721955
+Tan substrate	SRR12932922	C2	90	foliar_endophyte	1.498410174880763
+Tan substrate	SRR12932923	C1	90	foliar_endophyte	1.5467118261360429
+Tan substrate	SRR12932924	C1	0	foliar_endophyte	1.0992259729090519
+Tan substrate	SRR12932925	C1	90	foliar_endophyte	2.2540625546042286
+Tan substrate	SRR12932926	C1	90	foliar_endophyte	1.5280135823429541
+Tan substrate	SRR12932927	NC	90	foliar_endophyte	2.4235969221405904
+Tan substrate	SRR12932928	NC	90	foliar_endophyte	3.4390887759092688
+Tan substrate	SRR12932929	NC	90	foliar_endophyte	1.7731351925118211
+Tan substrate	SRR12932930	C2	45	foliar_endophyte	8.186244674376141
+Tan substrate	SRR12932931	C2	45	foliar_endophyte	12.673593251723075
+Tan substrate	SRR12932932	C2	45	foliar_endophyte	8.1029716655148576
+Tan substrate	SRR12932933	C1	45	foliar_endophyte	4.1412380122057542
+Tan substrate	SRR12932934	C1	45	foliar_endophyte	2.8736469103441578
+Tan substrate	SRR12932935	C1	0	foliar_endophyte	0.90152088638084105
+Tan substrate	SRR12932936	C1	0	foliar_endophyte	0.706893741851369
+Covering soil	SRR40900377	cover	Myc	litter_saprotroph	2.7592535943713679
+Covering soil	SRR40900378	cover	Myc	litter_saprotroph	2.1067751975101747
+Covering soil	SRR40900379	cover	Myc	litter_saprotroph	1.6578599735799207
+Covering soil	SRR40900380	cover	Myc	litter_saprotroph	2.4670277908619878
+Covering soil	SRR40900381	cover	Pre	litter_saprotroph	14.478363744574608
+Covering soil	SRR40900382	cover	Pre	litter_saprotroph	16.144320440299651
+Covering soil	SRR40900383	cover	Pre	litter_saprotroph	15.196486954291943
+Covering soil	SRR40900384	cover	Fruit	litter_saprotroph	3.2593756135872773
+Covering soil	SRR40900385	cover	Fruit	litter_saprotroph	2.6938683498647431
+Covering soil	SRR40900386	cover	Fruit	litter_saprotroph	2.9882228862717528
+Covering soil	SRR40900387	cover	Fruit	litter_saprotroph	2.4724956572090324
+Covering soil	SRR40900388	cover	Pre	litter_saprotroph	15.40330551284867
+Covering soil	SRR40900389	cover	Fruit	litter_saprotroph	2.7263755243029855
+Covering soil	SRR40900390	cover	Fruit	litter_saprotroph	2.5186133085155888
+Covering soil	SRR40900391	cover	Prim	litter_saprotroph	8.5546522131887972
+Covering soil	SRR40900392	cover	Prim	litter_saprotroph	7.4350676292423863
+Covering soil	SRR40900393	cover	Prim	litter_saprotroph	6.8488500381906139
+Covering soil	SRR40900394	cover	Prim	litter_saprotroph	7.7083333333333339
+Covering soil	SRR40900395	cover	Prim	litter_saprotroph	7.5330905214533184
+Covering soil	SRR40900396	cover	Prim	litter_saprotroph	7.7887890987921953
+Covering soil	SRR40900397	cover	Myc	litter_saprotroph	4.5882808466701084
+Covering soil	SRR40900398	cover	Myc	litter_saprotroph	3.571209425047555
+Covering soil	SRR40900399	cover	Pre	litter_saprotroph	15.746549560853198
+Covering soil	SRR40900400	cover	Pre	litter_saprotroph	15.154358275711385
+Greenhouse soil	A2-1	GH2	A	litter_saprotroph	4.2768155575812825
+Greenhouse soil	A2-2	GH2	A	litter_saprotroph	7.8651685393258441
+Greenhouse soil	A2-3	GH2	A	litter_saprotroph	4.2140641158221301
+Greenhouse soil	A3-1	GH3	A	litter_saprotroph	1.4481094127111827
+Greenhouse soil	A3-2	GH3	A	litter_saprotroph	5.5748295250628059
+Greenhouse soil	A3-3	GH3	A	litter_saprotroph	5.3647223559270119
+Greenhouse soil	A4-1	GH4	A	litter_saprotroph	8.4964571132753104
+Greenhouse soil	A4-2	GH4	A	litter_saprotroph	8.8165515316446861
+Greenhouse soil	A4-3	GH4	A	litter_saprotroph	8.1751300915126492
+Greenhouse soil	M2-1	GH2	M	litter_saprotroph	9.8663969317654985
+Greenhouse soil	M2-2	GH2	M	litter_saprotroph	23.726438698915768
+Greenhouse soil	M2-3	GH2	M	litter_saprotroph	16.820917056691414
+Greenhouse soil	M3-1	GH3	M	litter_saprotroph	7.9119918403030747
+Greenhouse soil	M3-2	GH3	M	litter_saprotroph	6.8684121047262847
+Greenhouse soil	M3-3	GH3	M	litter_saprotroph	1.9947101608992726
+Greenhouse soil	M4-1	GH4	M	litter_saprotroph	3.6138261618544734
+Greenhouse soil	M4-2	GH4	M	litter_saprotroph	5.3967793413608005
+Greenhouse soil	M4-3	GH4	M	litter_saprotroph	6.2033014769765433
+Tan substrate	SRR12932904	C1	45	litter_saprotroph	3.1222780569514241
+Tan substrate	SRR12932905	NC	45	litter_saprotroph	4.7931034482758621
+Tan substrate	SRR12932906	NC	45	litter_saprotroph	6.8045726728361471
+Tan substrate	SRR12932907	NC	45	litter_saprotroph	4.8935206162211138
+Tan substrate	SRR12932908	C2	0	litter_saprotroph	6.7927826684148096
+Tan substrate	SRR12932909	C2	0	litter_saprotroph	7.0882969044243671
+Tan substrate	SRR12932910	C2	135	litter_saprotroph	0.07429095835336276
+Tan substrate	SRR12932911	C2	135	litter_saprotroph	0.081867798665858096
+Tan substrate	SRR12932912	C2	135	litter_saprotroph	0.081030922445565534
+Tan substrate	SRR12932913	C2	0	litter_saprotroph	7.049894588896696
+Tan substrate	SRR12932914	C1	135	litter_saprotroph	0.42271814854174039
+Tan substrate	SRR12932915	C1	135	litter_saprotroph	0.19336896536740106
+Tan substrate	SRR12932916	C1	135	litter_saprotroph	0.25732928958735413
+Tan substrate	SRR12932917	NC	135	litter_saprotroph	3.3273574757977773
+Tan substrate	SRR12932918	NC	135	litter_saprotroph	3.8450937155457545
+Tan substrate	SRR12932919	NC	135	litter_saprotroph	2.5827181084594439
+Tan substrate	SRR12932920	C2	90	litter_saprotroph	0.20369113017714957
+Tan substrate	SRR12932921	C2	90	litter_saprotroph	0.24151464182516069
+Tan substrate	SRR12932922	C2	90	litter_saprotroph	0.29411764705882354
+Tan substrate	SRR12932923	C1	90	litter_saprotroph	0.40643522438611346
+Tan substrate	SRR12932924	C1	0	litter_saprotroph	0.45957858525048384
+Tan substrate	SRR12932925	C1	90	litter_saprotroph	0.49274855844836624
+Tan substrate	SRR12932926	C1	90	litter_saprotroph	0.39615166949632147
+Tan substrate	SRR12932927	NC	90	litter_saprotroph	7.692474894578968
+Tan substrate	SRR12932928	NC	90	litter_saprotroph	6.4308760265936655
+Tan substrate	SRR12932929	NC	90	litter_saprotroph	7.2083373540480551
+Tan substrate	SRR12932930	C2	45	litter_saprotroph	4.9604382227632371
+Tan substrate	SRR12932931	C2	45	litter_saprotroph	4.8143195144532456
+Tan substrate	SRR12932932	C2	45	litter_saprotroph	2.9025570145127846
+Tan substrate	SRR12932933	C1	45	litter_saprotroph	1.6710258645742517
+Tan substrate	SRR12932934	C1	45	litter_saprotroph	2.038735983690112
+Tan substrate	SRR12932935	C1	0	litter_saprotroph	0.39226481315807582
+Tan substrate	SRR12932936	C1	0	litter_saprotroph	0.30353650586701431
+Covering soil	SRR40900377	cover	Myc	mycoparasite	2.9366778831446929
+Covering soil	SRR40900378	cover	Myc	mycoparasite	2.1486712951879334
+Covering soil	SRR40900379	cover	Myc	mycoparasite	2.4702774108322325
+Covering soil	SRR40900380	cover	Myc	mycoparasite	2.3963730569948183
+Covering soil	SRR40900381	cover	Pre	mycoparasite	0.41225739958483931
+Covering soil	SRR40900382	cover	Pre	mycoparasite	0.60999847118177652
+Covering soil	SRR40900383	cover	Pre	mycoparasite	0.46317071607154303
+Covering soil	SRR40900384	cover	Fruit	mycoparasite	0.63616728843510706
+Covering soil	SRR40900385	cover	Fruit	mycoparasite	0.20852119026149685
+Covering soil	SRR40900386	cover	Fruit	mycoparasite	0.43944454209878708
+Covering soil	SRR40900387	cover	Fruit	mycoparasite	0.64852345107122189
+Covering soil	SRR40900388	cover	Pre	mycoparasite	0.61772457720184493
+Covering soil	SRR40900389	cover	Fruit	mycoparasite	0.45645201085615589
+Covering soil	SRR40900390	cover	Fruit	mycoparasite	0.56421591437878083
+Covering soil	SRR40900391	cover	Prim	mycoparasite	2.0596205962059622
+Covering soil	SRR40900392	cover	Prim	mycoparasite	2.1740934362293589
+Covering soil	SRR40900393	cover	Prim	mycoparasite	2.316897224815412
+Covering soil	SRR40900394	cover	Prim	mycoparasite	1.9846491228070178
+Covering soil	SRR40900395	cover	Prim	mycoparasite	1.5012880874122769
+Covering soil	SRR40900396	cover	Prim	mycoparasite	1.610405698358625
+Covering soil	SRR40900397	cover	Myc	mycoparasite	2.9814145585957665
+Covering soil	SRR40900398	cover	Myc	mycoparasite	2.8839663741792969
+Covering soil	SRR40900399	cover	Pre	mycoparasite	0.51364491844416571
+Covering soil	SRR40900400	cover	Pre	mycoparasite	0.2878955350487109
+Greenhouse soil	A2-1	GH2	A	mycoparasite	0.54314797933758741
+Greenhouse soil	A2-2	GH2	A	mycoparasite	0.70942343967850396
+Greenhouse soil	A2-3	GH2	A	mycoparasite	1.1203033436745951
+Greenhouse soil	A3-1	GH3	A	mycoparasite	0.64762670957361235
+Greenhouse soil	A3-2	GH3	A	mycoparasite	0.20337360928340711
+Greenhouse soil	A3-3	GH3	A	mycoparasite	0.087515862250032828
+Greenhouse soil	A4-1	GH4	A	mycoparasite	2.2551525544375064
+Greenhouse soil	A4-2	GH4	A	mycoparasite	1.3990649640639174
+Greenhouse soil	A4-3	GH4	A	mycoparasite	2.0168670375022431
+Greenhouse soil	M2-1	GH2	M	mycoparasite	0.48467990053525523
+Greenhouse soil	M2-2	GH2	M	mycoparasite	46.785654712260218
+Greenhouse soil	M2-3	GH2	M	mycoparasite	8.7271703557729534
+Greenhouse soil	M3-1	GH3	M	mycoparasite	0.5682646073145855
+Greenhouse soil	M3-2	GH3	M	mycoparasite	0.23801428085685142
+Greenhouse soil	M3-3	GH3	M	mycoparasite	6.9208728234516208
+Greenhouse soil	M4-1	GH4	M	mycoparasite	4.8346627719731856
+Greenhouse soil	M4-2	GH4	M	mycoparasite	1.5203829972435805
+Greenhouse soil	M4-3	GH4	M	mycoparasite	2.3214596003475236
+Tan substrate	SRR12932904	C1	45	mycoparasite	1.1792294807370183
+Tan substrate	SRR12932905	NC	45	mycoparasite	0.41379310344827586
+Tan substrate	SRR12932906	NC	45	mycoparasite	1.3064779531845399
+Tan substrate	SRR12932907	NC	45	mycoparasite	0.58903488898957856
+Tan substrate	SRR12932908	C2	0	mycoparasite	0.46513079852656553
+Tan substrate	SRR12932909	C2	0	mycoparasite	0.36182052855419899
+Tan substrate	SRR12932910	C2	135	mycoparasite	0.79535026001835429
+Tan substrate	SRR12932911	C2	135	mycoparasite	0.64887810794420864
+Tan substrate	SRR12932912	C2	135	mycoparasite	1.1527302193062707
+Tan substrate	SRR12932913	C2	0	mycoparasite	0.44975404075895986
+Tan substrate	SRR12932914	C1	135	mycoparasite	0.066123509269099059
+Tan substrate	SRR12932915	C1	135	mycoparasite	0.10646156520227698
+Tan substrate	SRR12932916	C1	135	mycoparasite	0.049015102778543637
+Tan substrate	SRR12932917	NC	135	mycoparasite	0.032269630692004302
+Tan substrate	SRR12932918	NC	135	mycoparasite	0.05972069092245498
+Tan substrate	SRR12932919	NC	135	mycoparasite	0.036790856245861023
+Tan substrate	SRR12932920	C2	90	mycoparasite	0.23455342262823281
+Tan substrate	SRR12932921	C2	90	mycoparasite	0.29758054082028723
+Tan substrate	SRR12932922	C2	90	mycoparasite	0.60015898251192368
+Tan substrate	SRR12932923	C1	90	mycoparasite	0.18628281117696868
+Tan substrate	SRR12932924	C1	0	mycoparasite	0.17738120834229196
+Tan substrate	SRR12932925	C1	90	mycoparasite	0.67796610169491534
+Tan substrate	SRR12932926	C1	90	mycoparasite	0.39615166949632147
+Tan substrate	SRR12932927	NC	90	mycoparasite	3.9668738860148678
+Tan substrate	SRR12932928	NC	90	mycoparasite	4.0843762221353144
+Tan substrate	SRR12932929	NC	90	mycoparasite	8.8777381067258503
+Tan substrate	SRR12932930	C2	45	mycoparasite	1.1259890444309191
+Tan substrate	SRR12932931	C2	45	mycoparasite	0.59664643555189789
+Tan substrate	SRR12932932	C2	45	mycoparasite	1.2785072563925364
+Tan substrate	SRR12932933	C1	45	mycoparasite	1.1188607962801511
+Tan substrate	SRR12932934	C1	45	mycoparasite	1.2620746565700693
+Tan substrate	SRR12932935	C1	0	mycoparasite	0.18236872892436859
+Tan substrate	SRR12932936	C1	0	mycoparasite	0.13241525423728812
+Covering soil	SRR40900377	cover	Myc	nectar/tap_saprotroph	6.4056286326093597
+Covering soil	SRR40900378	cover	Myc	nectar/tap_saprotroph	6.7931529806080917
+Covering soil	SRR40900379	cover	Myc	nectar/tap_saprotroph	7.1862615587846763
+Covering soil	SRR40900380	cover	Myc	nectar/tap_saprotroph	6.6827602449364099
+Covering soil	SRR40900381	cover	Pre	nectar/tap_saprotroph	12.689979532291076
+Covering soil	SRR40900382	cover	Pre	nectar/tap_saprotroph	11.799419049075066
+Covering soil	SRR40900383	cover	Pre	nectar/tap_saprotroph	12.451118661452657
+Covering soil	SRR40900384	cover	Fruit	nectar/tap_saprotroph	3.8641272334576868
+Covering soil	SRR40900385	cover	Fruit	nectar/tap_saprotroph	3.2123534715960327
+Covering soil	SRR40900386	cover	Fruit	nectar/tap_saprotroph	3.5389933790355652
+Covering soil	SRR40900387	cover	Fruit	nectar/tap_saprotroph	3.0573248407643314
+Covering soil	SRR40900388	cover	Pre	nectar/tap_saprotroph	12.972216121238745
+Covering soil	SRR40900389	cover	Fruit	nectar/tap_saprotroph	3.3061929434986435
+Covering soil	SRR40900390	cover	Fruit	nectar/tap_saprotroph	3.3678455095393205
+Covering soil	SRR40900391	cover	Prim	nectar/tap_saprotroph	7.606142728093948
+Covering soil	SRR40900392	cover	Prim	nectar/tap_saprotroph	9.5676707327192752
+Covering soil	SRR40900393	cover	Prim	nectar/tap_saprotroph	9.0214716116438947
+Covering soil	SRR40900394	cover	Prim	nectar/tap_saprotroph	8.9802631578947363
+Covering soil	SRR40900395	cover	Prim	nectar/tap_saprotroph	7.8617748956205036
+Covering soil	SRR40900396	cover	Prim	nectar/tap_saprotroph	8.9811087023846401
+Covering soil	SRR40900397	cover	Myc	nectar/tap_saprotroph	7.2792978833247286
+Covering soil	SRR40900398	cover	Myc	nectar/tap_saprotroph	6.7313002393078483
+Covering soil	SRR40900399	cover	Pre	nectar/tap_saprotroph	12.166718946047679
+Covering soil	SRR40900400	cover	Pre	nectar/tap_saprotroph	13.288178289592063
+Greenhouse soil	A2-1	GH2	A	nectar/tap_saprotroph	0.018991188088726831
+Greenhouse soil	A2-2	GH2	A	nectar/tap_saprotroph	0.0082014270483064047
+Greenhouse soil	A2-3	GH2	A	nectar/tap_saprotroph	0.025853154084798349
+Greenhouse soil	A3-1	GH3	A	nectar/tap_saprotroph	0.048270313757039419
+Greenhouse soil	A3-2	GH3	A	nectar/tap_saprotroph	0.0059815767436296212
+Greenhouse soil	A3-3	GH3	A	nectar/tap_saprotroph	0.026254758675009846
+Greenhouse soil	A4-1	GH4	A	nectar/tap_saprotroph	0.025884103924677253
+Greenhouse soil	A4-2	GH4	A	nectar/tap_saprotroph	0
+Greenhouse soil	A4-3	GH4	A	nectar/tap_saprotroph	0
+Greenhouse soil	M2-1	GH2	M	nectar/tap_saprotroph	0.012643823492224046
+Greenhouse soil	M2-2	GH2	M	nectar/tap_saprotroph	0
+Greenhouse soil	M2-3	GH2	M	nectar/tap_saprotroph	0.0070380406094943167
+Greenhouse soil	M3-1	GH3	M	nectar/tap_saprotroph	0
+Greenhouse soil	M3-2	GH3	M	nectar/tap_saprotroph	0
+Greenhouse soil	M3-3	GH3	M	nectar/tap_saprotroph	0
+Greenhouse soil	M4-1	GH4	M	nectar/tap_saprotroph	0.02995918061641014
+Greenhouse soil	M4-2	GH4	M	nectar/tap_saprotroph	0.023211954156390539
+Greenhouse soil	M4-3	GH4	M	nectar/tap_saprotroph	0.031277150304083401
+Tan substrate	SRR12932904	C1	45	nectar/tap_saprotroph	0.11390284757118929
+Tan substrate	SRR12932905	NC	45	nectar/tap_saprotroph	0
+Tan substrate	SRR12932906	NC	45	nectar/tap_saprotroph	0
+Tan substrate	SRR12932907	NC	45	nectar/tap_saprotroph	0.49841413683733582
+Tan substrate	SRR12932908	C2	0	nectar/tap_saprotroph	0.018730099269526127
+Tan substrate	SRR12932909	C2	0	nectar/tap_saprotroph	0.010579547618543832
+Tan substrate	SRR12932910	C2	135	nectar/tap_saprotroph	0
+Tan substrate	SRR12932911	C2	135	nectar/tap_saprotroph	0
+Tan substrate	SRR12932912	C2	135	nectar/tap_saprotroph	0
+Tan substrate	SRR12932913	C2	0	nectar/tap_saprotroph	0.033731553056921992
+Tan substrate	SRR12932914	C1	135	nectar/tap_saprotroph	0
+Tan substrate	SRR12932915	C1	135	nectar/tap_saprotroph	0
+Tan substrate	SRR12932916	C1	135	nectar/tap_saprotroph	0
+Tan substrate	SRR12932917	NC	135	nectar/tap_saprotroph	0
+Tan substrate	SRR12932918	NC	135	nectar/tap_saprotroph	0.045938993017273062
+Tan substrate	SRR12932919	NC	135	nectar/tap_saprotroph	0.029432684996688822
+Tan substrate	SRR12932920	C2	90	nectar/tap_saprotroph	0
+Tan substrate	SRR12932921	C2	90	nectar/tap_saprotroph	0.017251045844654332
+Tan substrate	SRR12932922	C2	90	nectar/tap_saprotroph	0
+Tan substrate	SRR12932923	C1	90	nectar/tap_saprotroph	0
+Tan substrate	SRR12932924	C1	0	nectar/tap_saprotroph	0.018813158460546119
+Tan substrate	SRR12932925	C1	90	nectar/tap_saprotroph	0
+Tan substrate	SRR12932926	C1	90	nectar/tap_saprotroph	0
+Tan substrate	SRR12932927	NC	90	nectar/tap_saprotroph	0.069556144850671645
+Tan substrate	SRR12932928	NC	90	nectar/tap_saprotroph	0.02933124755572937
+Tan substrate	SRR12932929	NC	90	nectar/tap_saprotroph	0.15680787416771205
+Tan substrate	SRR12932930	C2	45	nectar/tap_saprotroph	0
+Tan substrate	SRR12932931	C2	45	nectar/tap_saprotroph	0.061722045057092889
+Tan substrate	SRR12932932	C2	45	nectar/tap_saprotroph	0
+Tan substrate	SRR12932933	C1	45	nectar/tap_saprotroph	0.1089799476896251
+Tan substrate	SRR12932934	C1	45	nectar/tap_saprotroph	0
+Tan substrate	SRR12932935	C1	0	nectar/tap_saprotroph	0
+Tan substrate	SRR12932936	C1	0	nectar/tap_saprotroph	0
+Covering soil	SRR40900377	cover	Myc	plant_pathogen	13.600489446313857
+Covering soil	SRR40900378	cover	Myc	plant_pathogen	14.478094326071345
+Covering soil	SRR40900379	cover	Myc	plant_pathogen	13.546895640686923
+Covering soil	SRR40900380	cover	Myc	plant_pathogen	13.771785209609044
+Covering soil	SRR40900381	cover	Pre	plant_pathogen	14.890621144159446
+Covering soil	SRR40900382	cover	Pre	plant_pathogen	14.335728481883505
+Covering soil	SRR40900383	cover	Pre	plant_pathogen	15.005769600615421
+Covering soil	SRR40900384	cover	Fruit	plant_pathogen	9.4993127822501489
+Covering soil	SRR40900385	cover	Fruit	plant_pathogen	9.2369251577998188
+Covering soil	SRR40900386	cover	Fruit	plant_pathogen	9.2459131657584841
+Covering soil	SRR40900387	cover	Fruit	plant_pathogen	9.3051534452808333
+Covering soil	SRR40900388	cover	Pre	plant_pathogen	14.386119042389634
+Covering soil	SRR40900389	cover	Fruit	plant_pathogen	9.3264248704663206
+Covering soil	SRR40900390	cover	Fruit	plant_pathogen	9.1670544439274071
+Covering soil	SRR40900391	cover	Prim	plant_pathogen	9.051490514905149
+Covering soil	SRR40900392	cover	Prim	plant_pathogen	7.949547755372997
+Covering soil	SRR40900393	cover	Prim	plant_pathogen	8.4783162182805736
+Covering soil	SRR40900394	cover	Prim	plant_pathogen	9.2434210526315788
+Covering soil	SRR40900395	cover	Prim	plant_pathogen	9.7272808030558746
+Covering soil	SRR40900396	cover	Prim	plant_pathogen	9.0895013936203153
+Covering soil	SRR40900397	cover	Myc	plant_pathogen	15.397521941146101
+Covering soil	SRR40900398	cover	Myc	plant_pathogen	14.063938148125423
+Covering soil	SRR40900399	cover	Pre	plant_pathogen	13.911543287327477
+Covering soil	SRR40900400	cover	Pre	plant_pathogen	14.691669022954528
+Greenhouse soil	A2-1	GH2	A	plant_pathogen	11.782133090246125
+Greenhouse soil	A2-2	GH2	A	plant_pathogen	9.7761010415812351
+Greenhouse soil	A2-3	GH2	A	plant_pathogen	19.575146501206479
+Greenhouse soil	A3-1	GH3	A	plant_pathogen	6.3837489943684638
+Greenhouse soil	A3-2	GH3	A	plant_pathogen	8.3383179806196921
+Greenhouse soil	A3-3	GH3	A	plant_pathogen	12.615411543342232
+Greenhouse soil	A4-1	GH4	A	plant_pathogen	6.9951790856440281
+Greenhouse soil	A4-2	GH4	A	plant_pathogen	7.3721303468006409
+Greenhouse soil	A4-3	GH4	A	plant_pathogen	8.8067468150008992
+Greenhouse soil	M2-1	GH2	M	plant_pathogen	8.142622328992287
+Greenhouse soil	M2-2	GH2	M	plant_pathogen	6.8156797331109269
+Greenhouse soil	M2-3	GH2	M	plant_pathogen	15.219762818031461
+Greenhouse soil	M3-1	GH3	M	plant_pathogen	26.023604837534609
+Greenhouse soil	M3-2	GH3	M	plant_pathogen	20.707242434546071
+Greenhouse soil	M3-3	GH3	M	plant_pathogen	39.288075821027121
+Greenhouse soil	M4-1	GH4	M	plant_pathogen	7.5646931056435589
+Greenhouse soil	M4-2	GH4	M	plant_pathogen	16.58784273901059
+Greenhouse soil	M4-3	GH4	M	plant_pathogen	16.622067767158992
+Tan substrate	SRR12932904	C1	45	plant_pathogen	20.777219430485765
+Tan substrate	SRR12932905	NC	45	plant_pathogen	2.3793103448275863
+Tan substrate	SRR12932906	NC	45	plant_pathogen	3.2117583015786608
+Tan substrate	SRR12932907	NC	45	plant_pathogen	2.0842772995015859
+Tan substrate	SRR12932908	C2	0	plant_pathogen	0.6992570393956421
+Tan substrate	SRR12932909	C2	0	plant_pathogen	0.51205010473752133
+Tan substrate	SRR12932910	C2	135	plant_pathogen	0.28842372066599659
+Tan substrate	SRR12932911	C2	135	plant_pathogen	0.42753183747725898
+Tan substrate	SRR12932912	C2	135	plant_pathogen	0.34503489557466616
+Tan substrate	SRR12932913	C2	0	plant_pathogen	0.64933239634574846
+Tan substrate	SRR12932914	C1	135	plant_pathogen	8.0977683315621682
+Tan substrate	SRR12932915	C1	135	plant_pathogen	5.1145004997175514
+Tan substrate	SRR12932916	C1	135	plant_pathogen	9.6100235885182137
+Tan substrate	SRR12932917	NC	135	plant_pathogen	8.2502689135891014
+Tan substrate	SRR12932918	NC	135	plant_pathogen	9.1786108048511572
+Tan substrate	SRR12932919	NC	135	plant_pathogen	7.7579652203772289
+Tan substrate	SRR12932920	C2	90	plant_pathogen	0.36417505092278257
+Tan substrate	SRR12932921	C2	90	plant_pathogen	0.16388493552421615
+Tan substrate	SRR12932922	C2	90	plant_pathogen	0.54451510333863284
+Tan substrate	SRR12932923	C1	90	plant_pathogen	3.4208298052497885
+Tan substrate	SRR12932924	C1	0	plant_pathogen	0.2123199311975919
+Tan substrate	SRR12932925	C1	90	plant_pathogen	3.8965577494321155
+Tan substrate	SRR12932926	C1	90	plant_pathogen	3.8117114417923368
+Tan substrate	SRR12932927	NC	90	plant_pathogen	14.093813850367344
+Tan substrate	SRR12932928	NC	90	plant_pathogen	13.898122800156433
+Tan substrate	SRR12932929	NC	90	plant_pathogen	16.648171378944319
+Tan substrate	SRR12932930	C2	45	plant_pathogen	5.6147291539866098
+Tan substrate	SRR12932931	C2	45	plant_pathogen	5.2772348523814419
+Tan substrate	SRR12932932	C2	45	plant_pathogen	8.1029716655148594
+Tan substrate	SRR12932933	C1	45	plant_pathogen	11.515547805870387
+Tan substrate	SRR12932934	C1	45	plant_pathogen	8.1500898014659491
+Tan substrate	SRR12932935	C1	0	plant_pathogen	0.16516413185603193
+Tan substrate	SRR12932936	C1	0	plant_pathogen	0.17926988265971316
+Covering soil	SRR40900377	cover	Myc	protistan_parasite	0.048944631385744876
+Covering soil	SRR40900378	cover	Myc	protistan_parasite	0
+Covering soil	SRR40900379	cover	Myc	protistan_parasite	0
+Covering soil	SRR40900380	cover	Myc	protistan_parasite	0
+Covering soil	SRR40900381	cover	Pre	protistan_parasite	0
+Covering soil	SRR40900382	cover	Pre	protistan_parasite	0
+Covering soil	SRR40900383	cover	Pre	protistan_parasite	0
+Covering soil	SRR40900384	cover	Fruit	protistan_parasite	0.42803848419399171
+Covering soil	SRR40900385	cover	Fruit	protistan_parasite	0.41704238052299369
+Covering soil	SRR40900386	cover	Fruit	protistan_parasite	0.44530380266010428
+Covering soil	SRR40900387	cover	Fruit	protistan_parasite	0.44006948465547191
+Covering soil	SRR40900388	cover	Pre	protistan_parasite	0
+Covering soil	SRR40900389	cover	Fruit	protistan_parasite	0.1295336787564767
+Covering soil	SRR40900390	cover	Fruit	protistan_parasite	0.47114937180083755
+Covering soil	SRR40900391	cover	Prim	protistan_parasite	0
+Covering soil	SRR40900392	cover	Prim	protistan_parasite	0
+Covering soil	SRR40900393	cover	Prim	protistan_parasite	0
+Covering soil	SRR40900394	cover	Prim	protistan_parasite	0
+Covering soil	SRR40900395	cover	Prim	protistan_parasite	0
+Covering soil	SRR40900396	cover	Prim	protistan_parasite	0.10839269123567667
+Covering soil	SRR40900397	cover	Myc	protistan_parasite	0
+Covering soil	SRR40900398	cover	Myc	protistan_parasite	0
+Covering soil	SRR40900399	cover	Pre	protistan_parasite	0
+Covering soil	SRR40900400	cover	Pre	protistan_parasite	0.02184921471351824
+Greenhouse soil	A2-1	GH2	A	protistan_parasite	0
+Greenhouse soil	A2-2	GH2	A	protistan_parasite	0
+Greenhouse soil	A2-3	GH2	A	protistan_parasite	0
+Greenhouse soil	A3-1	GH3	A	protistan_parasite	0
+Greenhouse soil	A3-2	GH3	A	protistan_parasite	0
+Greenhouse soil	A3-3	GH3	A	protistan_parasite	0
+Greenhouse soil	A4-1	GH4	A	protistan_parasite	0
+Greenhouse soil	A4-2	GH4	A	protistan_parasite	0
+Greenhouse soil	A4-3	GH4	A	protistan_parasite	0
+Greenhouse soil	M2-1	GH2	M	protistan_parasite	0
+Greenhouse soil	M2-2	GH2	M	protistan_parasite	0
+Greenhouse soil	M2-3	GH2	M	protistan_parasite	0
+Greenhouse soil	M3-1	GH3	M	protistan_parasite	0
+Greenhouse soil	M3-2	GH3	M	protistan_parasite	0
+Greenhouse soil	M3-3	GH3	M	protistan_parasite	0
+Greenhouse soil	M4-1	GH4	M	protistan_parasite	0
+Greenhouse soil	M4-2	GH4	M	protistan_parasite	0
+Greenhouse soil	M4-3	GH4	M	protistan_parasite	0
+Tan substrate	SRR12932904	C1	45	protistan_parasite	0
+Tan substrate	SRR12932905	NC	45	protistan_parasite	0
+Tan substrate	SRR12932906	NC	45	protistan_parasite	0
+Tan substrate	SRR12932907	NC	45	protistan_parasite	0
+Tan substrate	SRR12932908	C2	0	protistan_parasite	0
+Tan substrate	SRR12932909	C2	0	protistan_parasite	0
+Tan substrate	SRR12932910	C2	135	protistan_parasite	0.14858191670672552
+Tan substrate	SRR12932911	C2	135	protistan_parasite	0.18799272286234081
+Tan substrate	SRR12932912	C2	135	protistan_parasite	0.25093446950884807
+Tan substrate	SRR12932913	C2	0	protistan_parasite	0
+Tan substrate	SRR12932914	C1	135	protistan_parasite	1.5420946983114889
+Tan substrate	SRR12932915	C1	135	protistan_parasite	2.250901664276713
+Tan substrate	SRR12932916	C1	135	protistan_parasite	0.95273106025794196
+Tan substrate	SRR12932917	NC	135	protistan_parasite	5.1810684833273575
+Tan substrate	SRR12932918	NC	135	protistan_parasite	2.5633958103638368
+Tan substrate	SRR12932919	NC	135	protistan_parasite	2.2957494297417282
+Tan substrate	SRR12932920	C2	90	protistan_parasite	0.83328189617924808
+Tan substrate	SRR12932921	C2	90	protistan_parasite	1.1083796955190408
+Tan substrate	SRR12932922	C2	90	protistan_parasite	0.85055643879173304
+Tan substrate	SRR12932923	C1	90	protistan_parasite	3.7425910245554617
+Tan substrate	SRR12932924	C1	0	protistan_parasite	0
+Tan substrate	SRR12932925	C1	90	protistan_parasite	1.7228726192556352
+Tan substrate	SRR12932926	C1	90	protistan_parasite	2.267052831319285
+Tan substrate	SRR12932927	NC	90	protistan_parasite	4.8406729557014305
+Tan substrate	SRR12932928	NC	90	protistan_parasite	11.639616738365271
+Tan substrate	SRR12932929	NC	90	protistan_parasite	5.7053941908713695
+Tan substrate	SRR12932930	C2	45	protistan_parasite	0
+Tan substrate	SRR12932931	C2	45	protistan_parasite	0
+Tan substrate	SRR12932932	C2	45	protistan_parasite	0.069108500345542501
+Tan substrate	SRR12932933	C1	45	protistan_parasite	0
+Tan substrate	SRR12932934	C1	45	protistan_parasite	0
+Tan substrate	SRR12932935	C1	0	protistan_parasite	0
+Tan substrate	SRR12932936	C1	0	protistan_parasite	0
+Covering soil	SRR40900377	cover	Myc	soil_saprotroph	45.714285714285715
+Covering soil	SRR40900378	cover	Myc	soil_saprotroph	45.002394062724434
+Covering soil	SRR40900379	cover	Myc	soil_saprotroph	46.294583883751649
+Covering soil	SRR40900380	cover	Myc	soil_saprotroph	45.79604333490343
+Covering soil	SRR40900381	cover	Pre	soil_saprotroph	13.274978588744213
+Covering soil	SRR40900382	cover	Pre	soil_saprotroph	13.028588900779697
+Covering soil	SRR40900383	cover	Pre	soil_saprotroph	12.247579973075199
+Covering soil	SRR40900384	cover	Fruit	soil_saprotroph	38.228941684665216
+Covering soil	SRR40900385	cover	Fruit	soil_saprotroph	41.383002705139759
+Covering soil	SRR40900386	cover	Fruit	soil_saprotroph	40.950372063045641
+Covering soil	SRR40900387	cover	Fruit	soil_saprotroph	42.773595830920669
+Covering soil	SRR40900388	cover	Pre	soil_saprotroph	12.066220074676037
+Covering soil	SRR40900389	cover	Fruit	soil_saprotroph	39.433752775721686
+Covering soil	SRR40900390	cover	Fruit	soil_saprotroph	42.042810609585857
+Covering soil	SRR40900391	cover	Prim	soil_saprotroph	10.713640469738031
+Covering soil	SRR40900392	cover	Prim	soil_saprotroph	11.725168035847648
+Covering soil	SRR40900393	cover	Prim	soil_saprotroph	10.820673852159889
+Covering soil	SRR40900394	cover	Prim	soil_saprotroph	10.953947368421053
+Covering soil	SRR40900395	cover	Prim	soil_saprotroph	13.325042195966954
+Covering soil	SRR40900396	cover	Prim	soil_saprotroph	11.117993186745121
+Covering soil	SRR40900397	cover	Myc	soil_saprotroph	43.443469282395455
+Covering soil	SRR40900398	cover	Myc	soil_saprotroph	43.885377676873041
+Covering soil	SRR40900399	cover	Pre	soil_saprotroph	13.399205353408616
+Covering soil	SRR40900400	cover	Pre	soil_saprotroph	12.392360486337815
+Greenhouse soil	A2-1	GH2	A	soil_saprotroph	18.831662108781526
+Greenhouse soil	A2-2	GH2	A	soil_saprotroph	17.924218814073647
+Greenhouse soil	A2-3	GH2	A	soil_saprotroph	19.480351602895553
+Greenhouse soil	A3-1	GH3	A	soil_saprotroph	36.878519710378121
+Greenhouse soil	A3-2	GH3	A	soil_saprotroph	42.893886828568014
+Greenhouse soil	A3-3	GH3	A	soil_saprotroph	36.047783660788511
+Greenhouse soil	A4-1	GH4	A	soil_saprotroph	23.41864302585175
+Greenhouse soil	A4-2	GH4	A	soil_saprotroph	21.551182750680344
+Greenhouse soil	A4-3	GH4	A	soil_saprotroph	29.510138166158267
+Greenhouse soil	M2-1	GH2	M	soil_saprotroph	1.8502128376954523
+Greenhouse soil	M2-2	GH2	M	soil_saprotroph	2.6522101751459548
+Greenhouse soil	M2-3	GH2	M	soil_saprotroph	8.2661786958510746
+Greenhouse soil	M3-1	GH3	M	soil_saprotroph	16.960512895235322
+Greenhouse soil	M3-2	GH3	M	soil_saprotroph	20.673240394423665
+Greenhouse soil	M3-3	GH3	M	soil_saprotroph	33.149658364558078
+Greenhouse soil	M4-1	GH4	M	soil_saprotroph	28.760813391753736
+Greenhouse soil	M4-2	GH4	M	soil_saprotroph	34.95720295952416
+Greenhouse soil	M4-3	GH4	M	soil_saprotroph	20.611642050390966
+Tan substrate	SRR12932904	C1	45	soil_saprotroph	5.2596314907872701
+Tan substrate	SRR12932905	NC	45	soil_saprotroph	2.3793103448275863
+Tan substrate	SRR12932906	NC	45	soil_saprotroph	0.979858464888405
+Tan substrate	SRR12932907	NC	45	soil_saprotroph	1.4952424105120072
+Tan substrate	SRR12932908	C2	0	soil_saprotroph	76.746581756883316
+Tan substrate	SRR12932909	C2	0	soil_saprotroph	77.880281839148552
+Tan substrate	SRR12932910	C2	135	soil_saprotroph	9.1683782720797105
+Tan substrate	SRR12932911	C2	135	soil_saprotroph	12.164948453608247
+Tan substrate	SRR12932912	C2	135	soil_saprotroph	11.778236662571555
+Tan substrate	SRR12932913	C2	0	soil_saprotroph	76.764581869290225
+Tan substrate	SRR12932914	C1	135	soil_saprotroph	3.6273467941905779
+Tan substrate	SRR12932915	C1	135	soil_saprotroph	2.5376960848216221
+Tan substrate	SRR12932916	C1	135	soil_saprotroph	3.329963545017308
+Tan substrate	SRR12932917	NC	135	soil_saprotroph	2.240946575833632
+Tan substrate	SRR12932918	NC	135	soil_saprotroph	4.6122748989342153
+Tan substrate	SRR12932919	NC	135	soil_saprotroph	2.5753599372102718
+Tan substrate	SRR12932920	C2	90	soil_saprotroph	5.2836244676254553
+Tan substrate	SRR12932921	C2	90	soil_saprotroph	9.5958942510889731
+Tan substrate	SRR12932922	C2	90	soil_saprotroph	5.7869634340222573
+Tan substrate	SRR12932923	C1	90	soil_saprotroph	2.1507197290431836
+Tan substrate	SRR12932924	C1	0	soil_saprotroph	8.5788002580090303
+Tan substrate	SRR12932925	C1	90	soil_saprotroph	3.1591822470732134
+Tan substrate	SRR12932926	C1	90	soil_saprotroph	2.4667931688804554
+Tan substrate	SRR12932927	NC	90	soil_saprotroph	5.6970829891753247
+Tan substrate	SRR12932928	NC	90	soil_saprotroph	5.3382870551427448
+Tan substrate	SRR12932929	NC	90	soil_saprotroph	4.8417446685322787
+Tan substrate	SRR12932930	C2	45	soil_saprotroph	23.402312842361535
+Tan substrate	SRR12932931	C2	45	soil_saprotroph	22.590268490896001
+Tan substrate	SRR12932932	C2	45	soil_saprotroph	26.86592950932965
+Tan substrate	SRR12932933	C1	45	soil_saprotroph	3.4655623365300787
+Tan substrate	SRR12932934	C1	45	soil_saprotroph	6.7618076792388706
+Tan substrate	SRR12932935	C1	0	soil_saprotroph	9.9442571054985915
+Tan substrate	SRR12932936	C1	0	soil_saprotroph	7.6556388526727526
+Covering soil	SRR40900377	cover	Myc	unspecified_saprotroph	2.7286631997552764
+Covering soil	SRR40900378	cover	Myc	unspecified_saprotroph	2.1606416088101508
+Covering soil	SRR40900379	cover	Myc	unspecified_saprotroph	2.0541611624834877
+Covering soil	SRR40900380	cover	Myc	unspecified_saprotroph	2.4905793688177109
+Covering soil	SRR40900381	cover	Pre	unspecified_saprotroph	13.547881374384879
+Covering soil	SRR40900382	cover	Pre	unspecified_saprotroph	13.491820822504206
+Covering soil	SRR40900383	cover	Pre	unspecified_saprotroph	12.249182639912815
+Covering soil	SRR40900384	cover	Fruit	unspecified_saprotroph	15.731396033771844
+Covering soil	SRR40900385	cover	Fruit	unspecified_saprotroph	17.983543733092873
+Covering soil	SRR40900386	cover	Fruit	unspecified_saprotroph	19.001582000351554
+Covering soil	SRR40900387	cover	Fruit	unspecified_saprotroph	17.185871453387378
+Covering soil	SRR40900388	cover	Pre	unspecified_saprotroph	13.246760377772901
+Covering soil	SRR40900389	cover	Fruit	unspecified_saprotroph	17.252652356279299
+Covering soil	SRR40900390	cover	Fruit	unspecified_saprotroph	17.380176826430901
+Covering soil	SRR40900391	cover	Prim	unspecified_saprotroph	6.8654019873532066
+Covering soil	SRR40900392	cover	Prim	unspecified_saprotroph	5.8667330511990707
+Covering soil	SRR40900393	cover	Prim	unspecified_saprotroph	6.356615462955105
+Covering soil	SRR40900394	cover	Prim	unspecified_saprotroph	7.5328947368421062
+Covering soil	SRR40900395	cover	Prim	unspecified_saprotroph	6.8579550501909923
+Covering soil	SRR40900396	cover	Prim	unspecified_saprotroph	6.0235366986683196
+Covering soil	SRR40900397	cover	Myc	unspecified_saprotroph	2.381259679917398
+Covering soil	SRR40900398	cover	Myc	unspecified_saprotroph	2.8655580781738972
+Covering soil	SRR40900399	cover	Pre	unspecified_saprotroph	14.512756168966961
+Covering soil	SRR40900400	cover	Pre	unspecified_saprotroph	13.921805516284092
+Greenhouse soil	A2-1	GH2	A	unspecified_saprotroph	32.273625037982384
+Greenhouse soil	A2-2	GH2	A	unspecified_saprotroph	30.525711473796441
+Greenhouse soil	A2-3	GH2	A	unspecified_saprotroph	32.415546363322989
+Greenhouse soil	A3-1	GH3	A	unspecified_saprotroph	26.206757843925988
+Greenhouse soil	A3-2	GH3	A	unspecified_saprotroph	22.215576025840413
+Greenhouse soil	A3-3	GH3	A	unspecified_saprotroph	19.10033693606966
+Greenhouse soil	A4-1	GH4	A	unspecified_saprotroph	4.122043550004852
+Greenhouse soil	A4-2	GH4	A	unspecified_saprotroph	3.7994557253506382
+Greenhouse soil	A4-3	GH4	A	unspecified_saprotroph	4.3244213170644175
+Greenhouse soil	M2-1	GH2	M	unspecified_saprotroph	61.537488936654448
+Greenhouse soil	M2-2	GH2	M	unspecified_saprotroph	4.9107589658048374
+Greenhouse soil	M2-3	GH2	M	unspecified_saprotroph	15.825034310447968
+Greenhouse soil	M3-1	GH3	M	unspecified_saprotroph	16.989654669969401
+Greenhouse soil	M3-2	GH3	M	unspecified_saprotroph	18.361101666099966
+Greenhouse soil	M3-3	GH3	M	unspecified_saprotroph	8.0449636323561826
+Greenhouse soil	M4-1	GH4	M	unspecified_saprotroph	4.1381118226416502
+Greenhouse soil	M4-2	GH4	M	unspecified_saprotroph	11.516030755839257
+Greenhouse soil	M4-3	GH4	M	unspecified_saprotroph	7.7463075586446575
+Tan substrate	SRR12932904	C1	45	unspecified_saprotroph	5.87604690117253
+Tan substrate	SRR12932905	NC	45	unspecified_saprotroph	64.482758620689665
+Tan substrate	SRR12932906	NC	45	unspecified_saprotroph	60.968971148611871
+Tan substrate	SRR12932907	NC	45	unspecified_saprotroph	67.829632985953793
+Tan substrate	SRR12932908	C2	0	unspecified_saprotroph	1.3829056627333458
+Tan substrate	SRR12932909	C2	0	unspecified_saprotroph	0.93523200947927476
+Tan substrate	SRR12932910	C2	135	unspecified_saprotroph	52.624218852423198
+Tan substrate	SRR12932911	C2	135	unspecified_saprotroph	58.286840509399639
+Tan substrate	SRR12932912	C2	135	unspecified_saprotroph	50.939697310296154
+Tan substrate	SRR12932913	C2	0	unspecified_saprotroph	1.0203794799718902
+Tan substrate	SRR12932914	C1	135	unspecified_saprotroph	69.00224347620734
+Tan substrate	SRR12932915	C1	135	unspecified_saprotroph	77.291096336853087
+Tan substrate	SRR12932916	C1	135	unspecified_saprotroph	73.302086205312008
+Tan substrate	SRR12932917	NC	135	unspecified_saprotroph	51.685191825026898
+Tan substrate	SRR12932918	NC	135	unspecified_saprotroph	58.494119808893799
+Tan substrate	SRR12932919	NC	135	unspecified_saprotroph	62.998209511662708
+Tan substrate	SRR12932920	C2	90	unspecified_saprotroph	28.251342509721621
+Tan substrate	SRR12932921	C2	90	unspecified_saprotroph	27.623237158752751
+Tan substrate	SRR12932922	C2	90	unspecified_saprotroph	38.434022257551668
+Tan substrate	SRR12932923	C1	90	unspecified_saprotroph	51.701947502116852
+Tan substrate	SRR12932924	C1	0	unspecified_saprotroph	2.4053966888841112
+Tan substrate	SRR12932925	C1	90	unspecified_saprotroph	71.417088939367474
+Tan substrate	SRR12932926	C1	90	unspecified_saprotroph	66.992909218016578
+Tan substrate	SRR12932927	NC	90	unspecified_saprotroph	19.677868104160325
+Tan substrate	SRR12932928	NC	90	unspecified_saprotroph	17.302991787250683
+Tan substrate	SRR12932929	NC	90	unspecified_saprotroph	17.340538454115602
+Tan substrate	SRR12932930	C2	45	unspecified_saprotroph	30.340839926962872
+Tan substrate	SRR12932931	C2	45	unspecified_saprotroph	22.219936220553443
+Tan substrate	SRR12932932	C2	45	unspecified_saprotroph	30.649619903248098
+Tan substrate	SRR12932933	C1	45	unspecified_saprotroph	6.5170008718395813
+Tan substrate	SRR12932934	C1	45	unspecified_saprotroph	10.266491917868064
+Tan substrate	SRR12932935	C1	0	unspecified_saprotroph	3.0796228752322619
+Tan substrate	SRR12932936	C1	0	unspecified_saprotroph	1.745844198174707
+Covering soil	SRR40900377	cover	Myc	wood_saprotroph	2.3799327011318447
+Covering soil	SRR40900378	cover	Myc	wood_saprotroph	2.2743595882212109
+Covering soil	SRR40900379	cover	Myc	wood_saprotroph	2.3645970937912817
+Covering soil	SRR40900380	cover	Myc	wood_saprotroph	2.0607630711257654
+Covering soil	SRR40900381	cover	Pre	wood_saprotroph	2.9714468202470643
+Covering soil	SRR40900382	cover	Pre	wood_saprotroph	2.8757070784283743
+Covering soil	SRR40900383	cover	Pre	wood_saprotroph	3.5386883774600935
+Covering soil	SRR40900384	cover	Fruit	wood_saprotroph	1.1388179854702534
+Covering soil	SRR40900385	cover	Fruit	wood_saprotroph	1.0256988277727683
+Covering soil	SRR40900386	cover	Fruit	wood_saprotroph	1.1366965488955292
+Covering soil	SRR40900387	cover	Fruit	wood_saprotroph	1.1754487550665893
+Covering soil	SRR40900388	cover	Pre	wood_saprotroph	3.1654952778387875
+Covering soil	SRR40900389	cover	Fruit	wood_saprotroph	1.1843079200592153
+Covering soil	SRR40900390	cover	Fruit	wood_saprotroph	1.0004653327128898
+Covering soil	SRR40900391	cover	Prim	wood_saprotroph	31.897018970189698
+Covering soil	SRR40900392	cover	Prim	wood_saprotroph	30.926894033690154
+Covering soil	SRR40900393	cover	Prim	wood_saprotroph	33.183399813290336
+Covering soil	SRR40900394	cover	Prim	wood_saprotroph	32.532894736842103
+Covering soil	SRR40900395	cover	Prim	wood_saprotroph	30.869681087323443
+Covering soil	SRR40900396	cover	Prim	wood_saprotroph	34.159182409414676
+Covering soil	SRR40900397	cover	Myc	wood_saprotroph	1.7746515229736706
+Covering soil	SRR40900398	cover	Myc	wood_saprotroph	2.5894336380929008
+Covering soil	SRR40900399	cover	Pre	wood_saprotroph	3.2870660811375991
+Covering soil	SRR40900400	cover	Pre	wood_saprotroph	3.2593887360871912
+Greenhouse soil	A2-1	GH2	A	wood_saprotroph	11.341537526587665
+Greenhouse soil	A2-2	GH2	A	wood_saprotroph	10.518330189452966
+Greenhouse soil	A2-3	GH2	A	wood_saprotroph	6.8984832816270272
+Greenhouse soil	A3-1	GH3	A	wood_saprotroph	3.2864038616251006
+Greenhouse soil	A3-2	GH3	A	wood_saprotroph	6.5199186505562858
+Greenhouse soil	A3-3	GH3	A	wood_saprotroph	4.3276593882641228
+Greenhouse soil	A4-1	GH4	A	wood_saprotroph	11.51195522050021
+Greenhouse soil	A4-2	GH4	A	wood_saprotroph	9.0956667364454695
+Greenhouse soil	A4-3	GH4	A	wood_saprotroph	14.609725462049166
+Greenhouse soil	M2-1	GH2	M	wood_saprotroph	3.8732245964513003
+Greenhouse soil	M2-2	GH2	M	wood_saprotroph	1.3577981651376148
+Greenhouse soil	M2-3	GH2	M	wood_saprotroph	10.835063518316501
+Greenhouse soil	M3-1	GH3	M	wood_saprotroph	6.6880373014716596
+Greenhouse soil	M3-2	GH3	M	wood_saprotroph	4.658279496769806
+Greenhouse soil	M3-3	GH3	M	wood_saprotroph	1.972669164646242
+Greenhouse soil	M4-1	GH4	M	wood_saprotroph	27.169231921506952
+Greenhouse soil	M4-2	GH4	M	wood_saprotroph	10.596257072392282
+Greenhouse soil	M4-3	GH4	M	wood_saprotroph	9.7827975673327536
+Tan substrate	SRR12932904	C1	45	wood_saprotroph	0.09380234505862646
+Tan substrate	SRR12932905	NC	45	wood_saprotroph	0.55172413793103448
+Tan substrate	SRR12932906	NC	45	wood_saprotroph	0
+Tan substrate	SRR12932907	NC	45	wood_saprotroph	0
+Tan substrate	SRR12932908	C2	0	wood_saprotroph	0.43079228319910096
+Tan substrate	SRR12932909	C2	0	wood_saprotroph	0.32161824760373248
+Tan substrate	SRR12932910	C2	135	wood_saprotroph	0
+Tan substrate	SRR12932911	C2	135	wood_saprotroph	0
+Tan substrate	SRR12932912	C2	135	wood_saprotroph	0
+Tan substrate	SRR12932913	C2	0	wood_saprotroph	0.86577652846099795
+Tan substrate	SRR12932914	C1	135	wood_saprotroph	0
+Tan substrate	SRR12932915	C1	135	wood_saprotroph	0
+Tan substrate	SRR12932916	C1	135	wood_saprotroph	0
+Tan substrate	SRR12932917	NC	135	wood_saprotroph	0.18644675510935821
+Tan substrate	SRR12932918	NC	135	wood_saprotroph	0.13781697905181917
+Tan substrate	SRR12932919	NC	135	wood_saprotroph	0.3630031149591621
+Tan substrate	SRR12932920	C2	90	wood_saprotroph	0
+Tan substrate	SRR12932921	C2	90	wood_saprotroph	0.0086255229223271661
+Tan substrate	SRR12932922	C2	90	wood_saprotroph	0
+Tan substrate	SRR12932923	C1	90	wood_saprotroph	0.14676827547276319
+Tan substrate	SRR12932924	C1	0	wood_saprotroph	0.010750376263169211
+Tan substrate	SRR12932925	C1	90	wood_saprotroph	0.1397868250917351
+Tan substrate	SRR12932926	C1	90	wood_saprotroph	0.25966243882952161
+Tan substrate	SRR12932927	NC	90	wood_saprotroph	0.28691909750902056
+Tan substrate	SRR12932928	NC	90	wood_saprotroph	0.28109112240907314
+Tan substrate	SRR12932929	NC	90	wood_saprotroph	0.20023159316800154
+Tan substrate	SRR12932930	C2	45	wood_saprotroph	0.82166768107121124
+Tan substrate	SRR12932931	C2	45	wood_saprotroph	0.79209957823269217
+Tan substrate	SRR12932932	C2	45	wood_saprotroph	1.7449896337249482
+Tan substrate	SRR12932933	C1	45	wood_saprotroph	0
+Tan substrate	SRR12932934	C1	45	wood_saprotroph	0
+Tan substrate	SRR12932935	C1	0	wood_saprotroph	0.0068818388273346638
+Tan substrate	SRR12932936	C1	0	wood_saprotroph	0
+Covering soil	SRR40900377	cover	Myc	Other assigned guilds	0
+Covering soil	SRR40900378	cover	Myc	Other assigned guilds	0.089777352166626773
+Covering soil	SRR40900379	cover	Myc	Other assigned guilds	0.11889035667107001
+Covering soil	SRR40900380	cover	Myc	Other assigned guilds	0
+Covering soil	SRR40900381	cover	Pre	Other assigned guilds	0.56467650858627649
+Covering soil	SRR40900382	cover	Pre	Other assigned guilds	0.60235438006421038
+Covering soil	SRR40900383	cover	Pre	Other assigned guilds	0.65709340342329614
+Covering soil	SRR40900384	cover	Fruit	Other assigned guilds	0.074612212841154518
+Covering soil	SRR40900385	cover	Fruit	Other assigned guilds	0.050721370604147879
+Covering soil	SRR40900386	cover	Fruit	Other assigned guilds	0.070311126735805946
+Covering soil	SRR40900387	cover	Fruit	Other assigned guilds	0.063694267515923567
+Covering soil	SRR40900388	cover	Pre	Other assigned guilds	0.60948824950582026
+Covering soil	SRR40900389	cover	Fruit	Other assigned guilds	0
+Covering soil	SRR40900390	cover	Fruit	Other assigned guilds	0
+Covering soil	SRR40900391	cover	Prim	Other assigned guilds	0.18066847335140018
+Covering soil	SRR40900392	cover	Prim	Other assigned guilds	0
+Covering soil	SRR40900393	cover	Prim	Other assigned guilds	0.059407621149113125
+Covering soil	SRR40900394	cover	Prim	Other assigned guilds	0.08771929824561403
+Covering soil	SRR40900395	cover	Prim	Other assigned guilds	0.21320067513547125
+Covering soil	SRR40900396	cover	Prim	Other assigned guilds	0.10839269123567667
+Covering soil	SRR40900397	cover	Myc	Other assigned guilds	0.090345895715023231
+Covering soil	SRR40900398	cover	Myc	Other assigned guilds	0.042952690679266117
+Covering soil	SRR40900399	cover	Pre	Other assigned guilds	0.67309703053115855
+Covering soil	SRR40900400	cover	Pre	Other assigned guilds	0.50253193841091948
+Greenhouse soil	A2-1	GH2	A	Other assigned guilds	0
+Greenhouse soil	A2-2	GH2	A	Other assigned guilds	0
+Greenhouse soil	A2-3	GH2	A	Other assigned guilds	0
+Greenhouse soil	A3-1	GH3	A	Other assigned guilds	0.0040225261464199519
+Greenhouse soil	A3-2	GH3	A	Other assigned guilds	0
+Greenhouse soil	A3-3	GH3	A	Other assigned guilds	0
+Greenhouse soil	A4-1	GH4	A	Other assigned guilds	0.53385964344646841
+Greenhouse soil	A4-2	GH4	A	Other assigned guilds	0.48147372828134816
+Greenhouse soil	A4-3	GH4	A	Other assigned guilds	0.47730127399964112
+Greenhouse soil	M2-1	GH2	M	Other assigned guilds	0.10536519576853373
+Greenhouse soil	M2-2	GH2	M	Other assigned guilds	0
+Greenhouse soil	M2-3	GH2	M	Other assigned guilds	0
+Greenhouse soil	M3-1	GH3	M	Other assigned guilds	0.10199621156928457
+Greenhouse soil	M3-2	GH3	M	Other assigned guilds	0
+Greenhouse soil	M3-3	GH3	M	Other assigned guilds	0.1212254793916685
+Greenhouse soil	M4-1	GH4	M	Other assigned guilds	1.0672958094596112
+Greenhouse soil	M4-2	GH4	M	Other assigned guilds	0.029014942695488179
+Greenhouse soil	M4-3	GH4	M	Other assigned guilds	0.25716768027801912
+Tan substrate	SRR12932904	C1	45	Other assigned guilds	0.39530988274706869
+Tan substrate	SRR12932905	NC	45	Other assigned guilds	0.5862068965517242
+Tan substrate	SRR12932906	NC	45	Other assigned guilds	0.4899292324442025
+Tan substrate	SRR12932907	NC	45	Other assigned guilds	0
+Tan substrate	SRR12932908	C2	0	Other assigned guilds	0.012486732846350752
+Tan substrate	SRR12932909	C2	0	Other assigned guilds	0.016927276189670128
+Tan substrate	SRR12932910	C2	135	Other assigned guilds	0
+Tan substrate	SRR12932911	C2	135	Other assigned guilds	0
+Tan substrate	SRR12932912	C2	135	Other assigned guilds	0
+Tan substrate	SRR12932913	C2	0	Other assigned guilds	0.033731553056921992
+Tan substrate	SRR12932914	C1	135	Other assigned guilds	0.03778486243948518
+Tan substrate	SRR12932915	C1	135	Other assigned guilds	0.019554165037152911
+Tan substrate	SRR12932916	C1	135	Other assigned guilds	0
+Tan substrate	SRR12932917	NC	135	Other assigned guilds	0.30118321979204016
+Tan substrate	SRR12932918	NC	135	Other assigned guilds	0.10565968393972805
+Tan substrate	SRR12932919	NC	135	Other assigned guilds	0.14225797748399599
+Tan substrate	SRR12932920	C2	90	Other assigned guilds	0
+Tan substrate	SRR12932921	C2	90	Other assigned guilds	0
+Tan substrate	SRR12932922	C2	90	Other assigned guilds	0.011923688394276629
+Tan substrate	SRR12932923	C1	90	Other assigned guilds	0.079029071408410964
+Tan substrate	SRR12932924	C1	0	Other assigned guilds	0
+Tan substrate	SRR12932925	C1	90	Other assigned guilds	0.17473353136466888
+Tan substrate	SRR12932926	C1	90	Other assigned guilds	0.14314724191883887
+Tan substrate	SRR12932927	NC	90	Other assigned guilds	0.60644263791679343
+Tan substrate	SRR12932928	NC	90	Other assigned guilds	0.60373484552209622
+Tan substrate	SRR12932929	NC	90	Other assigned guilds	2.0264402200135097
+Tan substrate	SRR12932930	C2	45	Other assigned guilds	0.076080340839926958
+Tan substrate	SRR12932931	C2	45	Other assigned guilds	0.10287007509515482
+Tan substrate	SRR12932932	C2	45	Other assigned guilds	0
+Tan substrate	SRR12932933	C1	45	Other assigned guilds	0.54489973844812556
+Tan substrate	SRR12932934	C1	45	Other assigned guilds	0.077666132712004274
+Tan substrate	SRR12932935	C1	0	Other assigned guilds	0
+Tan substrate	SRR12932936	C1	0	Other assigned guilds	0

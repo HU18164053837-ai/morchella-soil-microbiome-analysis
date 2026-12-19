@@ -1,0 +1,57 @@
+system	unit	contrast	feature_set	metric	statistic	n_baseline	n_follow	active_features	reconstructed	frozen	absolute_error
+Greenhouse soil	2-1	M–A	Fungi	Bray	paired-position distance	1	1	376	0.80125250787415148	0.80125250787415148	0
+Greenhouse soil	2-2	M–A	Fungi	Bray	paired-position distance	1	1	347	0.8250551653702507	0.8250551653702507	0
+Greenhouse soil	2-3	M–A	Fungi	Bray	paired-position distance	1	1	402	0.66373049850470744	0.66373049850470744	0
+Greenhouse soil	3-1	M–A	Fungi	Bray	paired-position distance	1	1	326	0.72188979251314289	0.72188979251314289	0
+Greenhouse soil	3-2	M–A	Fungi	Bray	paired-position distance	1	1	261	0.62128072940986101	0.62128072940986112	1.1102230246251565e-16
+Greenhouse soil	3-3	M–A	Fungi	Bray	paired-position distance	1	1	292	0.64883156438095146	0.64883156438095158	1.1102230246251565e-16
+Greenhouse soil	4-1	M–A	Fungi	Bray	paired-position distance	1	1	664	0.61590794662504	0.61590794662504011	1.1102230246251565e-16
+Greenhouse soil	4-2	M–A	Fungi	Bray	paired-position distance	1	1	708	0.63929034746593461	0.63929034746593472	1.1102230246251565e-16
+Greenhouse soil	4-3	M–A	Fungi	Bray	paired-position distance	1	1	704	0.6134402823093783	0.6134402823093783	0
+Greenhouse soil	2-1	M–A	all	Bray	paired-position distance	1	1	1290	0.85062726306999059	0.85062726306999059	0
+Greenhouse soil	2-2	M–A	all	Bray	paired-position distance	1	1	1156	0.85522650108839815	0.85522650108839815	0
+Greenhouse soil	2-3	M–A	all	Bray	paired-position distance	1	1	1311	0.68201943308043622	0.68201943308043622	0
+Greenhouse soil	3-1	M–A	all	Bray	paired-position distance	1	1	1267	0.81443824233778139	0.81443824233778139	0
+Greenhouse soil	3-2	M–A	all	Bray	paired-position distance	1	1	913	0.88452899034281418	0.88452899034281418	0
+Greenhouse soil	3-3	M–A	all	Bray	paired-position distance	1	1	896	0.79430797931208685	0.79430797931208685	0
+Greenhouse soil	4-1	M–A	all	Bray	paired-position distance	1	1	1500	0.66279038597233308	0.66279038597233308	0
+Greenhouse soil	4-2	M–A	all	Bray	paired-position distance	1	1	1454	0.67590127968804892	0.67590127968804892	0
+Greenhouse soil	4-3	M–A	all	Bray	paired-position distance	1	1	1465	0.6675442296337053	0.6675442296337053	0
+Covering soil	—	Pre–Myc	Fungi	Bray	stage-centroid distance	6	6	1891	0.69369088365242082	0.69369088365242071	1.1102230246251565e-16
+Covering soil	—	Pre–Prim	Fungi	Bray	stage-centroid distance	6	6	1911	0.54408400192925799	0.54408400192925788	1.1102230246251565e-16
+Covering soil	—	Pre–Fruit	Fungi	Bray	stage-centroid distance	6	6	1929	0.73743909283558906	0.73743909283558895	1.1102230246251565e-16
+Covering soil	—	Pre–Myc	all	Bray	stage-centroid distance	6	6	1891	0.69369088365242082	0.69369088365242071	1.1102230246251565e-16
+Covering soil	—	Pre–Prim	all	Bray	stage-centroid distance	6	6	1911	0.54408400192925799	0.54408400192925788	1.1102230246251565e-16
+Covering soil	—	Pre–Fruit	all	Bray	stage-centroid distance	6	6	1929	0.73743909283558906	0.73743909283558895	1.1102230246251565e-16
+Tan substrate	C1	Day 0–45	Fungi	Bray	stage-centroid distance	3	3	281	0.86525331745993472	0.86525331745993472	0
+Tan substrate	C1	Day 0–45	Fungi	Aitchison	stage-centroid distance	3	3	281	37.620758249945418	37.620758249945418	0
+Tan substrate	C1	Day 0–90	Fungi	Bray	stage-centroid distance	3	3	306	0.91198453478323349	0.9119845347832336	1.1102230246251565e-16
+Tan substrate	C1	Day 0–90	Fungi	Aitchison	stage-centroid distance	3	3	306	40.235961985290018	40.235961985290018	0
+Tan substrate	C1	Day 0–135	Fungi	Bray	stage-centroid distance	3	3	270	0.9213541784180771	0.92135417841807721	1.1102230246251565e-16
+Tan substrate	C1	Day 0–135	Fungi	Aitchison	stage-centroid distance	3	3	270	41.717970926871885	41.717970926871885	0
+Tan substrate	C2	Day 0–45	Fungi	Bray	stage-centroid distance	3	3	333	0.71959768621135511	0.71959768621135511	0
+Tan substrate	C2	Day 0–45	Fungi	Aitchison	stage-centroid distance	3	3	333	44.39369969081821	44.39369969081821	0
+Tan substrate	C2	Day 0–90	Fungi	Bray	stage-centroid distance	3	3	315	0.95640702274336575	0.95640702274336575	0
+Tan substrate	C2	Day 0–90	Fungi	Aitchison	stage-centroid distance	3	3	315	49.030223313186546	49.030223313186553	7.1054273576010019e-15
+Tan substrate	C2	Day 0–135	Fungi	Bray	stage-centroid distance	3	3	308	0.97359621699423093	0.97359621699423082	1.1102230246251565e-16
+Tan substrate	C2	Day 0–135	Fungi	Aitchison	stage-centroid distance	3	3	308	48.304909087260221	48.304909087260221	0
+Tan substrate	NC	Day 45–90	Fungi	Bray	stage-centroid distance	3	3	377	0.87016134402276013	0.87016134402276013	0
+Tan substrate	NC	Day 45–90	Fungi	Aitchison	stage-centroid distance	3	3	377	38.739805767133277	38.739805767133277	0
+Tan substrate	NC	Day 45–135	Fungi	Bray	stage-centroid distance	3	3	319	0.83181441947229251	0.83181441947229251	0
+Tan substrate	NC	Day 45–135	Fungi	Aitchison	stage-centroid distance	3	3	319	34.08696232326237	34.08696232326237	0
+Tan substrate	C1	Day 0–45	all	Bray	stage-centroid distance	3	3	281	0.86525331745993472	0.86525331745993472	0
+Tan substrate	C1	Day 0–45	all	Aitchison	stage-centroid distance	3	3	281	37.620758249945418	37.620758249945418	0
+Tan substrate	C1	Day 0–90	all	Bray	stage-centroid distance	3	3	306	0.91198453478323349	0.9119845347832336	1.1102230246251565e-16
+Tan substrate	C1	Day 0–90	all	Aitchison	stage-centroid distance	3	3	306	40.235961985290018	40.235961985290018	0
+Tan substrate	C1	Day 0–135	all	Bray	stage-centroid distance	3	3	270	0.9213541784180771	0.92135417841807721	1.1102230246251565e-16
+Tan substrate	C1	Day 0–135	all	Aitchison	stage-centroid distance	3	3	270	41.717970926871885	41.717970926871885	0
+Tan substrate	C2	Day 0–45	all	Bray	stage-centroid distance	3	3	333	0.71959768621135511	0.71959768621135511	0
+Tan substrate	C2	Day 0–45	all	Aitchison	stage-centroid distance	3	3	333	44.39369969081821	44.39369969081821	0
+Tan substrate	C2	Day 0–90	all	Bray	stage-centroid distance	3	3	315	0.95640702274336575	0.95640702274336575	0
+Tan substrate	C2	Day 0–90	all	Aitchison	stage-centroid distance	3	3	315	49.030223313186546	49.030223313186553	7.1054273576010019e-15
+Tan substrate	C2	Day 0–135	all	Bray	stage-centroid distance	3	3	308	0.97359621699423093	0.97359621699423082	1.1102230246251565e-16
+Tan substrate	C2	Day 0–135	all	Aitchison	stage-centroid distance	3	3	308	48.304909087260221	48.304909087260221	0
+Tan substrate	NC	Day 45–90	all	Bray	stage-centroid distance	3	3	377	0.87016134402276013	0.87016134402276013	0
+Tan substrate	NC	Day 45–90	all	Aitchison	stage-centroid distance	3	3	377	38.739805767133277	38.739805767133277	0
+Tan substrate	NC	Day 45–135	all	Bray	stage-centroid distance	3	3	319	0.83181441947229251	0.83181441947229251	0
+Tan substrate	NC	Day 45–135	all	Aitchison	stage-centroid distance	3	3	319	34.08696232326237	34.08696232326237	0
